@@ -1,2 +1,3 @@
 # Slicing 
-#
+# Staining
+# Mounting 
