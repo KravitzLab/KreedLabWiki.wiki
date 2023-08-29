@@ -1,7 +1,0 @@
-    Histology
-    Histology
-
-***
-
-***
-Hitsology
