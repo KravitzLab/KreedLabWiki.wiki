@@ -1,3 +1,3 @@
 # Confocal Microscope
-### ## How to use it
+how to use it
 # Epifluorescence Microscope
