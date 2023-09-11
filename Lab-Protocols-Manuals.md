@@ -16,3 +16,5 @@
 [Creed IBC #7552 v.7](https://github.com/KravitzLab/KreedLabWiki/files/12580435/Creed.IBC.7552.v.7.pdf)
 
 [Kravitz IBC #7934 v.5](https://github.com/KravitzLab/KreedLabWiki/files/12580437/Kravitz.IBC.7934.v.5.pdf)
+
+[Creed Lab IACUC protocol](https://github.com/KravitzLab/KreedLabWiki/files/12580456/20180291-3.pdf)
