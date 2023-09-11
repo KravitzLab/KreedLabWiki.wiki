@@ -5,9 +5,11 @@ Stuff here
 # **Devices**
 [Kravitz Lab Devices](https://github.com/KravitzLabDevices)
 # **Imaging**
-Test test test
-# **Stuff**
-Putting stuff here
+[Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
+[Photometry](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry)
+
+# **Staining**
+[Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
 Maybe here
 
