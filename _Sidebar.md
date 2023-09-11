@@ -12,6 +12,8 @@ Stuff here
 # **Staining**
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
+# **Mouse Protocol**
+
 Maybe here
 
 See what this does
