@@ -1,4 +1,4 @@
-# **Home**
+# **[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)**
 [Lab Protocols/Manuals](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
 # **Something**
 Stuff here 
