@@ -1,4 +1,4 @@
-Welcome to the KreedLabWiki wiki!
+Welcome to the KreedLabWiki!
 
 # Creed Lab Website
 [Creed Lab](https://creedlab.wustl.edu/)
@@ -7,4 +7,4 @@ Welcome to the KreedLabWiki wiki!
 [Kravitz Lab](https://kravitzlab.com/)
 
 # Contact Information NEED UPDATED VERSION
-[Lab Contact Sheet_May 2018](https://github.com/KravitzLab/KreedLabWiki/files/12579617/Lab.Contact.Sheet_May.2018.pdf)
+[Lab Contact Sheet May 2018](https://github.com/KravitzLab/KreedLabWiki/files/12579617/Lab.Contact.Sheet_May.2018.pdf)
