@@ -1,14 +1,14 @@
-**Home**
+# **Home**
 
-**Something**
-# Stuff here 
-**Devices**
-# More stuff here
-**Imaging**
-# Test test test
-**Stuff**
-# Putting stuff here
+# **Something**
+Stuff here 
+# **Devices**
+More stuff here
+# **Imaging**
+Test test test
+# **Stuff**
+Putting stuff here
 
-#Maybe here
+Maybe here
 
-## See what this does
+See what this does
