@@ -12,3 +12,7 @@
 [Information needed for protocol additions (procedures)](https://github.com/KravitzLab/KreedLabWiki/files/12580365/Information.needed.for.protocol.additions.procedures.pdf)
 
 [Information needed for protocol additions (chemicals)](https://github.com/KravitzLab/KreedLabWiki/files/12580366/Information.needed.for.protocol.additions.chemicals.pdf)
+
+[Creed IBC #7552 v.7](https://github.com/KravitzLab/KreedLabWiki/files/12580435/Creed.IBC.7552.v.7.pdf)
+
+[Kravitz IBC #7934 v.5](https://github.com/KravitzLab/KreedLabWiki/files/12580437/Kravitz.IBC.7934.v.5.pdf)
