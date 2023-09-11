@@ -1,9 +1,9 @@
 # **Home**
-
+[Lab Protocols/Manuals](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
 # **Something**
 Stuff here 
 # **Devices**
-More stuff here
+[Kravitz Lab Devices](https://github.com/KravitzLabDevices)
 # **Imaging**
 Test test test
 # **Stuff**
