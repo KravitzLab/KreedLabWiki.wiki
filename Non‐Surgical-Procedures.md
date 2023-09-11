@@ -13,3 +13,10 @@
 [Reporting Sick and Dead Animals in Satellite Facilities](https://github.com/KravitzLab/KreedLabWiki/files/12580248/Reporting.Sick.and.Dead.Animals.in.Satellite.Facilities.pdf)
 
 [Cage check 2021](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)
+
+[Cleaning SOP for ALL Behavior equipment.pdf](https://github.com/KravitzLab/KreedLabWiki/files/12580391/Cleaning.SOP.for.ALL.Behavior.equipment.pdf)
+
+[Cleaning SOP for ALL Behavior Rooms.pdf](https://github.com/KravitzLab/KreedLabWiki/files/12580393/Cleaning.SOP.for.ALL.Behavior.Rooms.pdf)
+
+
+
