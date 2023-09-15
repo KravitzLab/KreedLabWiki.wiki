@@ -9,7 +9,7 @@ Stuff here
 
 [Photometry](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry)
 
-# **Staining**
+# **Histology**
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
 # **Mouse Stuff**
