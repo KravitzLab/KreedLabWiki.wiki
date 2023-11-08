@@ -5,7 +5,7 @@ https://danaherlifesciences.ent.box.com/s/intbsuh8mwhvk3xbomhsyicng211qovc
 
 Leica's YouTube Channel:
 
-https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DVGtTtBkoih4%26ab_channel%3DLeicaMicrosystemsTutorials&data=05%7C01%7Clynchmichelle%40wustl.edu%7C8a0ba280b8234c0413ef08dbdfe71396%7C4ccca3b571cd4e6d974b4d9beb96c6d6%7C0%7C0%7C638349955848766754%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=okzjdb0yocra51O8x0hxyKQGEjSs4W14wmv73dyCloo%3D&reserved=0
+https://www.youtube.com/leicamicrosystemstutorials
 
 # Epifluorescence Microscope
 ## Troubleshooting
