@@ -3,11 +3,22 @@ Leica Quick Start Guide:
 
 https://danaherlifesciences.ent.box.com/s/intbsuh8mwhvk3xbomhsyicng211qovc
 
+STELLARIS Confocal Components:
+![image](https://github.com/KravitzLab/KreedLabWiki/assets/143447934/be8a30d2-a0f2-4545-8a88-a3cbab96125d)
+
+Recommended Configurations:
+
+![image](https://github.com/KravitzLab/KreedLabWiki/assets/143447934/178d3cf8-73ec-4226-9494-2989ed5af6af)
+
+
 Leica's YouTube Channel:
 
 https://www.youtube.com/leicamicrosystemstutorials
 
 # Epifluorescence Microscope
+
+Please do not store personal data on the episcope PC long-term. 
+
 ## Troubleshooting
 ### Tilescan not merging correctly 
 ![20231030_144750](https://github.com/KravitzLab/KreedLabWiki/assets/143447934/38495187-3cf2-4c95-a540-4d1328bec61b)
