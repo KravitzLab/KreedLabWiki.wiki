@@ -1,8 +1,6 @@
 # **[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)**
-[Lab Protocols/Manuals](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
-
-# **Something**
-Stuff here 
+[Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
+[Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
 
 # **Devices**
 [Kravitz Lab Devices](https://github.com/KravitzLabDevices)
