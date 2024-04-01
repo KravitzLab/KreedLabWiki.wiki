@@ -1,6 +1,6 @@
 A workflow for processing and analyzing data captured with the RWD system is [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_processing.ipynb)!
 
-##Photometry analysis is a multi-step process that involves:
+## Photometry analysis is a multi-step process that involves:
 ### Importing a .csv file containing your raw data<br>
 ![image](https://github.com/KravitzLab/KreedLabWiki/assets/16770585/ac32bbde-da3d-429b-9745-9ebf56e0c252)
 
