@@ -1,9 +1,6 @@
 # **[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)**
-[Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
+[Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
-
-# **Devices**
-[Kravitz Lab Devices](https://github.com/KravitzLabDevices)
 
 # **Photometry**
 [Acquisition - NPM]()<br>
@@ -22,5 +19,9 @@
 [Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)
 
 [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
+
+# **Devices**
+[Kravitz Lab Devices](https://github.com/KravitzLabDevices)
+
 
 # **TO MOVE**
