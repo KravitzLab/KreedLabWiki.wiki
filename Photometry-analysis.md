@@ -21,6 +21,6 @@ A workflow for processing and analyzing data captured with the RWD system is [he
 ### Bandpass filter the signal to remove high and low frequency fluctuations (depending on your experimental goals this may not be desired)<br>
 ![image](https://github.com/KravitzLab/KreedLabWiki/assets/16770585/fa6f9829-de88-4b47-bfda-5b36fe279843)
  
-### After this events can be identified and peri-event traces can be made.  Depending on the experimental design different approaches will be needed to define events. 
+### After this, events of interest can be identified and peri-event traces can be made.  Depending on the experimental design different approaches will be needed to define events. 
 ![image](https://github.com/KravitzLab/KreedLabWiki/assets/16770585/6b9c0838-5b8e-42e5-b500-ac93fdde6d93)
 
