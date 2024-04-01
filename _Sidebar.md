@@ -3,8 +3,8 @@
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
 
 # **Photometry**
-[Acquisition - NPM]()<br>
-[Acquisition - RWD]()<br>
+[Acquisition - NPM](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)<br>
+[Acquisition - RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)<br>
 [Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
 
 # **Microscopy**
