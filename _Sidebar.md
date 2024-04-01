@@ -5,7 +5,7 @@
 # **Photometry**
 [Acquisition - NPM]()<br>
 [Acquisition - RWD]()<br>
-[Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry)<br>
+[Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
 
 # **Microscopy**
 [Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
