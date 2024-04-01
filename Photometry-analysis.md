@@ -8,7 +8,7 @@ A workflow for processing and analyzing data captured with the RWD system is [he
 ![image](https://github.com/KravitzLab/KreedLabWiki/assets/16770585/e82a9199-7259-4d7f-be30-d87f4e9df4f4)
 
 
-### Scaling the isosbestic and fluorescent signals to the same range, using a linear regression<br>
+### Scaling the isosbestic and fluorescent signals to the same range, using a linear regression. Note how the values close to zero drive this scaling operation. <br>
 ![image](https://github.com/KravitzLab/KreedLabWiki/assets/16770585/65863db4-1824-4ecf-9ee2-590f51e22a96)
 
 
