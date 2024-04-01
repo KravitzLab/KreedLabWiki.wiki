@@ -1,4 +1,4 @@
-A workflow for processing and analyzing data captured with the RWD system is [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_processing.ipynb)!
+A python notebook containing code for processing and analyzing data captured with the RWD system is [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_processing.ipynb)!
 
 ## Photometry pre-processing is a multi-step process that aims to remove motion artifacts from the fluorescent signal.  The steps include:
 ### Importing a .csv file containing your raw data<br>
