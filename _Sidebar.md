@@ -3,9 +3,15 @@
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
 
 # **Photometry**
-[Acquisition - NPM](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)<br>
-[Acquisition - RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)<br>
-[Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
+
+Acquisition <br>
+- [Neurophotometrics](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)<br>
+- [RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)<br>
+
+Analysis <br>
+- [Signal preprocessing](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
+- [Behavioral event analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
+- [Kinetics analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)<br>
 
 # **Microscopy**
 [Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
