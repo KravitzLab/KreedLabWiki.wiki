@@ -36,7 +36,7 @@ Analysis <br>
 - [Voltage clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)<br>
 - [Clampex protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/clampex-protocols)<br>
 
-In vivo ephys <br>
+[In vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys)<br>
 
 # **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
