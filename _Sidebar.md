@@ -34,6 +34,7 @@ Analysis <br>
 Ex vivo ephys <br>
 - [Current clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)<br>
 - [Voltage clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)<br>
+- [Clampex protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/clampex-protocols)<br>
 
 In vivo ephys <br>
 
