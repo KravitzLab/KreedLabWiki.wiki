@@ -1,0 +1,1 @@
+Current clamp experiments are done by injecting current into a patched cell and recording the resulting voltage changes. Using CC, we can measure intrinsic excitability and some passive membrane features of neurons. 
