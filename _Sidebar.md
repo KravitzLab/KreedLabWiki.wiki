@@ -34,4 +34,8 @@ Analysis <br>
 
 [In vivo ephys]
 
+# **Miniscopes**
+[Overview] (https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)
+[Minian] (https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)
+
 # **TO MOVE**
