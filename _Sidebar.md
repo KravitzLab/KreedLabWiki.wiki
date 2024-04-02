@@ -9,9 +9,9 @@ Acquisition <br>
 - [RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)<br>
 
 Analysis <br>
-- [Signal preprocessing](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
-- [Behavioral event analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-analysis)<br>
-- [Kinetics analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)<br>
+- [Signal preprocessing](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_preprocessing.ipynb)<br>
+- [Behavioral event analysis](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_behavioral_event_analysis.ipynb)<br>
+- [Transient kinetic analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)<br>
 
 # **Microscopy**
 [Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
