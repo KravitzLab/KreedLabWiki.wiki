@@ -35,6 +35,7 @@ Analysis <br>
 - [Current clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)<br>
 - [Voltage clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)<br>
 - [Clampex protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/clampex-protocols)<br>
+- [Recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/patching-recipes)<br>
 
 [In vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys)<br>
 
