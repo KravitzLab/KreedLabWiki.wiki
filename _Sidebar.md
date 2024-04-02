@@ -32,8 +32,8 @@ Analysis <br>
 # **Electrophysiology**
 
 Ex vivo ephys <br>
-- [Current clamp protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)<br>
-- [voltage clamp protocls](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)<br>
+- [Current clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)<br>
+- [Voltage clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)<br>
 
 In vivo ephys <br>
 
