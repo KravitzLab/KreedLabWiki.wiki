@@ -39,8 +39,8 @@ Analysis <br>
 In vivo ephys <br>
 
 # **Miniscopes**
-[Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)
-[Experiment Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)
-[Minian](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)
+[Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
+[Experiment Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)<br>
+[Minian](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)<br>
 
 # **TO MOVE**
