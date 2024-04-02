@@ -30,9 +30,12 @@ Analysis <br>
 [Kravitz Lab Devices](https://github.com/KravitzLabDevices)
 
 # **Electrophysiology**
-[Ex vivo ephys]
 
-[In vivo ephys]
+Ex vivo ephys <br>
+- [Current clamp protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)<br>
+- [voltage clamp protocls](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)<br>
+
+In vivo ephys <br>
 
 # **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)
