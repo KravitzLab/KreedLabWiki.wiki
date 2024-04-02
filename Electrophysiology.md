@@ -1,1 +1,1 @@
-Overview of ex vivo electrophysiology 
+Overview of ex vivo and in vivo electrophysiology 
