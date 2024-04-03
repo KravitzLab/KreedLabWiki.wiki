@@ -1,11 +1,13 @@
 # Overview
 Ex vivo electrophysiology is otherwise known as whole-cell patching (or just patching, most of the time).
 
-_**Page is still under construction!**_
+_**Page is under construction!**_
 
 # Experiment Process
 
 In general, the process to start a patch experiment start the same and is detailed below. Some important points to know/remember are that during the slice preparation stage, it's critically important that you keep the brain/slices as 'alive' as possible. The longer the brain spends without oxygen, the more cells will die and make the actual experiment more difficult. 
+
+This protocol assumes you are patching slices from a mouse brain and taking coronal slices from the cerebrum. 
 
 ## Slicing
 
@@ -14,17 +16,28 @@ In general, the process to start a patch experiment start the same and is detail
 To prep the space where the brain extraction and mounting onto the vibratome block will be done, make sure you have out:
 * Forceps and spatulas
 * Razor blade for sectioning off the cerebellum or frontal cortex for mounting
-* Petri dish for where you'll manipulate the brain
+* Plastic petri dish for where you'll manipulate the brain, fill with ice
 * Filter paper to put onto the petri dish stage to protect the brain
 * Vibratome mounting block (where you'll superglue the brain)
-* Block of agar (personal preference)
+* Block of agar superglued onto mounting block (personal preference)
 * aCSF pot/slice hotel
 * Ice
 * Slushy cutting solution
+* Petri dish filled with aCSF for bifurcating the slices
+
+
 
 ### Getting the brain
 
 1. Sac the mouse and remove the brain as quickly (and carefully) as possible. Make sure to take special care near the areas that you are attempting to patch
+> It's helpful to place the head on the ice-filled, filter paper covered petri dish as a place to extract the brain. This gives you a surface to do this as well as keeping the brain as cold as possible
+2. Carefully remove the brain from the skull using spatulas and place in bubbling cutting solution. You never want to squeeze the brain.
+3. Prep anything you need for the following steps while the brain is in the cutting solution. Continue on as quickly as you can. 
+4. Remove brain from cutting solution, place onto filter paper and cut off the cerebellum so you have a flat surface to mount the brain on.
+5. Add superglue to mounting block (in front of agar if using). 
+6. Carefully transfer the brain to the superglue and get block into the cutting solution as quickly as possible. 
+> If the brain isn't mounted flat, still place into the cutting solution promptly so the superglue hardens and is easier to scrape off with a razor blade. Repeat Steps 5 and 6. 
+7. Set the bounds of the vibratome's working space, adjust the height of the stage, and start slicing. 
 
 ## Setting up the rig
 
