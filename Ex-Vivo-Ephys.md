@@ -58,4 +58,5 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 > To make finding the pipette under 40x easier, make sure your target region and the pipette are in the center of the camera frame.
 - Carefully lower the 40x to near the top of the bath and encourage water immersion by adding more aCSF until it touches.
 - Slowly move the camera up and down in the Z direction to find the pipette. Repeat earlier step of moving down in the Z with the camera and following with the pipette to keep the pipette from ripping through the slice.
-
+- Before touching the slice with the pipette, add ~0.4mL of positive pressure using the 1mL syringe. This will allow you to move through the slice more effectively. 
+- Congrats! You're in the slice, with your patch pipette. Now all you have to do is search around for a healthy cell. 
