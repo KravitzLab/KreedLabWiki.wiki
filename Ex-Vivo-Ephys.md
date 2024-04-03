@@ -30,7 +30,7 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 
 ### Setting up the computer
 
-1. Turn on the amplifier, multiclamp, power supplies for the Scientifica manipulators, and heater on the top of the server rack
+1. Turn on the amplifier, acquisition system, power supplies for the Scientifica manipulators, and heater on the top of the server rack
 2. Switch on the power and light to the microscope
 3. Open Ocular
 4. Open Multiclamp
@@ -40,5 +40,14 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 
 ### Setting up the rig space
 
-
-
+- Get pot of aCSF and start bubbling it 
+- Realign tubing in pump and start the pump
+- Once aCSF has run through the bath for 3-5 minutes, start recycling aCSF
+- Place slice in bath, and harp on top of slice to hold it in place
+> Pull patch pipettes by running Step 2 on pipette puller (try to make them equal in length since that requires less adjustment over time of the headstage and frankly makes your life easier)
+- Fill pipette with enough internal solution to make contact with the silver ground in the headstage, making sure to get rid of pockets of air at the tip
+> Small amounts of air at the tip can be removed by using the 10mL syringe to add positive pressure once the pipette is situated in the holder
+- Situate the headstage with the pipette over the bath in position, and focus camera to move the pipette into place above the slice
+> Remember to move down in the focal plane with the camera before the pipette so you don't accidentally crash the pipette into the slice!
+- Once you have the pipette tip just above the slice in your target region, pull the objective up a bit and switch to 40x magnification. 
+- Carefully lower the 40x to near the top of the bath and encourage water immersion by adding more aCSF until it touches
