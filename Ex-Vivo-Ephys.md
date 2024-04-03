@@ -60,3 +60,22 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 - Slowly move the camera up and down in the Z direction to find the pipette. Repeat earlier step of moving down in the Z with the camera and following with the pipette to keep the pipette from ripping through the slice.
 - Before touching the slice with the pipette, add ~0.4mL of positive pressure using the 1mL syringe. This will allow you to move through the slice more effectively. 
 - Congrats! You're in the slice, with your patch pipette. Now all you have to do is search around for a healthy cell. 
+
+## Patching a cell
+
+Once you've found a cell that looks patchable (not a fried egg, not a circle with a dark ring around the outside, not a crumpled mess), you're probably wanting to patch it. There's a few steps to doing so, and within the lab there is some variability to how people patch. So here let's just outline the basic steps, with some tips and tricks. 
+
+### Approaching the cell
+- With a pipette that has positive pressure and isn't visibly blocked, bring the pipette tip close to the cell from above (in the Z). 
+- As the pipette is brought down, you should see a dimple appear on the surface of the cell - this tells you that you have made contact and have some positive pressure. 
+- The next few steps need to be taken quickly.
+- Auto the pipette offset in Multiclamp
+- Run the membrane test in Clampex
+- Apply negative pressure by steadily pulling back on the 1mL syringe. You should see the membrane test become flat and the resistance increase into 1+ GΩ range. If you do, you've created a seal. 
+> Rarely, applying even more negative pressure by cutting off the pressure supply using the stopcock on the tubing, removing the syringe to empty it, and applying more negative pressure works to create a seal on the cell.
+- Once you have a GΩ seal, Auto the Whole Cell on Multiclamp and hold the cell at -70mV. 
+- Open the tubing stopcock to the side that has your mouth pipetting tubing in it and open the cell by applying quick, strong bursts of negative pressure. This may take several attempts. 
+- If the cell opens, and you achieve a whole cell patch, the membrane test should look something like this:
+![image](https://github.com/KravitzLab/KreedLabWiki/assets/92703110/34aa13d0-98cf-46b4-afab-c13f3d50c55b)
+- Turn off the membrane test and continue on with your experiment!
+- If you've applied negative pressure and failed to get a seal or open the cell, replace the pipette with a new one and start again. 
