@@ -38,7 +38,6 @@ Analysis <br>
 - [Recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/patching-recipes)<br>
 
 [In vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys)<br>
-- [Data Recording](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-acquisition)<br>
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
 
 # **Miniscopes**
