@@ -44,11 +44,18 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 - Realign tubing in pump and start the pump
 - Make sure that the ground in the bath is well placed and stays within contact of the aCSF. The aCSF should fill the bath to nearly the top but not overflow. You may have to adjust the inflow and outflow to achieve this. 
 - Once aCSF has run through the bath for 3-5 minutes, start recycling aCSF
+
+### Getting a slice & and pipette in the bath!
+
 - Place slice in bath, and harp on top of slice to hold it in place
-> Pull patch pipettes by running Step 2 on pipette puller (try to make them equal in length since that requires less adjustment over time of the headstage and frankly makes your life easier)
+- Pull patch pipettes by running Step 2 on pipette puller 
+> Try to make them equal in length since that requires less adjustment over time of the headstage and frankly makes your life easier
 - Fill pipette with enough internal solution to make contact with the silver ground in the headstage, making sure to get rid of pockets of air at the tip
 > Small amounts of air at the tip can be removed by using the 10mL syringe to add positive pressure once the pipette is situated in the holder
 - Situate the headstage with the pipette over the bath in position, and focus camera to move the pipette into place above the slice
 > Remember to move down in the focal plane with the camera before the pipette so you don't accidentally crash the pipette into the slice!
-- Once you have the pipette tip just above the slice in your target region, pull the objective up a bit and switch to 40x magnification. 
-- Carefully lower the 40x to near the top of the bath and encourage water immersion by adding more aCSF until it touches
+- Once you have the pipette tip just above the slice in your target region, switch the manipulator into its slower mode (-), pull the objective up a bit and switch to 40x magnification. 
+> To make finding the pipette under 40x easier, make sure your target region and the pipette are in the center of the camera frame.
+- Carefully lower the 40x to near the top of the bath and encourage water immersion by adding more aCSF until it touches.
+- Slowly move the camera up and down in the Z direction to find the pipette. Repeat earlier step of moving down in the Z with the camera and following with the pipette to keep the pipette from ripping through the slice.
+
