@@ -42,6 +42,7 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 
 - Get pot of aCSF and start bubbling it 
 - Realign tubing in pump and start the pump
+- Make sure that the ground in the bath is well placed and stays within contact of the aCSF. The aCSF should fill the bath to nearly the top but not overflow. You may have to adjust the inflow and outflow to achieve this. 
 - Once aCSF has run through the bath for 3-5 minutes, start recycling aCSF
 - Place slice in bath, and harp on top of slice to hold it in place
 > Pull patch pipettes by running Step 2 on pipette puller (try to make them equal in length since that requires less adjustment over time of the headstage and frankly makes your life easier)
