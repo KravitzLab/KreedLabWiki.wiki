@@ -25,3 +25,20 @@ To prep the space where the brain extraction and mounting onto the vibratome blo
 ### Getting the brain
 
 1. Sac the mouse and remove the brain as quickly (and carefully) as possible. Make sure to take special care near the areas that you are attempting to patch
+
+## Setting up the rig
+
+### Setting up the computer
+
+1. Turn on the amplifier, multiclamp, power supplies for the Scientifica manipulators, and heater on the top of the server rack
+2. Switch on the power and light to the microscope
+3. Open Ocular
+4. Open Multiclamp
+5. Open Clampex and set file path for saving recordings
+6. Open membrane test in Clampex and set to desired current (typically 10 or -10)
+7. Open protocol file in Clampex
+
+### Setting up the rig space
+
+
+
