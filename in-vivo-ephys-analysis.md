@@ -13,6 +13,26 @@ If the file size is really large, it might take a bit for the file to load. Once
 
 <img width="391" alt="Screenshot 2024-04-02 at 17 04 12" src="https://github.com/KravitzLab/KreedLabWiki/assets/59930030/e244d442-0a4f-445c-ab5a-e55b8b1375a3">
 
-There are many options here for how you want to break the file. 
+There are many options here for how you want to break the file. Once you select the one that suits your need, the next step is to delete pre-selected unit by right clicking on the unit and hit "Delete All Units". Repeat for all channels.
+
+![Screenshot 2024-04-05 at 11 27 00](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/2d66f116-04dc-4085-a9a0-ab75648a127c)
+
+Now, to invalidate waveforms that are artifacts across all channels, go to "Tools > Invalidate Cross-Channel Artifacts":
+
+![Screenshot 2024-04-05 at 11 31 17](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/bed52bb5-1922-444a-b723-8e8bae2cbd82)
+
+Following Lex's protocol, keep the "40 ticks" and "30%", then click "OK":
+
+![Screenshot 2024-04-05 at 11 32 35](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/a7ac2635-0a8f-44bd-93a7-cb480f2e8e3e)
+
+Then a window asking if you want to invalidate the artifacts will pop up. Say yes, and the program will start to do its thing and the process may take a while:
+
+![Screenshot 2024-04-05 at 11 34 22](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/3f704391-0793-4b6b-af4b-d988673eef03)
+
+Once the process has completed, go through each channel and invalidate waveforms that looks non-physiological (e.g., flattened top/bottom like the one circled in the figure below). Click "Invalidate Wfs" for all artifacts like that that didn't get picked up by the program. 
+
+![Screenshot 2024-04-05 at 11 49 57](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/c8dfb05e-958d-4233-8923-41c7d67cd269)
 
 
+# Using NeuroExplorer
+## [NeuroExplorer Manual](https://plexon.com/wp-content/uploads/2017/06/NeuroExplorer-v5-Manual.pdf)
