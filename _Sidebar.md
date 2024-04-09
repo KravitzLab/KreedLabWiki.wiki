@@ -48,6 +48,6 @@ Analysis <br>
 
 # **Pharmacology**
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
-
+[IP Pharmacology](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)<br>
 
 # **TO MOVE**
