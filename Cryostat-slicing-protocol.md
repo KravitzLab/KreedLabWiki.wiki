@@ -11,7 +11,7 @@
 
 ## How to set-up the cryostat 
 
-- Turn on the lights (Lightbulb symbol)  <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/ba8d44c7-0805-491b-9d2a-7f0433fdac04" width="200" height="200">
+- Turn on the lights (Lightbulb symbol)   <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/ba8d44c7-0805-491b-9d2a-7f0433fdac04" width="200" height="200">
 - Check that the cryostat temperature is at -20 to -22 °c, if not the case, decrease/increase the temperature with the "-" or "+" sign  <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/c04398a5-73fc-415a-bf96-3feebc1ddfff" width="200" height="200">
 - For good measure, press the double arrow symbol to retract the cryostat chuck holder  <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/8554958a-cf19-49e2-aa31-c4cd1cee202e" width="200" height="200">
 
@@ -43,7 +43,8 @@ In order to attach the brain to the cryostat block, you will need to firstly emb
 - RAPIDLY place the brain onto the chunk before the OCT solidifies. The brain has to be placed "upward" with the olfactory bulbs pointing up.
 (NB : You can mount the brain downward with the cerebellum sticking up, it can be more practical when you need to slice most posterior brain regions such as the cerebellum or some posterior nuclei). 
 - Wait for around 1-2 minutes that the OCT solidifies (very white color, not shiny) and then add more OCT around the brain to really stick it on the cryostat chunk 
- <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/8021eddf-0ffa-443e-b624-bf00b4a1d248" width="200" height="200"> _Embed brain_
+ <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/8021eddf-0ffa-443e-b624-bf00b4a1d248" width="200" height="200">
+
 
 Once the brain is properly set, you can place it in the chunk holder in the cryostat block <img src="https://github.com/KravitzLab/KreedLabWiki/assets/166731008/4ebf6e47-3214-4453-9fd8-c9b3e81db0c9" width="200" height="200">
 
