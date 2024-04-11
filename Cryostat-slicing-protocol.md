@@ -60,20 +60,26 @@ After each slice, you can pick up the brain slice with a glass pipette with a me
 ## Recurring issues with the cryostat 
 
 - I can't get slices, cutting the brain only makes dust
+
 **Solution** : The brain is probably too cold. Slightly increase the temperature in the cryostat and wait a few minutes. If it's not enough, take out the brain out of the cryostat for 1 minute and then put it back.
 
 - I only get chunks of brain slices and not a while slice
+
 **Solution** : The brain is too hot, decrease the temperature of the cryostat chamber. If it's not working, put the brain back into a box with dry ice for a few seconds. 
 
 - I can get brain slices but they are damaged 
-**Solution 1 ** : Clean the razor blade, anti roll and metal plate of the cryostat with ethanol absolute, wait a few seconds and then try again.
-**Solution 2 ** : Change the razzor blade. 
-**Solution 3 ** : Remove the brain from the cryostat chuck and embed it again in OCT. If the brain moves while you cut it, you won't get any good slices. 
+
+**Solution 1** : Clean the razor blade, anti roll and metal plate of the cryostat with ethanol absolute, wait a few seconds and then try again.
+
+**Solution 2** : Change the razzor blade. 
+
+**Solution 3** : Remove the brain from the cryostat chuck and embed it again in OCT. If the brain moves while you cut it, you won't get any good slices. 
 
 - I can't get proper slices when I have the antiroll on, but without it the slices look fine.
-** Solution 1** : Check that the antiroll is properly screwed on and wipe it with ethanol absolute. 
-** Solution 2 ** : Try to go faster with the handle to cut.
-** Solution 3 ** : Try a different antiroll to see if it works
+
+**Solution 1** : Check that the antiroll is properly screwed on and wipe it with ethanol absolute. 
+**Solution 2** : Try to go faster with the handle to cut.
+**Solution 3** : Try a different antiroll to see if it works
 
 
 
