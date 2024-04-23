@@ -33,6 +33,15 @@ Once the process has completed, go through each channel and invalidate waveforms
 
 ![Screenshot 2024-04-05 at 11 49 57](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/c8dfb05e-958d-4233-8923-41c7d67cd269)
 
+Once the artifacts are invalidated, re-calculate PCA for each channel by going to "Tools > Recalculate the Principal Components":
+
+![Screenshot 2024-04-09 at 13 22 44](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/bbeca71b-d2bf-4dfb-b9a8-169546957b8c)
+
+When the window pops up, use the following setting and make sure to click "Apply" then "OK" to make sure the settings are saved:
+
+![Screenshot 2024-04-09 at 13 24 46](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/c30c04fb-0feb-47e1-b92d-c7eccac57537)
+
+
 
 # Using NeuroExplorer
 ## [NeuroExplorer Manual](https://plexon.com/wp-content/uploads/2017/06/NeuroExplorer-v5-Manual.pdf)
