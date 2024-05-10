@@ -27,6 +27,8 @@ Analysis <br>
 [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
 
 # **Devices**
+[Setting up Arduino IDE](  )<br>
+[Useful sketches](  )<br>
 [Kravitz Lab Devices](https://github.com/KravitzLabDevices)
 
 # **Electrophysiology**
