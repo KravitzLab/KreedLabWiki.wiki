@@ -1,9 +1,13 @@
 # **[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)**
+
+# **General policies**
 [Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
-[Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)
+[Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
+[Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travek)
 
-# **Photometry**
+# **Experimental protocols**
 
+### **Photometry**
 Acquisition <br>
 - [Neurophotometrics](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)<br>
 - [RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)<br>
@@ -13,25 +17,23 @@ Analysis <br>
 - [Behavioral event analysis](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_behavioral_event_analysis.ipynb)<br>
 - [Transient kinetic analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)<br>
 
-# **Microscopy**
+###  **Microscopy**
 [Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
 
-# **Histology**
+###  **Histology**
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
-# **Mouse Stuff**
-[Mouse Transfer](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)
-
+### **Rodent procedures**
 [Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)
 
 [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
 
-# **Devices**
+### **Devices**
 [Setting up Arduino IDE](  )<br>
 [Useful sketches](  )<br>
 [Kravitz Lab Devices](https://github.com/KravitzLabDevices)
 
-# **Electrophysiology**
+### **Electrophysiology**
 
 [Ex vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/ex-vivo-ephys)<br>
 - [Current clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)<br>
@@ -43,13 +45,14 @@ Analysis <br>
 [In vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys)<br>
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
 
-# **Miniscopes**
+### **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
 [Experiment Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)<br>
 [Minian](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)<br>
 
-# **Pharmacology**
+### **Pharmacology**
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
 [IP Pharmacology](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)<br>
 
-# **TO MOVE**
+###  **Animal policies**
+[Mouse Transfer](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)
