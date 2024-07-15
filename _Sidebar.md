@@ -3,7 +3,7 @@
 # **General policies**
 [Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
-[Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travek)
+[Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)
 
 # **Experimental protocols**
 
