@@ -18,3 +18,8 @@
 [Kravitz IBC #7934 v.5](https://github.com/KravitzLab/KreedLabWiki/files/12580437/Kravitz.IBC.7934.v.5.pdf)
 
 [Creed Lab IACUC protocol](https://github.com/KravitzLab/KreedLabWiki/files/12580456/20180291-3.pdf)
+
+# Onboarding 
+
+
+[How to set the printer](https://github.com/user-attachments/files/16240461/HOWTOPRINT.pdf)
