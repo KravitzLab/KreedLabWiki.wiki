@@ -22,4 +22,5 @@
 # Onboarding 
 
 
-[How to set the printer](https://github.com/user-attachments/files/16240461/HOWTOPRINT.pdf)
+[How to set the printer](https://github.com/user-attachments/files/16240481/HOWTOPRINT.pdf)
+
