@@ -19,7 +19,7 @@ The Creed and Kravitz labs encourage and support opportunities for you to attend
 7. If you choose to add on vacation days after a meeting, all costs will be at your own expense. Per Wash U rules, extending your travel should not influence the cost of the return airfare for the conference.
 
 ## Reimbursement procedures<br>
-You should use the lab ProCard to pay for conference registrations, hotel and flights in advance. You should not take the ProCard with you on your trip, so when you get to the hotel, you will often have to inform the hotel that you want the room charged to the card on file, and not to your personal card.   
+You should use the lab ProCard to pay for conference registrations, hotel and flights in advance. You should not take the ProCard with you on your trip, so when you get to the hotel, you will often have to inform the hotel that you want the room charged to the card on file, and not to your personal card. **Please send receipts for any ProCard expenses to the PI as soon as you receive them** - again, 15 lab members, please don't make us chase you!
 
 To file for reimbursement for ground transportation and meals:
 1. Log into Workday and Create Expense Report.  Links on this page will take you to Wash U's travel policies and per diem rates:<br>
