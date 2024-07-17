@@ -5,6 +5,9 @@
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
 [Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)
 
+# **General Info**
+[Posters](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)
+
 # **Experimental protocols**
 
 ### **Photometry**
