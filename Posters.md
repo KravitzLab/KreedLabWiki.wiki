@@ -13,4 +13,10 @@ The FedEx on campus is more expensive than Knight ADRC but will print M-F on pap
 
 ## Poster examples
 
-Landscape 
+Landscape Poster (117cm x 70cm)
+
+[FENS24_240608.pdf](https://github.com/user-attachments/files/16271232/FENS24_240608.pdf)
+
+Portrait Poster (36in x 48in)
+
+[INRC2022_final.pdf](https://github.com/user-attachments/files/16271252/INRC2022_final.pdf)
