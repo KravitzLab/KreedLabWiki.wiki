@@ -25,14 +25,20 @@ To file for reimbursement for ground transportation and meals:
 1. Log into Workday and Create Expense Report.  Links on this page will take you to Wash U's travel policies and per diem rates:<br>
 ![image](https://github.com/user-attachments/assets/98aeae22-69cb-4334-b765-07f31a586756)
 2. In the "memo" field, include the person traveling, location, and conference info<br>
-![image](https://github.com/user-attachments/assets/ab00388e-a60e-41ae-a5c7-b85e10fb7e8e)
+![image](https://github.com/user-attachments/assets/96c33be4-3253-436a-a550-a066ea1ac2a0)
 3. Fill out Business Purpose and Grant (ask your PI for the grant or fund number) and click OK<br>
-4. Click the Expense lines and add your expense <br>
+![image](https://github.com/user-attachments/assets/65a56033-a3f9-4405-bc19-359e464caa47)<br>
+![image](https://github.com/user-attachments/assets/ae18baa1-d614-4fe8-8b96-532248b51bbb)
+
+4. On the Expense report page, click the Expense lines and add your expense <br>
 ![image](https://github.com/user-attachments/assets/68423a70-b946-47e1-ace5-77cc11207ebf)
-5. Add more expense lines for ground transportation, meals or per diem, etc. <br>
+5. For each expense line, upload receipts and fill in relevant information for each expense.
+![image](https://github.com/user-attachments/assets/055cfb3d-07ab-4bd9-8b07-5fe6b76d1d2e)
+
+6. Add additional expense lines for ground transportation, meals or per diem, etc. <br>
 ![image](https://github.com/user-attachments/assets/fa283a80-a46f-4476-a892-8df6c59e8a9a)
-6. Click Submit!<br>
-7. Check Workday for the next few days to see if there are any issues - if it comes back for corrections you won't get an email, only a Workday notification!
-8. Once it processes it will be added to your paycheck
+7. Click Submit!<br>
+8. Check Workday for the next few days to see if there are any issues - if it comes back for corrections you won't get an email, only a Workday notification!
+9. Once it processes it will be added to your paycheck
 
 
