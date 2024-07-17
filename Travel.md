@@ -26,7 +26,7 @@ To file for reimbursement for ground transportation and meals:
 ![image](https://github.com/user-attachments/assets/98aeae22-69cb-4334-b765-07f31a586756)
 2. In the "memo" field, include the person traveling, location, and conference info<br>
 ![image](https://github.com/user-attachments/assets/ab00388e-a60e-41ae-a5c7-b85e10fb7e8e)
-3. Fill out Business Purpose and Grant and click OK<br>
+3. Fill out Business Purpose and Grant (ask your PI for the grant or fund number) and click OK<br>
 4. Click the Expense lines and add your expense <br>
 ![image](https://github.com/user-attachments/assets/68423a70-b946-47e1-ace5-77cc11207ebf)
 5. Add more expense lines for ground transportation, meals or per diem, etc. <br>
