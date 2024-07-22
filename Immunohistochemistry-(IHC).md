@@ -3,7 +3,7 @@
 
  [Cryostat slicing](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)
 
- [Slicing with microtome] (https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)
+ [Slicing with microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)
 
 # Staining
 
