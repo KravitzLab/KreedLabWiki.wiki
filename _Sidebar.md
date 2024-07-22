@@ -56,7 +56,9 @@ Analysis <br>
 - [Recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/patching-recipes)<br>
 - [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)<br>
 
-[In vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys)<br>
+In vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys)<br>
+- [Multi-site array making and implant](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)
+- [In vivo ephyz recording](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
 
 ### **Miniscopes**
