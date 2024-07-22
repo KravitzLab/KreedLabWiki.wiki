@@ -5,7 +5,7 @@
 
 # **Lab policies and information**
 [Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
-[Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
+[Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)<br>
 [Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)<br>
 [Poster printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)<br>
 
