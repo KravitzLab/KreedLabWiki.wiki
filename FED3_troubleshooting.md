@@ -1,4 +1,9 @@
-### The OEPS FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
+### FED3 is jammed
+Jamming is a potential problem with any pellet dispenser. If FED3 jams, remove all pellets, remove the dispensing disk, and blow out any pellet dust with compressed air. Reassemble and start a dispensing routine and watch (and listen) to see if the disk is rubbing on the hopper or if pellets are getting crunched.  If things aren't right, loosen the screws holding the motor in place and adjust the motor to stop the rubbing and make sure the pellet disk lies flat in the hopper.  Dispense 10-20 pellets and remove them with forceps to make sure everything is working before putting it back with mice.  
+
+![Two brands of SD card](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/FED3clearjam.gif)
+
+### FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
 There are three potential solutions to this:
 1) The small switch must be in the "ON" position to flash the FED3.
 2) You must use the microUSB port on the Adalogger M0 board to flash the OEPS FED3.  The microUSB port on the OEPS PCB is for charging only.  
@@ -14,11 +19,6 @@ This indicates that FED3 cannot find a valid SD card at startup.  FED3 requires 
 
 ### FED3 is sluggish to start up, it takes a few seconds before anything happens after I hit the reset button
 FED3 initializes the SD card and file structure during startup and if the card contains a lot (>100) of datafiles this can cause delays at startup. Try removing some of the files on the SD card to speed this up.
-
-### FED3 is jammed
-Jamming is a potential problem with any pellet dispenser. If FED3 jams, remove all pellets, remove the dispensing disk, and blow out any pellet dust with compressed air. Reassemble and start a dispensing routine and watch (and listen) to see if the disk is rubbing on the hopper or if pellets are getting crunched.  If things aren't right, loosen the screws holding the motor in place and adjust the motor to stop the rubbing and make sure the pellet disk lies flat in the hopper.  Dispense 10-20 pellets and remove them with forceps to make sure everything is working before putting it back with mice.  
-
-![Two brands of SD card](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/FED3clearjam.gif)
 
 ### FED3 battery life is too short
 You can troubleshoot the power draw with a cheap USB power meter.  These cost ~$15 online.  Disconnect the battery and power FED3 via the microUSB port with one of these meters to measure power draw.  When sleeping, FED3 should draw ~8.5mA of current.  It enters sleep whenever it is waiting for poke input, so start an FR1 session and check the current when it starts up.  If it's more than 8.5mA there is something wrong.
