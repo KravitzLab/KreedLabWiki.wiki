@@ -1,14 +1,30 @@
 # **[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)**
 
-# **General policies**
+
+***
+
+# **Lab policies and information**
 [Lab manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)<br>
-[Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)
+[Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)<br>
+[Poster printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)<br>
 
-# **General Info**
-[Posters](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)
+***
+
+# **Animal policies**
+[Mouse Transfer](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)<br>
+[IACUC protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)<br>
+
+
+
+***
+
 
 # **Experimental protocols**
+
+### **Animal procedures**
+[Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)
+[Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
 
 ### **Photometry**
 Acquisition <br>
@@ -26,15 +42,10 @@ Analysis <br>
 ###  **Histology**
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
-### **Rodent procedures**
-[Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)
-
-[Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
-
 ### **Devices**
-[Setting up Arduino IDE](  )<br>
-[Useful sketches](  )<br>
-[Kravitz Lab Devices](https://github.com/KravitzLabDevices)
+-[Kravitz Lab Devices](https://github.com/KravitzLabDevices)
+-[Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
+-[FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
 
 ### **Electrophysiology**
 
@@ -57,5 +68,3 @@ Analysis <br>
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
 [IP Pharmacology](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)<br>
 
-###  **Animal policies**
-[Mouse Transfer](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)
