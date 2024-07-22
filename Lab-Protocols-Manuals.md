@@ -7,6 +7,7 @@
 
 # Helpful Guides
 [Kreed Lab Experimental Planning](https://github.com/KravitzLab/KreedLabWiki/files/12579588/Kreed.Lab.Experimental.Planning.pdf)
+[How to set the printer](https://github.com/user-attachments/files/16240481/HOWTOPRINT.pdf)
 
 # Protocols
 [Information needed for protocol additions (procedures)](https://github.com/KravitzLab/KreedLabWiki/files/12580365/Information.needed.for.protocol.additions.procedures.pdf)
@@ -19,8 +20,4 @@
 
 [Creed Lab IACUC protocol](https://github.com/KravitzLab/KreedLabWiki/files/12580456/20180291-3.pdf)
 
-# Onboarding 
-
-
-[How to set the printer](https://github.com/user-attachments/files/16240481/HOWTOPRINT.pdf)
 
