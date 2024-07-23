@@ -6,6 +6,8 @@
  [Slicing with microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)
 
 # Staining
+[IHF troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunofluorescence-immunohistochemistry-troubleshooting)
+
 
 [SST & PV immunostaining](https://github.com/KravitzLab/KreedLabWiki/blob/main/ImmunoStainingProtocols/1-3-14%20GFAP%20Immunohistochemistry%20Protocol.txt)
 
