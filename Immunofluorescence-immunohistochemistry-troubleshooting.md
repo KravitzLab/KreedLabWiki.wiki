@@ -26,6 +26,7 @@ _NEXT DAY_
 ## Issue A : There is no staining
 
 Usually when it comes to a lack of staining, the crucial steps are step 1, 3 and 5.
+
 **Issues related to step 1** : If your slices are in cryoprotectant it is absolutely necessary that you THOROUGHLY clean them with PBS. Cryprotectant is a glycerol-based solution that protect your slices from extreme temperature and allows you to keep them for years and years at -20 or colder temperatures. Since cryprotectant is very thick, not properly cleaning the slices will result in the antibodies being "trapped" by the cryoprotectant viscosity and thus no staining.  
 
 **Issues related to step 3** : Since most primary antibodies solution are transparent and usually a very few amount is taken, it's very easy to think you have pipetted some antibodies solution when in fact your did not. Always double check that you indeed have a liquid in your pipet tips before applying the antibody solution. 
