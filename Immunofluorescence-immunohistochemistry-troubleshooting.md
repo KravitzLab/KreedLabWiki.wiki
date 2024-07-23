@@ -63,10 +63,12 @@ NB : Something weird that can happen sometimes is your antibody not working for 
 
 # Other potential issues/questions
 
-_- I work on mice, I have an antibody against a specific protein made in mice, will it work on my slices ? _
+_-I work on mice, I have an antibody against a specific protein made in mice, will it work on my slices ?_
+
 It can yes. It depends on how specific the antibody is. Mouse tyrosine hydroxylase (staining of DA neurons) usually works very well in mice.
 
-_- Some of my slices are stained properly, others are not _
+_- Some of my slices are stained properly, others are not_
+
 It's usually because there were too many slices put in one well for the primary antibody incubation. 
 
 _- My staining worked but my slices have a lots of holes in them, like swiss cheese_
