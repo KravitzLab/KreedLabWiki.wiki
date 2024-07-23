@@ -46,6 +46,7 @@ Fluorescence Staining of Orexin-Neurons in the LH, IHC DAB (1/4000)
 
 ## Issue B : The background noise is terrible
 Usually when it comes to a huge background noise, most issues are stems from stems from step 3, 4, 6. 
+
 **Issues related to step 3** : One thing to potentially ameliorate background noise is to add donkey or horse serum with the primary antibody for the overnight incubation. Adding 1% of serum can help ameliorate background noise by saturating the aspecific site.
 
 One other step to take when it comes to background noise and this step is to try to incubate for a longer time at 4°C. Incubation at cold temperature will make the binding of antibodies/antigen take more time and can ameliorate the background noise. 
