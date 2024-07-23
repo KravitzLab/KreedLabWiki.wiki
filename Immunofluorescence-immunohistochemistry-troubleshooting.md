@@ -54,7 +54,7 @@ One other step to take when it comes to background noise and this step is to try
  
 Ex : C-Fos staining (1/1000 for primary; 1/500 for secondary). Finding good c-Fos antibody is usually difficult and often the background noise make it difficult to interpret the staining <img src="https://github.com/user-attachments/assets/4419f07a-2965-4cc5-852d-f4467bd384f6" width="100" height="100"> 
 
-## Issue A : There is some staining but it is aspecific 
+## Issue C : There is some staining but it is aspecific 
 
 Usually, the only solution for this is to change antibodies. It can happen that for some reason the antibody you ordered do not work despite what the website of the vendor says. It is worth to make a small caption showing a positive control vs. the obtained staining and try to ask for a refund (sometimes it works...sometimes it doesn't). 
 
