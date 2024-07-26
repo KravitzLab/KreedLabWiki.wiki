@@ -13,14 +13,21 @@ To understand such issues (mainly point 1 and 2), let's review how we (generally
 **General protocol for IHF**
 
 _FIRST DAY_
+
 1: Rince your brain slices in PBS-1X Three times (10 min each). This step can be skippable if your slices are already in PBS, if there are however in cryoprotectant, it is necessary to proceed this way. 
+
 2: Incubate Donkey or Horse Serum (Usually 5% in PBS-T 0.5%) for about 1 hour.
+
 3: Remove the PBS-T + Donkey/Horse serum and incubate your primary antibody (usually dilution is 1/1000 in PBS) overnight at room temperature.
 
 _NEXT DAY_
+
 4: Rince your brain slices in PBS-1X Three times (10 min each).
+
 5: Incubate your secondary antibody (Usually 1/500) for 3 hours tops.
+
 6: Rince your slices with PBS-1X Three times (10 min each)
+
 7: Mount the slice, wait around 12-24 hours for the mounting medium to harden and voilà.
 
 ## Issue A : There is no staining
