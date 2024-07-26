@@ -22,7 +22,7 @@ _The insulin powder is very very concentrated, as like 27 units per mg, furtherm
 - Stir the Solution for about 5 minutes to make sure the insulin dissolves.
 - Put the solution in a conic tube (50 mL). 
 
-**You now have a a 0.9 * 27 / 20 = 1.2 Unit/mL solution of insulin. **
+**You now have a a 0.9 * 27 / 20 = 1.2 Unit/mL solution of insulin.**
 
 ## Diluted solution of 0.1 unit/mL
 - From this stock solution with 1.2 unit per mL at 20 mL, we now want a 0.1  unit/mL solution of 15 mL.  
