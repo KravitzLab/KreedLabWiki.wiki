@@ -15,15 +15,19 @@ The process for obtaining an ID badge is initiated by the HR/ administrative sta
 ![image](https://github.com/user-attachments/assets/a4aa941c-f953-4448-ab8e-a195b7da1d27)
 
 # Workday
-Workday is an administrative
-## How to use workday
+Workday is an administrative service used at WashU to manage people and tasks. It is a crucial part of the onboarding process and will be useful  for various administrative tasks throughout your employment. You can read more about workday [here](https://workday.wustl.edu/about/). One of the first tasks available once you get into workday will be a course called "introducing workday" which should provide the basics of navigating the website. You can also visit [this website](https://workday.wustl.edu/workday-help/training-guides/training-guide-for-employees/) for assistance in using workday.
 
-## Clocking hours
+## Onboarding steps
+**Groups 1-4**
 
-## Onboarding tasks
+![image](https://github.com/user-attachments/assets/154fc45b-e955-4201-b581-ab366b1caa6b)
+
+Most onboarding steps are laid out above, beginning with general information and completing the I-9 form. The first two groups must be completed before first day of work. 
 * Vaccines
 * Benefits
 * link to Learn @ work
+
+## Clocking hours
 
 # Learn @ Work
 
