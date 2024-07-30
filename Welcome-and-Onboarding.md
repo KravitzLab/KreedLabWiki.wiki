@@ -5,7 +5,9 @@ One of your first tasks will be to authorize a background check. You will receiv
 
 # WUSTL Key
 Another email you will receive soon after accepting the position pertains to your 'WUSTL Key' which is the central authentication system for all services through the university like workday (more on that to follow) and Microsoft office. The email will be from iam-noreply@wustl.edu and will provide you with your Login ID and a link to follow for setting up a password and security questions.
+
 In addition to configuring the WUSTL key, you will also need to set up two-factor authentication (2FA) using Duo. Visit [this link](https://wustl.app.box.com/s/mggckm0ta6ils0nz7kkdburvkh6ecf1h) for a step-by-step guide on setting up Duo. You can also visit [the WUSTL connect main page](https://it.wustl.edu/items/wustl-connect/) to read more about both the WUSTL key and 2FA.
+
 After setting this up, you will also receive another email from the same address notifying you that your office 365 account is activated, meaning you can use your WUSTL key to access your institutional email (via Outlook) and other Microsoft office software.
 
 # Badging
@@ -13,7 +15,7 @@ The process for obtaining an ID badge is initiated by the HR/ administrative sta
 ![image](https://github.com/user-attachments/assets/a4aa941c-f953-4448-ab8e-a195b7da1d27)
 
 # Workday
-
+Workday is an administrative
 ## How to use workday
 
 ## Clocking hours
