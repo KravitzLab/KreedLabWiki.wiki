@@ -70,3 +70,5 @@ In vivo ephys
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
 [IP Pharmacology](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)<br>
 
+### **Protein Biotinylation and Western blot
+
