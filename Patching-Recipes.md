@@ -10,3 +10,12 @@
 
 Internal solution recipes can be found in this file: 
 [MC_Internal solutions V3.xlsx](https://github.com/KravitzLab/KreedLabWiki/files/14855851/MC_Internal.solutions.V3.xlsx)
+
+
+# Cutting Solutions
+
+| Header 1 | Header 2 |
+|----------|----------|
+| Body 1   | Body 2   |
+| Body 3   | Body 4   |
+| Body 5   | Body 6   |
