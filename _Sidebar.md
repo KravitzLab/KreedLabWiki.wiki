@@ -69,6 +69,7 @@ In vivo ephys
 ### **Pharmacology**
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
 [IP Pharmacology](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)<br>
+[OXY Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)
 
 ### Protein Biotinylation and Western blot
 
