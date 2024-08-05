@@ -6,6 +6,7 @@ The schedule is as follows (from Slivicki et al, 2022):
 
 <img width="565" alt="Screenshot 2024-08-05 at 11 41 09 AM" src="https://github.com/user-attachments/assets/d59049b7-69ee-4fe3-aea3-215083238872">
 
+#
 
 To administer the drug, you can use the devices created and published in [Godynyuk et al, 2019](https://www.eneuro.org/content/eneuro/6/5/ENEURO.0292-19.2019.full.pdf). It features an in-cage sipper with electronics to measuring drinking times and bouts, that are recorded on an SD card. This sipper design and instructions for printing can be found within the wiki here: PUT A LINK HERE.
 
