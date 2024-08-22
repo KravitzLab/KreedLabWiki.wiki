@@ -14,6 +14,6 @@ Internal solution recipes can be found in this file:
 
 # Cutting Solutions
 
+[Recipes.docx](https://github.com/user-attachments/files/16712277/Recipes.docx)
 
-[Patch Recipes.docx](https://github.com/user-attachments/files/16446202/Recipes.docx)
 
