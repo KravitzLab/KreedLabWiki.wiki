@@ -4,6 +4,8 @@ Open OmniPlex Server and PlexControl and click "start data".
 
 Go to "SPKC-Continuous" and double click on the channel you'd like to change the threshold for detecting spikes for. Go through all channels and change the threshold as needed.
 
+The settings can be saved as .pxc file so that it can be pulled up the next time you record.
+
 ## Recording laser stimulation times as a digital event
 
 Plug in one of the BNC cables to TRIG+ port of the laser control pad so that the start of the laser stimulation times will be recorded under one of the events- 
