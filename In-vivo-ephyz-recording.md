@@ -1,4 +1,9 @@
-## [OmniPlex Manual](https://plexon.com/wp-content/uploads/2020/01/Offline-Sorter-v4-User-Guide.pdf)
+## [OfflineSorter Manual](https://plexon.com/wp-content/uploads/2020/01/Offline-Sorter-v4-User-Guide.pdf)
+## [OmniPlex Manual](https://plexon.com/wp-content/uploads/2020/01/OmniPlex-User-Guide.pdf)
+## Setting up recording parameters
+Open OmniPlex Server and PlexControl and click "start data".
+Go to "SPKC-Continuous" and double click on the channel you'd like to change the threshold for detecting spikes for. Go through all channels and change the threshold as needed.
+
 ## Recording laser stimulation times as a digital event
 
 Plug in one of the BNC cables to TRIG+ port of the laser control pad so that the start of the laser stimulation times will be recorded under one of the events- 
