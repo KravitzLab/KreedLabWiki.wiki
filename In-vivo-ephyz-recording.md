@@ -1,4 +1,3 @@
-## [OfflineSorter Manual](https://plexon.com/wp-content/uploads/2020/01/Offline-Sorter-v4-User-Guide.pdf)
 ## [OmniPlex Manual](https://plexon.com/wp-content/uploads/2020/01/OmniPlex-User-Guide.pdf)
 ## Setting up recording parameters
 Open OmniPlex Server and PlexControl and click "start data".
