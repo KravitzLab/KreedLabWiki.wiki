@@ -14,6 +14,9 @@
 
 [Cage check 2021](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)
 
+[Glucose tolerance test in mice]
+(https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)
+
 [Cleaning SOP for ALL Behavior equipment](https://github.com/KravitzLab/KreedLabWiki/files/12580391/Cleaning.SOP.for.ALL.Behavior.equipment.pdf)
 
 [Cleaning SOP for ALL Behavior Rooms](https://github.com/KravitzLab/KreedLabWiki/files/12580393/Cleaning.SOP.for.ALL.Behavior.Rooms.pdf)
