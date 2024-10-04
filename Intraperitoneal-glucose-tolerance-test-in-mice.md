@@ -60,8 +60,9 @@ It"s a bit tricky to a mouse inside, especially when they are overweight. You ne
 
 A glucose tolerance test done on 5 HFD fed (Red) and 5 chow fed (Black) mice should look like this : 
 
-![image](https://github.com/user-attachments/assets/99fa082f-830c-48f2-b079-c446ee868129)
-![image](https://github.com/user-attachments/assets/9907eaab-01ad-494c-817b-a761718ca3c1)
+![image](https://github.com/user-attachments/assets/12806be9-d88c-4739-a74f-8f4b1f3575b1)
+![image](https://github.com/user-attachments/assets/ae061f7e-1dea-478b-84f1-91e7b75c3c4a)
+
 
 ### Potential issues & precautions 
 
