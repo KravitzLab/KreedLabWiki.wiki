@@ -28,6 +28,7 @@
 
 ### **General Lab Info**
 [EHS Waste Pickup Request](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)
+[Bio Box Pickup Procedure](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)
 
 ### **Photometry**
 Acquisition <br>
