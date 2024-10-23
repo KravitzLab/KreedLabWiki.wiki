@@ -9,6 +9,10 @@
 [Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)<br>
 [Poster printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)<br>
 
+### **General Lab Info**
+[EHS Waste Pickup Request](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)<br>
+[Bio Box Pickup Procedure](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)<br>
+
 ***
 
 # **Animal policies**
@@ -26,9 +30,6 @@
 [Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)<br>
 [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
 
-### **General Lab Info**
-[EHS Waste Pickup Request](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)<br>
-[Bio Box Pickup Procedure](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)<br>
 
 ### **Photometry**
 Acquisition <br>
