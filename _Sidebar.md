@@ -27,6 +27,7 @@
 [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
 
 ### **General Lab Info**
+[EHS Waste Pickup Request](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)
 
 ### **Photometry**
 Acquisition <br>
