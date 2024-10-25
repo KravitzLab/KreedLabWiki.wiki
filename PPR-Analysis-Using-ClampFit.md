@@ -14,7 +14,7 @@ To customize the default view to your specific needs (number of cursor pairs, cu
 3. Average the remaining visible traces by going to "Analyze > Average Traces...".
 # Get the PPR
 1. You should have 4 cursor pairs, where cursors 1-2 captures the baseline region before the first pulse, cursors 3-4 captures the first response, cursors 5-6 captures the baseline region between the two responses, and cursors 7-8 captures the second response.
-2. Go to "Analyze > Statistics"
+2. Go to "Analyze > Statistics".
 3. For Trace Selection, make sure "All visible signals" and "All visible traces" are selected.
 4. For Peak Polarity, check "Apply to all signals" and select "Negative-going"
 5. Select your baseline region. Depending on which peak amplitude you are trying to obtain, select either cursors 1-2 or cursors 5-6 for the respective baseline mean level.
