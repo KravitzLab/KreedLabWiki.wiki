@@ -7,9 +7,11 @@ To customize the default view to your specific needs (number of cursor pairs, cu
 5. Now if you close the program, your settings will be the same as last saved when you re-open it.
 # Quality Control
 1. Check all sweeps and make sure to hide (shortcut: "delete") any of the traces that have holding currents larger than 200 pA (i.e., more negative than -200 pA). These cells are likely unhealthy.
-2. Hide any of the traces that are poly-synaptic or have voltage escapes in the peak detection window that you set. 
-<img width="746" alt="Screenshot 2024-10-25 at 12 28 52" src="https://github.com/user-attachments/assets/7ea13388-063a-492e-8453-5966efde43a4">
-3. Average the remaining visible traces by going to "Analyze > Average Traces..."
+2. Hide any of the traces that are poly-synaptic or have voltage escapes in the peak detection window that you set.
+ 
+<img width="600" alt="Screenshot 2024-10-25 at 12 28 52" src="https://github.com/user-attachments/assets/7ea13388-063a-492e-8453-5966efde43a4">
+
+3. Average the remaining visible traces by going to "Analyze > Average Traces...".
 # Get the PPR
 1. You should have 4 cursor pairs, where cursors 1-2 captures the baseline region before the first pulse, cursors 3-4 captures the first response, cursors 5-6 captures the baseline region between the two responses, and cursors 7-8 captures the second response.
 2. Go to "Analyze > Statistics"
