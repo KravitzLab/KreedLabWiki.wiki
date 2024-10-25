@@ -67,6 +67,9 @@ In vivo ephys
 - [In vivo ephyz recording](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
 
+Data Analysis
+- [PPR analysis using ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
+
 ### **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
 [Experiment Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)<br>
