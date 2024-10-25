@@ -22,4 +22,4 @@ To customize the default view to your specific needs (number of cursor pairs, cu
 7. In your measurements, select at least "Peak amplitude (pA)" and "Baseline (pA)".
 8. For destination option, I recommend selecting "Append results to sheet".
 9. Click "OK", then you can copy and paste your data into your own excel sheet. 
-10. PPR = peak2/peak1
+10. PPR = peak2/peak1. For data that are noisy, the output from the averaged trace should be used as the datapoint for that cell.
