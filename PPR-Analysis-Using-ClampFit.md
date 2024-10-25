@@ -1,0 +1,1 @@
+Open ClampFit software. Drag and drop the first file to be analyzed. 
