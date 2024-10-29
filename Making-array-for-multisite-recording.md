@@ -81,7 +81,7 @@ Use a voltmeter (Fig 6A) in impedance mode to check for short circuits and misco
 Fig 6. Testing PCB for short-circuits and misconnections. A) Soldered PCBs and a voltmeter, used to test PCBs for short-circuits and misconnections. B) Connections to be checked. Numbers are according to the order in which they are explained in the text.
 
 
-4) Making tetrodes
+4) Making tetrodes (Eric's method)
 I will describe a method to make teetrodes using the Open Ephys tetrodes twister (https://open-ephys.org/twister, Fig 7A) and nichrome wire (Fig 7B).
 
 ![image](https://github.com/user-attachments/assets/1d05b2fc-2c17-41d6-a573-106e35d13ad6)
@@ -104,7 +104,8 @@ Fig 7. Materials to make tetrodes. A) Open Ephys tetrodes twister. B) Nichrome w
 
  
 Fig 8. Making tetrodes. A-D) Starting from a piece of nichrome wire of ~50cm, bend it to make a loop (A), and cut it in two pieces of equal size (B); stick both pieces together by sliding wet fingers through them (C), make another loop and stick the four tips together with tape (D). E) To twist the loop of wires to make a tetrode, an Open Ephys tetrodes twister and an elevated, horizontal rod are used. F) Magnification of F, showing the wires held from the loop with an elevated and horizontal rod, using tape to separate the wires from each other, and from the tape using the clip of the twister. G) Once twisted, the clip is slightly pushed up to release tension, and then the tip of the tetrode is cut close to the tape. H)Three finished tetrodes.
-5) Attaching tetrodes to PCB
+
+5) Attaching tetrodes to PCB (Eric's method)
 This step consists in threading each wire of each tetrode through the channel holes of the PCB, and fastening them with the gold pins. Fastening with gold pins serves two functions: first, it holds the wire to the PCB; second, it removes the insulation of the wire, allowing for an electrical connection between the wire and the PCB. 
 
 1. Cut the loop of a tetrode through the middle (Fig 9A).
@@ -128,6 +129,22 @@ Fig 9. Attaching tetrodes to PCB. A) Tetrode indicating where the loop should be
 
  
 Fig 10. Using gold pins to attach wires to PCB holes. A) A plier with one tip cut. B) Use magnetized tweezers to gently put the gold pin into the hole, after the wire has been threaded. C) Use the plier with one tip cut to press the gold pin for it to get tightly attached to the hole. The longer tip is used to push the gold pin.
+
+4 Making tetrodes & 5) Attaching tetrodes to PCB (Habby's method)
+
+This method is largely the same as Eric's, but you will be attaching the wires to the PCB first then twisting the tetrodes. You will still use the Open Ephys tetrodes twister, nichrome wire, and the gold pins.
+
+1. Cut a piece of nichrome wire of a length of 25 cm approximately.
+2. Thread the wire through one of the channel holes, and thread the gold pin through that channel to fasten the wire at about half way.
+3. Loop the other half of the wire through, and secure it with the gold pin.
+4. You should now see a small loop on the gold pin's side. Cut off the connected wire so that the two channels aren't connected.
+5. Repeat the above steps at another nearby consecutive channel holes to make 2 more. 
+6. Now hold all 4 pieces and secure the end with a small piece of tape. You car wet your fingers with water and slide them through the wires to help with sticking the wires together. 
+7. Hold the PCB flat with an octopus clamp so that the wires are resting vertically. Clamp the taped tips with the clip of the twister. 
+8. Set the tetrode twister to 30 spins forward and 5 backward. If it's getting too tight, you can change the settings. 
+7. Once the twister finishes, push up the holder slightly to release tension and unclip the tetrode twister.
+9. Repeat the above steps for every tetrode.
+
 
 6) Printing 3D frame
 Print the 3D frame that will hold the PCB and tetrodes in the resin printer. A design to target the nucleus accumbens, prelimbic cortex, basolateral amygdala and ventral hippocampus (Fig 11A) can be found here: https://www.tinkercad.com/things/eDnOUgjttzG?sharecode=--Gtaq_sZYnWQLwjnWfw5LS_WctWCSpyz0KBggHi7xk . The number and the relative positions of the guiding tubes can be modified to target different brain areas, and modifications can be made to add optical fibers, electrodes for electrical stimulation, etc. 
