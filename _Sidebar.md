@@ -64,6 +64,8 @@ Analysis <br>
 
 In vivo ephys
 - [Multi-site array making and implant](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)
+- [Impedance testing with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance)
+- [Gold plating with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)
 - [In vivo ephyz recording](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
 
