@@ -1,6 +1,6 @@
 Written by Eric Casey, 2022
 
-Construction of chronically implantable arrays for multi-site in-vivo electrophysiological recordings
+# Construction of chronically implantable arrays for multi-site in-vivo electrophysiological recordings
 
 Recording electrical activity, either local field potentials (LFP) or spiking, at multiple areas of the brain allows studying the brain at the level of circuits. This brings the potential of investigating properties that emerge from the interaction of multiple populations of neurons, such as measures of functional connectivity between brain areas and the activity of functional circuits (also called electomes). This protocol describes a method that combines the use of tetrodes, printable circuit boards (PCB) and 3D printing to build arrays of 16 channels split in 4 tetrodes, capable of recording from up to 4 brain areas (one tetrode in each brain area) (Fig 1A). These arrays can record both LFP and spikes for months, and the design of the 3D printed frame can be changed to target fewer brain areas and different coordinates. This protocol focuses on arrays that are built with Molex connectors and PCB adapted to them (Fig 1B). Molex connectors are approximately 20-fold cheaper than Omnetics, allowing for larger scale experiments. However, since the headstages of Plexon rigs and the nanoZ are only compatible with Omnetics connectors, an Omnetics-Molex adapter is needed. The method to build the Omnetics-Molex adapter is described at the Appendix: Omnetics-Molex adapter, at  the end of this protocol. The designs of the PCBs and 3D printed frame, as well as the PCB for the adapter, are included in the folder of this protocol. Finally, almost identical procedures can be followed to build arrays with Omnetics connectors, and the design for the PCB for Omnetics connectors (Fig 1C) is also included in the folder of this protocol.
 
@@ -9,7 +9,7 @@ Recording electrical activity, either local field potentials (LFP) or spiking, a
  
 Fig 1. Chronically implantable arrays for multi-site in-vivo electrophysiological recordings. A) Finished array. B) PCB with Molex connector. C) PCB with Omnetics connector.
 
-The construction of the arrays consist in the following steps:
+# The construction of the arrays consist in the following steps:
 1)	Soldering PCB and connector
 2)	Soldering ground wire
 3)	Testing PCB for short-circuits and misconnections
@@ -23,7 +23,7 @@ The construction of the arrays consist in the following steps:
 11)	Final test for short-circuits and misconnections
 12)	Cover the gold pins with epoxy
 
-(1) Soldering PCB to connector
+# 1) Soldering PCB to connector
  We have different designs of PCBs, here I’ll only focus on the 16 channels for Molex connectors, but the procedure is mostly the same for other PCBs and connectors (Fig 2). 
 
 ![image](https://github.com/user-attachments/assets/4681a168-dc50-4552-9749-dea805fea8bf)
@@ -55,7 +55,7 @@ Fig 4. PCB with uncured solder paste. A) After putting solder paste using the mo
 7. Put epoxy on the connections between PCB and connector and the sides of the connector to attach them strongly, as soldering is not enough to prevent disconnections due to posterior handling. Avoid to block the near electrode holes with epoxy.
 
 
-(2) Soldering ground wire/s:
+# 2) Soldering ground wire/s:
 1. Cut a piece of silver wire of ~5 cm
 2. Remove the insulation of one tip (~3 mm)
 3. Use solder and a classical soldering machine to solder the stripped end of the silver wire to one of the ground holes.
@@ -68,7 +68,7 @@ Fig 5. Using an infrared heater to solder the connector to PCB. A) Infrared heat
 
 
 
-(3) Testing PCB for short-circuits and misconnections
+# 3) Testing PCB for short-circuits and misconnections
 Use a voltmeter (Fig 6A) in impedance mode to check for short circuits and misconnections:
 1. Check both ground holes against each other: they should be connected (Fig 6B).
 2. Check a ground hole against each electrode hole: there should not be any connection (Fig 6B).
@@ -81,7 +81,7 @@ Use a voltmeter (Fig 6A) in impedance mode to check for short circuits and misco
 Fig 6. Testing PCB for short-circuits and misconnections. A) Soldered PCBs and a voltmeter, used to test PCBs for short-circuits and misconnections. B) Connections to be checked. Numbers are according to the order in which they are explained in the text.
 
 
-(4) Making tetrodes (Eric's method)
+# 4) Making tetrodes (Eric's method)
 I will describe a method to make teetrodes using the Open Ephys tetrodes twister (https://open-ephys.org/twister, Fig 7A) and nichrome wire (Fig 7B).
 
 ![image](https://github.com/user-attachments/assets/1d05b2fc-2c17-41d6-a573-106e35d13ad6)
@@ -105,7 +105,7 @@ Fig 7. Materials to make tetrodes. A) Open Ephys tetrodes twister. B) Nichrome w
  
 Fig 8. Making tetrodes. A-D) Starting from a piece of nichrome wire of ~50cm, bend it to make a loop (A), and cut it in two pieces of equal size (B); stick both pieces together by sliding wet fingers through them (C), make another loop and stick the four tips together with tape (D). E) To twist the loop of wires to make a tetrode, an Open Ephys tetrodes twister and an elevated, horizontal rod are used. F) Magnification of F, showing the wires held from the loop with an elevated and horizontal rod, using tape to separate the wires from each other, and from the tape using the clip of the twister. G) Once twisted, the clip is slightly pushed up to release tension, and then the tip of the tetrode is cut close to the tape. H)Three finished tetrodes.
 
-(5) Attaching tetrodes to PCB (Eric's method)
+# 5) Attaching tetrodes to PCB (Eric's method)
 This step consists in threading each wire of each tetrode through the channel holes of the PCB, and fastening them with the gold pins. Fastening with gold pins serves two functions: first, it holds the wire to the PCB; second, it removes the insulation of the wire, allowing for an electrical connection between the wire and the PCB. 
 
 1. Cut the loop of a tetrode through the middle (Fig 9A).
@@ -130,7 +130,7 @@ Fig 9. Attaching tetrodes to PCB. A) Tetrode indicating where the loop should be
  
 Fig 10. Using gold pins to attach wires to PCB holes. A) A plier with one tip cut. B) Use magnetized tweezers to gently put the gold pin into the hole, after the wire has been threaded. C) Use the plier with one tip cut to press the gold pin for it to get tightly attached to the hole. The longer tip is used to push the gold pin.
 
-(4) Making tetrodes & (5) Attaching tetrodes to PCB (Habby's method)
+# 4) Making tetrodes & 5) Attaching tetrodes to PCB (Habby's method)
 
 This method is largely the same as Eric's, but you will be attaching the wires to the PCB first then twisting the tetrodes. You will still use the Open Ephys tetrodes twister, nichrome wire, and the gold pins.
 
@@ -146,13 +146,13 @@ This method is largely the same as Eric's, but you will be attaching the wires t
 9. Repeat the above steps for every tetrode.
 
 
-(6) Printing 3D frame
+# 6) Printing 3D frame
 Print the 3D frame that will hold the PCB and tetrodes in the resin printer. A design to target the nucleus accumbens, prelimbic cortex, basolateral amygdala and ventral hippocampus (Fig 11A) can be found here: https://www.tinkercad.com/things/eDnOUgjttzG?sharecode=--Gtaq_sZYnWQLwjnWfw5LS_WctWCSpyz0KBggHi7xk . The number and the relative positions of the guiding tubes can be modified to target different brain areas, and modifications can be made to add optical fibers, electrodes for electrical stimulation, etc. 
 Given the thinness of the guiding tubes, it will be necessary to manually remove the non-cured resin from the tubes by submerging a piece of optical fiber in isopropanol and passing it through the guiding tubes. If the rate of blocked tubes is too high, the holes can be opened with a microdrill of 0.4 mm diameter?.
 
 
 
-(7) Attaching tetrodes and PCB to 3D printed frame
+# 7) Attaching tetrodes and PCB to 3D printed frame
 This step consists in passing each tetrode through the guiding tubes of the frame, and then attaching the PCB to the holder (Fig 11A-B). Finally, tetrodes and PCB are glued to the frame. In this step, it is critical to make sure to pass the appropriate tetrode through the correct tube, and to be consistent across arrays; this means, the tetrode expected to target the brain area corresponding to that tube. This will ensure that every group of four channels will record from the same region in all the arrays. While the way to accomplish this step depends on the user, the following instructions may be a useful guide:
 1. Hold the PCB with a flexible arm with the tetrodes pointing up (Fig 11C-D).
 2. Cut the tetrodes for their length to be ~1cm different from each other, such that the first to be threaded will be the longest and the last one will be the shortest. This will facilitate putting the tetrodes in order without bending them excessively.
@@ -171,11 +171,11 @@ Fig 11. Attaching tetrodes and PCB to 3D printed frame. A) Three different views
 
 
 
-(8) Cutting tetrodes to their final length
+# 8) Cutting tetrodes to their final length
 Cut each tetrode to its desired length, according to the dorsoventral coordinates of the targeted areas in the brain. While the exact length is not very important (as long as tetrodes are long enough to reach the target brain areas, it is fine if they are a few millimeters larger than necessary), their relative length (how long a tetrode is compared with the others) must be as precise as possible. 
 Using a scope, a caliper or ruler and a thin scissor, cut each tetrode to to a length of ~2 mm longer than the distance between the targeted area and the top of the brain (~2mm will ensure enough distance to prevent the guiding tubes from touching the skull) (Fig 12A). The scissor must be placed at 90° respect to the tetrode and must have a very good edge. Marking the point of the fiber to be cut with a marker first, may facilitate this step (Fig 12B).
 
-(9) Straightening bent tetrodes
+# 9) Straightening bent tetrodes
 It is very common for tetrodes to not be straight at this step. If that happens to one or more tetrodes, gently push each of them with plastic tip tweezers to straighten them. Do not grab the tetrodes nor apply pressure at this step, just push them gently.
  
 ![image](https://github.com/user-attachments/assets/a331ae1b-9f52-401f-86f8-30636f926fd4)
@@ -184,7 +184,7 @@ It is very common for tetrodes to not be straight at this step. If that happens 
 Fig 12. Cutting tetrodes to its final length using a scope and a ruler. In B, a marker was used to mark the point to cut under the scope, and the this mark was used as reference to cut the tetrode without the scope.
 
 
-(10) Testing impedances and gold plating
+# 10) Testing impedances and gold plating
 
 Once the array is finished, the impedance of each channel must be measured to verify that it is low enough for good quality recordings. In general, impedances will be around 2-3 MΩ, or even higher (measured at 1 kHz). Then, tetrodes are electroplated to reduce impedances to ~200 kΩ (measured at 1 kHz), which increases the signal-to-noise ratio and allows for the recording of small amplitude signals; this is critical to record single unit spikes. When electric current passes through a solution of a salt of gold, gold cations are reduced to metallic gold at the tip of the electrode (cathode) and deposit, creating a gold coat that increases the conductive surface of the electrode tip, which lowers its impedance. 
 We perform impedance testing and gold plating with NanoZ, whose software and manual can be downloaded [here](https://white-matter.com/products/nanoz/). To use NanoZ with our arrays, the files “prefs.ini” and “electrodes.ini” located at “...\AppData\Local\nanoZ” must be replaced by the files of the same name that can be found with this protocol. These modified versions of prefs.ini and electrodes.ini replace the default connectors and probes by a connector and probe that maps the 16-channels probe of Omnetics. In addition, to use the nanoZ with the arrays of this protocol, which have Molex connectors, a Omnetics-Molex adapter must be used (Fig 13, also see Appendix: Omnetics-Molex adapter for more information about the adapter).
@@ -215,7 +215,7 @@ b. Plating voltage out of compliance: this appears during electroplating and mea
  
 Fig 14. NanoZ software settings and reports. Setting (top) and report windows (bottom) for impedance testing without immersing the tetrodes tips in saline (A), impedance testing with the tetrodes tips immersed in saline (B), electroplating with gold (C), and “Plating voltage out of compliance” error during electroplating (D). 
 
-(11) Final test for short-circuits and misconnections
+# 11) Final test for short-circuits and misconnections
 This step is almost the same as step 3, but touching the gold pins of each channel instead of the holes. Using a flexible arm to hold the array will facilitate this step. Use a voltmeter in impedance mode to check for short circuits and misconnections:
 1. Check both ground holes against each other: they should be connected.
 2. Check a ground hole against each electrode gold pin: there should not be any connection
@@ -223,7 +223,7 @@ This step is almost the same as step 3, but touching the gold pins of each chann
 4. Check for connection between the PCB holes and the connector: place one voltmeter tip on a ground hole or a channel gold pin, and slide the other tip through the connections of the connector. The voltmeter should beep at some point, otherwise it indicates that there is a misconnection. 
 
 
-(12) Cover the gold pins with epoxy
+# 12) Cover the gold pins with epoxy
 This step is optional, but it will prevent the gold pins from loosening. Cover all the gold pins with a layer of epoxy.
 
 
