@@ -1,3 +1,7 @@
+# Reagents and Materials 
+
+[Primary and Secondary Antibody lab stock](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/edit?gid=2043681886#gid=2043681886)
+
 # Slicing 
 
 
