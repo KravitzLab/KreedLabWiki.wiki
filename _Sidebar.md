@@ -8,6 +8,7 @@
 [Onboarding](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)<br>
 [Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)<br>
 [Poster printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)<br>
+[Software](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)<br>
 
 ### **General Lab Info**
 [EHS Waste Pickup Request](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)<br>
