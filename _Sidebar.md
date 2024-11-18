@@ -9,6 +9,8 @@
 [Travel](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)<br>
 [Poster printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)<br>
 [Software](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)<br>
+[Reviewing]([ReviewingPapers.docx](https://github.com/user-attachments/files/17804640/ReviewingPapers.docx)<br>
+
 
 ### **General Lab Info**
 
