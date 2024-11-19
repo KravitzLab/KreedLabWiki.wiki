@@ -60,6 +60,7 @@ Analysis <br>
 -[Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
 -[FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
 -[OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)
+-[Mini 2-sipper without electronics[(https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
 
 ### **Electrophysiology**
 
