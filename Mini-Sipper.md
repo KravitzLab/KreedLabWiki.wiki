@@ -5,5 +5,7 @@ This is directions for building a simple home-cage dual sipper device without el
 3) Done!
 ![image](https://github.com/user-attachments/assets/804bea7e-6162-48d4-8a55-b82dcc79e105)
 
-4) TO-DO add photos of how to make sipper tubes and also of device in cage
+4) TO-DO add photos of how to make sipper tubes
 
+5) Device in cage !
+![Screenshot 2024-11-19 at 22 53 18](https://github.com/user-attachments/assets/52c918ef-eac5-4fdc-9c83-e3873a23fc31)
