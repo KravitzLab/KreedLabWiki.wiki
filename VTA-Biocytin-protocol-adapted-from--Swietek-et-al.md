@@ -13,11 +13,14 @@ Biocytin protocol adapted from Swietek et al., JOVE 2016.
 **Staining the primary antibodies** 
 * Wash the tissue 3x 10 min in PBS
 * Block with 10% blocking serum (normal goat or donkey) diluted in 0.3% Triton-X-100 in PBS for 2h at room temperature.  
+
 ```To make 2 mL of 10% blocking serum, use:```
 ```- 6 uL Triton-X-100```
 ```- 200 uL NGS (Normal goat – or donkey serum)```
 ```- 1794 uL PBS```
+
 * Incubate sections in primary antibodies with 3% blocking serum and 0.3% triton-X-100 in PBS for ~48 hours at 4°C. N.B. You can re-use this soup 2-3 times without issue.
+
 `To make 1 mL of primary antibody soup, use:`
 `- 3 uL Triton-X-100`
 `- 30 uL NGS (Normal goat – or donkey serum)`
@@ -28,10 +31,10 @@ Biocytin protocol adapted from Swietek et al., JOVE 2016.
 Note: You can recover the antibody soup from the incubation wells, transfer to an Eppendorf tube and store at 4°C for future use (1-3 more times).
 
 
-
 Staining the secondary antibodies and biocytin
 * Wash the brain sections 3 x 15 min in 0.1 M PBS.
 * Incubate the sections in streptavidin blue dy conjugate (1:1000, emission in the UV spectrum). With 0.3% Triton-X-100 3% BS in 0.1 PBS in 4C overnight. * The secondary antibodies of interest should also be added here. 
+
 `1 uL strepdavidin`
 `3 uL triton-x-100`
 `30 ul NDS`
@@ -49,3 +52,6 @@ NOTE: Slices can be maintained in PBS with 0.02 - 0.05% sodium azide for stainin
 CAUTION: Sodium azide is extremely hazardous and an irritant upon contact with the skin or eyes or upon ingestion or inhalation. Severe over-exposure can result in death. The carcinogenicity and mutagenicity of the compound are not known. Use appropriate personal protective equipment including gloves, splash goggles, a lab coat, and a dust respirator. Sodium azide is never disposed of in the drain and must be collected as chemical waste
 
 
+Primary and secondary antibody 
+* Streptavidin: https://www.thermofisher.com/proteins/product/Streptavidin-Protein/21831
+* Anti-TH: https://www.sigmaaldrich.com/US/en/product/sigma/t2928
