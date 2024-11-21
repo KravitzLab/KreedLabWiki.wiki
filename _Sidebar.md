@@ -70,6 +70,7 @@ Analysis <br>
 - [Clampex protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/clampex-protocols)<br>
 - [Recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/patching-recipes)<br>
 - [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)<br>
+- [Biocytin and IHC protocol post patching]
 
 In vivo ephys
 - [Multi-site array making and implant](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)
