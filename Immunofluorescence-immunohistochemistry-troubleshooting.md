@@ -18,7 +18,7 @@ _FIRST DAY_
 
 2: Incubate Donkey or Horse Serum (Usually 5% in PBS-T 0.5%) for about 1 hour.
 
-3: Remove the PBS-T + Donkey/Horse serum and incubate your primary antibody (usually dilution is 1/1000 in PBS) overnight at room temperature.
+3: Remove the PBS-T + Donkey/Horse serum and incubate your primary antibody (usually dilution is 1/1000 in the blocking buffer) overnight at room temperature.
 
 _NEXT DAY_
 
