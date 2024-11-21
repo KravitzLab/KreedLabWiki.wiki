@@ -17,6 +17,7 @@ _FIRST DAY_
 1: Rince your brain slices in PBS-1X Three times (10 min each). This step can be skippable if your slices are already in PBS, if there are however in cryoprotectant, it is necessary to proceed this way. 
 
 2: Incubate Donkey or Horse Serum (Usually 5% in PBS-T 0.5%) for about 1 hour.
+- this step is to block non-specific staining. Here's a good article that explains it in more details. https://www.abcam.com/en-us/technical-resources/guides/ihc-guide/blocking-in-ihc#:~:text=PDF-,Protein%20blocking%20in%20IHC,with%20primary%20and%20secondary%20antibodies
 
 3: Remove the PBS-T + Donkey/Horse serum and incubate your primary antibody (usually dilution is 1/1000 in the blocking buffer) overnight at room temperature.
 
