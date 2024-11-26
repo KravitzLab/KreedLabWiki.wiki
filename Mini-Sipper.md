@@ -3,9 +3,15 @@ This is directions for building a simple home-cage dual sipper device without el
 2) Bolt on metal clip with an M4-8mm bolt and an M4 nut
 ![image](https://github.com/user-attachments/assets/a6506ef4-032e-412b-9252-d1d5914f6767)
 3) Done!
+
 ![image](https://github.com/user-attachments/assets/804bea7e-6162-48d4-8a55-b82dcc79e105)
 
-4) TO-DO add photos of how to make sipper tubes
+4) Cut 15ml falcon tube bottom off and glut the disposable valve to the tube using hot glue gun
+![Screenshot 2024-11-25 at 22 15 44](https://github.com/user-attachments/assets/5201ad41-968b-4b4f-a787-8da916b95234)
+
+5) Sipper
+
+![Screenshot 2024-11-25 at 22 15 30](https://github.com/user-attachments/assets/89cb9407-d9fc-4388-98b2-f3e7619804d7)
 
 5) Device in cage!
 
