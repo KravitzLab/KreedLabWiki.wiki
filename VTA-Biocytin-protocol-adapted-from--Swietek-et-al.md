@@ -12,38 +12,18 @@ Biocytin protocol adapted from Swietek et al., JOVE 2016.
 
 **Staining the primary antibodies** 
 * Wash the tissue 3x 10 min in PBS
-* Block with 10% blocking serum (normal goat or donkey) diluted in 0.3% Triton-X-100 in PBS for 2h at room temperature.  
+* Block with 10% blocking serum (normal goat or donkey) diluted in 0.1% Triton-X-100 in PBS for 2h at room temperature.  `
 
-```To make 2 mL of 10% blocking serum, use:```
-```- 6 uL Triton-X-100```
-```- 200 uL NGS (Normal goat – or donkey serum)```
-```- 1794 uL PBS```
-
-* Incubate sections in primary antibodies with 3% blocking serum and 0.3% triton-X-100 in PBS for ~48 hours at 4°C. N.B. You can re-use this soup 2-3 times without issue.
-
-`To make 1 mL of primary antibody soup, use:`
-`- 3 uL Triton-X-100`
-`- 30 uL NGS (Normal goat – or donkey serum)`
-`- 5 uL rabbit-anti-Calbindin (1:200) (Can we add specs here?)`
-`- 2 uL mouse-anti-TH (1:500) (Can we add specs here?)`
-`- 960 uL PBS`
+* Incubate sections in primary antibodies with 3% blocking serum and 0.1% triton-X-100 in PBS for ~48 hours at 4°C. N.B. You can re-use this soup 2-3 times without issue.
 
 Note: You can recover the antibody soup from the incubation wells, transfer to an Eppendorf tube and store at 4°C for future use (1-3 more times).
 
 
 Staining the secondary antibodies and biocytin
 * Wash the brain sections 3 x 15 min in 0.1 M PBS.
-* Incubate the sections in streptavidin blue dy conjugate (1:1000, emission in the UV spectrum). With 0.3% Triton-X-100 3% BS in 0.1 PBS in 4C overnight. * The secondary antibodies of interest should also be added here. 
-
-`1 uL strepdavidin`
-`3 uL triton-x-100`
-`30 ul NDS`
-`2 uL goat-anti-mouse antibody`
-`2 uL secondary antibody we bought for calbindin`
-`962 ul PBS`
+* Incubate the sections in streptavidin blue dy conjugate (1:1000, emission in the UV spectrum), 3% blocking serum and 0.1% triton-X-100 in PBS in 4C overnight. * The secondary antibodies of interest should also be added here. 
 
 Note: You can re-use this soup 2-3 times without issue:
-
 
 CAUTION: PFA is carcinogenic, and appropriate personal protective equipment, including gloves and a face mask, must be used to avoid skin irritation and inhalation. PFA is flammable and must be kept out of reach of fire. PFA is never disposed of in the drain and must be collected as chemical waste. PFA fixation must be isolated from areas utilized for live slice preparation to avoid contamination of the physiology setup, including transfer pipettes.
 
