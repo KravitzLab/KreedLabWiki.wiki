@@ -10,3 +10,7 @@ The schedule is as follows (from Slivicki et al, 2022):
 
 To administer the drug, you can use the devices created and published in [Godynyuk et al, 2019](https://www.eneuro.org/content/eneuro/6/5/ENEURO.0292-19.2019.full.pdf). It features an in-cage sipper with electronics to measuring drinking times and bouts, that are recorded on an SD card. This sipper design and instructions for printing can be found within the wiki [here](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device).
 
+#
+
+Oxy drinking logs can be downloaded here.
+[Oxy Log](https://github.com/user-attachments/files/18203440/OxyLog_200622.1.docx)
