@@ -1,11 +1,14 @@
 This is directions for building a simple home-cage dual sipper device without electronics. 
-1) 3D print the housing - TinkerCAD link [here](https://www.tinkercad.com/things/bRp29vbiBDb-simplesipperoct2024)
-2) Bolt on metal clip with an M4-8mm bolt and an M4 nut
+
+## Step 1: Make the cage mounting clip
+1) 3D print the housing - STL for 3D printing is [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/3ddesigns/Simple_Sipper_Oct2024.stl), or if you want to modify it the TinkerCAD design is [here](https://www.tinkercad.com/things/bRp29vbiBDb-simplesipperoct2024)
+2) Bolt on [Prime-Line MP9254 Mirror Bottom "J" Hanger Clip](https://www.amazon.com/gp/product/B01MDOW33J/) with an M4-8mm bolt and an M4 nut
 ![image](https://github.com/user-attachments/assets/a6506ef4-032e-412b-9252-d1d5914f6767)
 3) Done!
 
 ![image](https://github.com/user-attachments/assets/804bea7e-6162-48d4-8a55-b82dcc79e105)
 
+## Step 2: Make the sipper tubes
 4) Cut 15ml falcon tube bottom off and glue the disposable valve to the tube using hot glue gun
 ![Screenshot 2024-11-25 at 22 15 44](https://github.com/user-attachments/assets/5201ad41-968b-4b4f-a787-8da916b95234)
 
