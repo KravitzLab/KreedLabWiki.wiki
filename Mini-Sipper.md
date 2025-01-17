@@ -2,7 +2,7 @@ This is directions for building a simple home-cage dual sipper device without el
 
 ## Step 1: Make the cage mount to hold 2 sippers
 1) 3D print the housing - STL for 3D printing is [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/3ddesigns/Simple_Sipper_Oct2024.stl), or if you want to modify it the TinkerCAD design is [here](https://www.tinkercad.com/things/bRp29vbiBDb-simplesipperoct2024)
-2) Bolt on [Prime-Line MP9254 Mirror Bottom "J" Hanger Clip](https://www.amazon.com/gp/product/B01MDOW33J/) with an M4-8mm bolt and an M4 nut
+2) Bolt on [Prime-Line MP9254 Mirror Bottom "J" Hanger Clip](https://www.amazon.com/gp/product/B01MDOW33J/) with an [M4-8mm bolt](https://www.amazon.com/M4-0-70-Button-Stainless-Fullerkreg-Plastic/dp/B07H17CPS3/) and an [M4 nut](https://www.amazon.com/uxcell-Metric-Stainless-Hexagon-Silver/dp/B07H3VF3BF/)
 ![image](https://github.com/user-attachments/assets/a6506ef4-032e-412b-9252-d1d5914f6767)
 3) Done!
 
