@@ -6,4 +6,6 @@ _**(under construction)**_
 
 # Surgery 
 
+Overall surgery protocol, from the UCLA Miniscope wiki can be found [here](http://miniscope.org/index.php/Surgery_Protocol).
+
 # Imaging
