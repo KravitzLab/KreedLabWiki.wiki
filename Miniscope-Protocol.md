@@ -4,6 +4,15 @@ _**(under construction)**_
 
 # Supplies
 
+* General surgery supplies
+* GRIN lens forceps (made of plastic, not metal!!) 
+* Torq screwdriver for baseplate set screw
+* Lens paper
+* 1mm diameter (or smaller) heat shrink for holding GRIN lens in stereotaxic holder
+* GRIN lens
+* miniscope baseplate with cover
+
+
 # Surgery 
 
 Overall surgery protocol, from the UCLA Miniscope wiki can be found [here](http://miniscope.org/index.php/Surgery_Protocol).
