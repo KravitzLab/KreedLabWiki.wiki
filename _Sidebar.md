@@ -56,11 +56,14 @@ Analysis <br>
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
 ### **Devices**
--[Kravitz Lab Devices](https://github.com/KravitzLabDevices)<br>
 -[Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
 -[FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
 -[OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)<br>
 -[Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
+
+### **Behavioral analyses**
+-[Concatenating FED3 files](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_concat)<br>
+
 
 ### **Electrophysiology**
 
