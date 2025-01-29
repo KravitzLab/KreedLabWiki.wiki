@@ -35,16 +35,16 @@
 # **Experimental protocols**
 
 ### **Animal procedures**
-[Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)<br>
-[Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
+- [Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)<br>
+- [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)
 
 
 # **Virus injections**
-[GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP)<br>
-[GrabDA]https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA)<br>
-[dLight]https://github.com/KravitzLab/KreedLabWiki/wiki/dLight)<br>
-[Caspase]https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase)<br>
-[mCherry/YFP]https://github.com/KravitzLab/KreedLabWiki/wiki/mCherry/YFP)<br>
+- [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)<br>
+- [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA.md)<br>
+- [dLight](https://github.com/KravitzLab/KreedLabWiki/wiki/dLight.md)<br>
+- [Caspase](https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase.md)<br>
+- [mCherry/YFP](https://github.com/KravitzLab/KreedLabWiki/wiki/mCherry/YFP.md)<br>
 
 
 ### **Photometry**
