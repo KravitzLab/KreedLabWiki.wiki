@@ -71,7 +71,7 @@ Analysis <br>
 
 ### **FED3 analyses**
 -[Concatenating FED3 files](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Concatenate_FED3_files.ipynb)<br>
-
+-[Simple FED3 analyses](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Simple_FED_analyses.ipynb)<br>
 
 ### **Electrophysiology**
 
