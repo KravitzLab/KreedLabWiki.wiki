@@ -69,7 +69,7 @@ Analysis <br>
 -[OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)<br>
 -[Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
 
-### **Behavioral analyses**
+### **FED3 analyses**
 -[Concatenating FED3 files](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Concatenate_FED3_files.ipynb)<br>
 
 
