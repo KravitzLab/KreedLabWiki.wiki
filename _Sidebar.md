@@ -62,7 +62,7 @@ Analysis <br>
 -[Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
 
 ### **Behavioral analyses**
--[Concatenating FED3 files](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_concat)<br>
+-[Concatenating FED3 files](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Concatenate_FED3_files.ipynb)<br>
 
 
 ### **Electrophysiology**
