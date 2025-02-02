@@ -70,9 +70,9 @@ Analysis <br>
 -[Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
 
 ### **FED3 analyses**
--[Concatenating FED3 files](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Concatenate_FED3_files.ipynb)<br>
+-[Concatenating FED3 files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)<br>
 -[FED3 FR1 analyses](https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5?usp=sharing)<br>
--[FED3 PR1 analyses](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/FED_analyses_PR1.ipynb)<br>
+-[FED3 PR1 analyses](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)<br>
 -[FED3 Bandit analyses](https://colab.research.google.com/drive/1Ohyew_vcqWEfq10ekHv5VuoZbDg_8IU9?usp=sharing)
 
 ### **Electrophysiology**
