@@ -85,7 +85,7 @@ Analysis <br>
 - [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)<br>
 - [Biocytin and IHC protocol post patching](https://github.com/KravitzLab/KreedLabWiki/wiki/VTA-Biocytin-protocol-adapted-from--Swietek-et-al)
 
-Data Analysis
+#### Data Analysis
 - [PPR analysis using ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
 
 ### In vivo ephys
