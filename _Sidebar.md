@@ -64,16 +64,16 @@ Analysis <br>
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
 ### **Devices**
--[Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
--[FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
--[OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)<br>
--[Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
+- [Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
+- [FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
+- [OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)<br>
+- [Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
 
 ### **FED3 analyses**
--[Concatenating FED3 files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)<br>
--[FED3 FR1 analyses](https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5?usp=sharing)<br>
--[FED3 PR1 analyses](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)<br>
--[FED3 Bandit analyses](https://colab.research.google.com/drive/1Ohyew_vcqWEfq10ekHv5VuoZbDg_8IU9?usp=sharing)
+- [Concatenating FED3 files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)<br>
+- [FED3 FR1 analyses](https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5?usp=sharing)<br>
+- [FED3 PR1 analyses](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)<br>
+- [FED3 Bandit analyses](https://colab.research.google.com/drive/1Ohyew_vcqWEfq10ekHv5VuoZbDg_8IU9?usp=sharing)
 
 ### **Electrophysiology**
 
@@ -85,7 +85,7 @@ Analysis <br>
 - [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)<br>
 - [Biocytin and IHC protocol post patching](https://github.com/KravitzLab/KreedLabWiki/wiki/VTA-Biocytin-protocol-adapted-from--Swietek-et-al)
 
-In vivo ephys
+### In vivo ephys
 - [Multi-site array making and implant](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)
 - [Impedance testing with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance)
 - [Gold plating with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)
