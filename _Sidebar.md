@@ -85,15 +85,15 @@ Analysis <br>
 - [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)<br>
 - [Biocytin and IHC protocol post patching](https://github.com/KravitzLab/KreedLabWiki/wiki/VTA-Biocytin-protocol-adapted-from--Swietek-et-al)
 
+Data Analysis
+- [PPR analysis using ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
+
 ### In vivo ephys
 - [Multi-site array making and implant](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)
 - [Impedance testing with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance)
 - [Gold plating with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)
 - [In vivo ephyz recording](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
-
-Data Analysis
-- [PPR analysis using ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
 
 ### **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
