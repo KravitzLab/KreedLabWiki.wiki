@@ -63,6 +63,10 @@ Analysis <br>
 ###  **Histology**
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
+###  **Bonsai workflows**
+[Getting Started](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)
+[Capture triggered recording](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)
+
 ### **Devices**
 - [Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
 - [FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
