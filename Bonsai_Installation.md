@@ -6,5 +6,5 @@ Install Bonsai [here](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Tri
 After Bonsai is installed, install packages using the package manager:
 ![image](https://github.com/user-attachments/assets/543c43c3-45bc-4130-b127-ef113aac3d3a)
 
-You will likely want the System Library, Vision Library, Arduino Library, and possibly others
+You will likely want the System Library, Vision Library, Video Library, Arduino Library, and possibly others
 
