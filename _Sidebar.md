@@ -64,7 +64,7 @@ Analysis <br>
 [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
 ###  **Bonsai workflows**
-[Getting Started](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)
+[Getting Started](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)<br>
 [Capture triggered recording](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)
 
 ### **Devices**
