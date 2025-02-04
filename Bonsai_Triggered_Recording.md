@@ -15,10 +15,10 @@
 6. If you want to change the duration of the video after the pulse change the "WindowTrigger" node:<br>
 ![image](https://github.com/user-attachments/assets/593f4d2b-2c4a-40c3-aa46-8425eaac9525)
 
-7. If you open the "Crop" node you can see the live view of the camera, and if you open the "VideoWriter" node when triggered you will see what's being  written to the video file (this will start seconds before the pulse)br>
+7. If you open the "Crop" node you can see the live view of the camera, and if you open the "VideoWriter" node when triggered you will see what's being  written to the video file (this will start seconds before the pulse)<br>
 ![image](https://github.com/user-attachments/assets/4f49bf6a-97ba-40ba-9aa4-a1c33fd1bdf8)
 
-8. This script will result in a library of videos for each pulse:
+8. This script will result in a library of videos, recorded for each pulse:<br>
 ![image](https://github.com/user-attachments/assets/3a232c83-b34e-4563-a734-5084a1cefafd)
 
 
