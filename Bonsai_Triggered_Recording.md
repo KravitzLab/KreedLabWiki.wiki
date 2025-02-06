@@ -1,6 +1,9 @@
 1. Open the "singleTriggeredCamera" workflow, available [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/BonsaiWorkflows/singleTriggeredCamera_b.bonsai).  This workflow will monitor a camera, and when a pulse is detected on an Arduino pin it will record a video that starts N seconds before the pulse, and records for M seconds after. <br>
 
-2. Plug in a USB camera and Arduino via USB.  Make sure the Arduino is flashed with "Firmata Standard" code (it's in the Arduino IDE examples).  Also make sure the Digital Input node has the correct port and pin settings for the Arduino<br>
+2. Plug in a USB camera and Arduino via USB.  Make sure the Arduino is flashed with "Firmata Standard" code (it's in the Arduino IDE examples).  
+![image](https://github.com/user-attachments/assets/ebb8fb7f-c830-4c67-a419-248a8af6dca6)
+
+Also make sure the Digital Input node has the correct port and pin settings for the Arduino<br>
 ![image](https://github.com/user-attachments/assets/1974fb2d-fe57-46f4-9e99-65d0c00b5265)
 
 3. Check that the correct camera is selected.  This is set by changing the "Index" argument in VideoCaptureDevice, you may see the name of the camera pop up, but if not just try changing the index to 0, 1, or 2 and see which camera shows up. <br>
