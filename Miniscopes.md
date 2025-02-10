@@ -22,4 +22,4 @@ There's a few online resources that you can scour to see if people had a similar
 * [Open Ephys discord](https://discord.gg/bCCeuCnd5J) - especially helpful for any Open Ephys specific questions
 
 # Supplies:
-* [Minoscopeparts] (https://miniscopeparts.com/products/ols/products/v4-v2grinbaseplatecustom-made-to-order)
+* [Minoscopeparts](https://miniscopeparts.com/products/ols/products/v4-v2grinbaseplatecustom-made-to-order)
