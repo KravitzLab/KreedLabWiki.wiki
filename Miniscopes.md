@@ -20,3 +20,6 @@ There's a few online resources that you can scour to see if people had a similar
 * [UCLA Miniscope Google Group](https://groups.google.com/g/miniscope)
 * [UCLA Miniscope v4 Github](https://github.com/Aharoni-Lab/Miniscope-v4/wiki)
 * [Open Ephys discord](https://discord.gg/bCCeuCnd5J) - especially helpful for any Open Ephys specific questions
+
+# Supplies:
+* [Minoscopeparts] (https://miniscopeparts.com/products/ols/products/v4-v2grinbaseplatecustom-made-to-order)
