@@ -10,6 +10,7 @@
 [Poster printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)<br>
 [Software](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)<br>
 [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)<br>
+[Making figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)<br>
 
 
 ### **General Lab Info**
