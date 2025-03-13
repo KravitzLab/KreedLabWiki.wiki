@@ -23,3 +23,4 @@ There's a few online resources that you can scour to see if people had a similar
 
 # Supplies:
 * [Minoscopeparts](https://miniscopeparts.com/products/ols/products/v4-v2grinbaseplatecustom-made-to-order)
+* [3D print design GRIN lens holder for expoxying the GRIN len to baseplate] 
