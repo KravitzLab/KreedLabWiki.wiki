@@ -74,6 +74,7 @@ Analysis <br>
 - [OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)<br>
 -- [SipperViz](https://github.com/KravitzLab/KreedLabWiki/wiki/SipperViz)<br>
 - [Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
+- [Long sipper tube holder](https://github.com/KravitzLab/KreedLabWiki/wiki/Long-Sipper)
 
 ### **FED3 analyses**
 - [Concatenating FED3 files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)<br>
