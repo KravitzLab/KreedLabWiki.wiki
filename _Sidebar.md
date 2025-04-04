@@ -95,7 +95,7 @@ Analysis <br>
 
 #### Data Analysis
 - [PPR analysis using ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
-- [Statistical Power](https://github.com/KravitzLab/KreedLabWiki/wiki/PowerAnalyses)
+- [Statistical Power](https://github.com/KravitzLab/KreedLabWiki/wiki/Statistical-Power)
 
 ### In vivo ephys
 - [Multi-site array making and implant](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)
