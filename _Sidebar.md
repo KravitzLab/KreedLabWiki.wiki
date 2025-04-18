@@ -80,8 +80,9 @@ Analysis <br>
 ### **FED3 analyses**
 - [Concatenating FED3 files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)<br>
 - [FED3 FR1 analyses](https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5?usp=sharing)<br>
-- [FED3 PR1 analyses](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)<br>
+- [FED3 PR1 analyses](https://colab.research.google.com/drive/1NtKon8bBOnYOaMNvS-1GRqS8lqHsBNfv?usp=sharing)<br>
 - [FED3 Bandit analyses](https://colab.research.google.com/drive/1Ohyew_vcqWEfq10ekHv5VuoZbDg_8IU9?usp=sharing)
+- [Psygene PR1 analyses](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)<br>
 - [Psygene Bandit analyses](https://colab.research.google.com/drive/1a5U0WC5qds5kQ8FT7vh7BCt3WETuQFtg?usp=sharing)
 
 ### **Electrophysiology**
