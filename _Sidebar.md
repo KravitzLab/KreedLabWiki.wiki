@@ -85,6 +85,9 @@ Analysis <br>
 - [Psygene PR1 analyses](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)<br>
 - [Psygene Bandit analyses](https://colab.research.google.com/drive/1a5U0WC5qds5kQ8FT7vh7BCt3WETuQFtg?usp=sharing)
 
+### **BEAM analyses**
+- [BEAM analysis](https://colab.research.google.com/drive/1phg6ukVw30ZQaUdoQpSOx_bcZrpMdJEK?usp=sharing)<br>
+
 ### **Electrophysiology**
 
 [Ex vivo ephys](https://github.com/KravitzLab/KreedLabWiki/wiki/ex-vivo-ephys)<br>
