@@ -71,7 +71,7 @@ Analysis <br>
 
 ### **Devices**
 - [Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
-- [FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_troubleshooting)<br>
+- [FED3 troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)<br>
 - [OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)<br>
 -- [SipperViz](https://github.com/KravitzLab/KreedLabWiki/wiki/SipperViz)<br>
 - [Mini 2-sipper without electronics](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)
