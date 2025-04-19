@@ -29,6 +29,15 @@ This indicates that FED3 cannot find a valid SD card at startup.  FED3 requires 
 ### FED3 is sluggish to start up, it takes a few seconds before anything happens after I hit the reset button
 FED3 initializes the SD card and file structure during startup and if the card contains a lot (>100) of datafiles this can cause delays at startup. Try removing some of the files on the SD card to speed up startup.
 
+### The pokes are auto-triggering at startup
+The most common cause of this is dust build up in the IR LED or detector inside the nose-pokes.  You can clean them with a cotton swab and 70% ethanol.  You can also take a small needle and try to break up dust if it's caked on.  Both sides should look clean when you are done, like this:  
+![FED3 sensor](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/FED_IR_poke.png){width=100}
+
+[Matt Gaidica](https://neuroscience.wustl.edu/people/matt-gaidica-phd/) at the WashU [NeuroTech Hub](https://neurotechhub.wustl.edu/) has posted an [extensive cleaning procedure for FED3 electronics](https://neurotechhub.wustl.edu/an-unofficial-fed-cleaning-protocol/).  Please consult this guide if you require a more thorough cleaning of the FED3 electronics.
+
+Finally, it is possible the poke sensor has gone bad, which is unfortunately a much harder problem to solve. The sensor can be replaced but it is not easy and requires desoldering equipment and skill. Matt Gaidica has posted a [guide for this](https://neurotechhub.wustl.edu/replacing-beam-break-photointerrupters-on-the-fed3/) as well.
+
+
 ### FED3 battery life is too short
 FED3 should last ~7 days on battery life (the exact battery life depends mostly on how often FED3 uses the motor to dispense pellets).  If you have intentionally disabled sleep modes you should expect ~3-4 days of battery life.
 
