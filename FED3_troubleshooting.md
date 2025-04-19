@@ -1,10 +1,12 @@
 ### FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
-There are three potential solutions to this:
-1) The small switch must be in the "ON" position to flash the FED3.
-2) You must use the microUSB port on the Adalogger M0 board to flash the OEPS FED3.  The microUSB port on the OEPS PCB is for charging only.  
-3) The Adafruit Adalogger board needs to be in boot loader mode to accept code.  To do this, "double-click" (2 rapid pushes) the reset button.  The red LED on the board will start "breathing" indicating it is in boot loader more, see video of what the LED should look like this:
+There are three common solutions to this:
+1) The small FED3 power switch must be in the "ON" position to flash the FED3.
+2) You must use the "inside" microUSB port (the one on the Adalogger M0 board) to flash the OEPS FED3. The other microUSB port near the power switch is for charging the FED3 only.  
+3) The Adafruit Adalogger board needs to be in boot loader mode to accept code.  To put it in boot loader mode, "double-click" (2 rapid pushes) the reset button on the Adalogger board.  The red LED on the board will start "breathing" indicating it is in boot loader mode:
 
 ![FED3 clear jam](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/AdaloggerBreathing.gif?raw=true)
+
+If you still have trouble, follow the [Adafruit guide](https://learn.adafruit.com/adafruit-feather-m0-adalogger/setup) for how to set up the Arduino IDE to flash the Adalogger boar.
 
 ### FED3 is jammed
 Jamming is a potential problem with any pellet dispenser. If FED3 jams, remove all pellets, remove the dispensing disk, and blow out any pellet dust with compressed air. Reassemble and start a dispensing routine and watch (and listen) to see if the disk is rubbing on the hopper or if pellets are getting crunched.  If things aren't right, loosen the screws holding the motor in place and adjust the motor to stop the rubbing and make sure the pellet disk lies flat in the hopper.  Dispense 10-20 pellets and remove them with forceps to make sure everything is working before putting it back with mice.  
@@ -12,9 +14,14 @@ Jamming is a potential problem with any pellet dispenser. If FED3 jams, remove a
 ![FED3 clear jam](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/FED3clearjam.gif)
 
 ### The date and time on my FED3 are wrong
-The date and time are set on the real time clock (RTC) chip and maintained with a CR1220 coin cell battery that should last about 5 years. If the battery has died or is not inserted correctly you may see a time of 165/165/2165 on the screen.  If this happens replace the CR1220 battery. If the battery is good but the time is set incorrectly, you will have to set the time again by flashing the "SetClock" example that comes with the FED3 library.  After flashing this you will see the correct date and time on the screen and you can re-flash your behavioral code to operate FED3.
+The date and time are set on the real time clock (RTC) chip and maintained with a CR1220 coin cell battery that should last 3-5 years. If the battery has died or is not inserted correctly you may see a time of "165/165/2165" or corrupted values on the screen in place of the time.  If this happens, replace the CR1220 battery. 
 
-> The RTC will drift, it is recommended that you flash `SetClock.ino` often to keep the clocks in the correct time (<1 min error). 
+If the clock seems to work but the time is set incorrectly, you can adjust the time. For small edits (<4 hours) FED3 has an on-board function to adjust the clock.  Hold both pokes at startup and you will enter an editing mode where you can set the device number and clock.
+
+![FED3 set clock](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/SetDeviceAndClock.gif?raw=true)
+
+If you need to adjust the time by more than a few hours or days you can re-set the time by flashing the "SetClock" example in the FED3 library.  After flashing this example you will see the correct date and time on the screen and you can re-flash your behavioral code to operate FED3.  
+
 
 ### I see "Check SD Card!" on the display at startup and the Neopixel strip illuminates in red
 This indicates that FED3 cannot find a valid SD card at startup.  FED3 requires a valid SD card to boot. If you are having trouble with a specific SD card you can try re-formatting it with the [formatting tool](https://www.sdcard.org/downloads/formatter/) developed by the SD association or replacing that card.
