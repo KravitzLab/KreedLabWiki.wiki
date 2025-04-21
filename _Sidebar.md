@@ -42,6 +42,7 @@
 
 # **Virus injections**
 - [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)<br>
+- [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)<br>
 - [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA.md)<br>
 - [dLight](https://github.com/KravitzLab/KreedLabWiki/wiki/dLight.md)<br>
 - [Caspase](https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase.md)<br>
