@@ -119,5 +119,8 @@ Analysis <br>
 [IP Pharmacology](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)<br>
 [OXY Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)
 
+### **3D printing**
+[Bambu Studio tips](https://github.com/KravitzLab/KreedLabWiki/wiki/BambuStudio)
+
 ### Protein Biotinylation and Western blot
 
