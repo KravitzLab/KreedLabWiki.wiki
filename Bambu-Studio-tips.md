@@ -1,6 +1,7 @@
 [Bambu Studio](https://bambulab.com/en/download/studio) is the slicing software to prepare 3D designs (STL or 3MF files) for printing on the Bambu brand 3D printers (P1S, X1C, HD2). Some tips we've found helpful are listed below:
 
-## Use minimal supports.  I usually manually "paint" supports.  To do so, click the "Support Painting" tool.  There are a lot of options but generally using the "fill tool" only on overhangs works well:  
+## Use minimal supports.  
+I usually manually "paint" supports.  To do so, click the "Support Painting" tool.  There are a lot of options but generally using the "fill tool" only on overhangs works well:  
 ![image](https://github.com/user-attachments/assets/4cdb1483-91e0-4d4e-89d5-ac44d14b64e9)
 
 Then click on every surface you want to support (blue below).  A good rule of thumb is to support surfaces with >10 degree angles.  So if you have a 45 degree incline there's no need to support it!  
