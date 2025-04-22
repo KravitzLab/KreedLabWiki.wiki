@@ -25,8 +25,8 @@
 ***
 
 # **Animal policies**
-[Mouse Transfer](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)<br>
-[IACUC protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)<br>
+- [Mouse Transfer](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)<br>
+- [IACUC protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)<br>
 
 
 
@@ -61,15 +61,15 @@ Analysis <br>
 - [Transient kinetic analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)<br>
 
 ###  **Microscopy**
-[Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
+- [Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
 
 ###  **Histology**
-[Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
+- [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))
 
 ###  **Bonsai workflows**
-[Getting Started](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)<br>
-[Capture triggered recording](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)<br>
-[Real Time Place Preference](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)
+- [Getting Started](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)<br>
+- [Capture triggered recording](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)<br>
+- [Real Time Place Preference](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)
 
 
 ### **Devices**
