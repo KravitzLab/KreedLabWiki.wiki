@@ -126,4 +126,6 @@ Analysis <br>
 [Bambu Studio tips](https://github.com/KravitzLab/KreedLabWiki/wiki/BambuStudio)
 
 ### Protein Biotinylation and Western blot
+[Biotinylation](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)<br>
+[Western Blot](https://github.com/KravitzLab/KreedLabWiki/wiki/Western_Blot)
 
