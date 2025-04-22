@@ -16,6 +16,10 @@ Script tutorial:
 
 ![image](https://github.com/user-attachments/assets/b10ecf01-3ca7-4183-b2e6-ed0551be6f2b)
 - We first apply a crop to fit the camera's tracking field of view to the dimensions of the arena. If we inspect the crop properties, we can see the dimensions of the cropped field in terms of pixels, the most important field here to check is the width, because we will use that information to determine when stimulation is triggered when the subject is at a specific point in the x/y space. Half of the width of the crop segments the arena symmetrically.
+![image](https://github.com/user-attachments/assets/4e0ec038-8dff-4143-a5a4-745a28f7156e)
+![image](https://github.com/user-attachments/assets/3c3b03fb-a135-4410-954d-1198085f3d7c)
+![image](https://github.com/user-attachments/assets/72ae92d6-e327-491a-a9a6-45c050e25ea4)
 
+- Adjust the HsvThreshold node to achieve the desired segmentation of your subject for centroid tracking. You can also play with the camera exposure settings and white balance as well. 
 
 Analysis: 
