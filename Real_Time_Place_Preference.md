@@ -22,4 +22,11 @@ Script tutorial:
 
 - Adjust the HsvThreshold node to achieve the desired segmentation of your subject for centroid tracking. You can also play with the camera exposure settings and white balance as well. 
 
+![image](https://github.com/user-attachments/assets/97b6a773-c353-4051-be59-a81d1a441760)
+![image](https://github.com/user-attachments/assets/2bb19b43-0ef9-4fc2-9b26-4df4c6d0b3b4)
+![image](https://github.com/user-attachments/assets/9fe94e2f-3692-49df-8bf4-4d68f9125621)
+
+- The LessThanOrEqual node is important in setting when stimulation happens. You can see here it is configured at the half point (in pixels) of the crop x-dimensions (width). LessThanOrEqual configures the stimulation to be activated when the centroid x position is on the left side. You can change this node to GreaterThanOrEqual to flip the stimulation contingency to the right. When wiring up the hardware for triggering your stimulation device through Bonsai, be sure to set the correct COM port and pin based on your hardware wiring. 
+
+
 Analysis: 
