@@ -123,7 +123,7 @@ Analysis <br>
 [OXY Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)
 
 ### **3D printing**
-[Bambu Studio tips](https://github.com/KravitzLab/KreedLabWiki/wiki/BambuStudio)
+[Bambu Studio tips](https://github.com/KravitzLab/KreedLabWiki/wiki/Bambu-Studio-tips)
 
 ### Protein Biotinylation and Western blot
 [Biotinylation](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)<br>
