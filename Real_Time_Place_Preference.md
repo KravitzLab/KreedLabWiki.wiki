@@ -12,5 +12,8 @@ Experimental execution:
 - Save files, clean chamber for next mouse. 
 
 Script tutorial: 
+![image](https://github.com/user-attachments/assets/57e688cd-634e-46be-9c7c-b364715a3043)
+
+
 
 Analysis: 
