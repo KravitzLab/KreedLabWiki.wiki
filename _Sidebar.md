@@ -69,6 +69,8 @@ Analysis <br>
 ###  **Bonsai workflows**
 [Getting Started](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)<br>
 [Capture triggered recording](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)
+[Real Time Place Preference](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)
+
 
 ### **Devices**
 - [Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
