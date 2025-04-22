@@ -11,4 +11,6 @@ Experimental execution:
 - Run a 30 minute ON period with stimulation applied to a specific side (left, right, arbitrary choice but keep track of the stimulated side)
 - Save files, clean chamber for next mouse. 
 
+Script tutorial: 
+
 Analysis: 
