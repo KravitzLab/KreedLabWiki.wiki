@@ -1,6 +1,7 @@
-Below is code on how to create video clips based on a visual trigger. In this example, a tumble feeder is flashing a blue LED when a mouse touches the feed bars. This code will take a larger video file and create clips around these blue flashes. This code can be adapted to create clips based on other triggers, such as a BNC pulse or movement within a region of interest.
+Below is code on how to create video clips with behavioral timestamps noted in a strip plot.  In this example, a tumble feeder is flashing a blue LED when a mouse touches the feed bars. This code will take a large video file (multiple hours) and create small clips around each blue flash, and add a strip plot to the top to reflect timing of blue flashes. Click [HERE](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonCode/VideoClipMaker.py) for a full .py file of this code
 
-Click [HERE](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonCode/VideoClipMaker.py) for a full .py file of this code
+This is an example of the final video:  
+<img src="https://github.com/KravitzLab/KreedLabWiki/blob/main/images/TumbleFeeder-optimized.gif?raw=true" width="600">
 
 # ROI Setup
 This section of code allows you to move your ROI within your video. The purpose of this was to limit the search for blue light flashes to the LED only. When you run this code on your video, it will produce a .jpg file showing your ROI as a red square. Change the values of the ROI until you are only capturing your visual trigger. 
