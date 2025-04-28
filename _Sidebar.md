@@ -125,6 +125,10 @@ Analysis <br>
 ### **3D printing**
 [Bambu Studio tips](https://github.com/KravitzLab/KreedLabWiki/wiki/Bambu-Studio-tips)
 
+### **Video processing**
+[Overlay digital pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Digital)  
+[Overlay analog trace](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Analog)  
+
 ### Protein Biotinylation and Western blot
 [Biotinylation](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)<br>
 [Western Blot](https://github.com/KravitzLab/KreedLabWiki/wiki/Western_Blot)
