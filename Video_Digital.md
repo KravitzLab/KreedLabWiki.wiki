@@ -11,6 +11,8 @@ This section of code allows you to move your ROI within your video. The purpose 
 # Clip making
 Once your ROI is set, copy and paste the values into this section of code. This code takes your larger video and creates smaller clips when the stimulus is detected. Depending on the size of your video, this part can take a long time. Again, this code can be changed to create clips based on other inputs. 
 
+![image](https://github.com/user-attachments/assets/76fe17b2-d5f5-4da7-a277-62e7a4966287)
+
 ![image](https://github.com/user-attachments/assets/bb2634b5-315a-4036-8783-81f89f0a058c)
 
 # Blue light timestamp getter
