@@ -23,4 +23,6 @@ Once you have clips made and you have selected a specific clip, you can run this
 # Graph based on timestamps
 This is the final section of code, which is used to create a graph on top of your video, showing different parameters of your stimulus. Here I am using it to show touches and meals. Touches are the raw stimulus timestamps, while meals are classified based on the timepoints of those touches. This graph can be changed to show anything and allows for a lot of customization. 
 
+![image](https://github.com/user-attachments/assets/c9402044-0c0a-47e0-9e05-cd7bd1b3abee)
+
 ![image](https://github.com/user-attachments/assets/59023424-e98f-4519-838b-261ec41ddcc7)
