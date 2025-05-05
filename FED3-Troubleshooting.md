@@ -15,6 +15,8 @@ Jamming is a potential problem with any pellet dispenser. If FED3 jams, remove a
 
 ### The date and time on my FED3 are wrong
 The date and time are set on the real time clock (RTC) chip and maintained with a CR1220 coin cell battery that should last 3-5 years. If the battery has died or is not inserted correctly you may see a time of "165/165/2165" or corrupted values on the screen in place of the time.  If this happens, replace the CR1220 battery. 
+![FED3 change coin cell](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/FED3_ChangeCoinCell.gif?raw=true)
+
 
 If the clock seems to work but the time is set incorrectly, you can adjust the time. For small edits (<4 hours) FED3 has an on-board function to adjust the clock.  Hold both pokes at startup and you will enter an editing mode where you can set the device number and clock.
 
