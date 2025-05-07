@@ -111,6 +111,8 @@ Analysis <br>
 - [Gold plating with NanoZ](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)
 - [In vivo ephyz recording](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
+- [Adding cannulas to arrays/fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)
+
 
 ### **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
