@@ -121,7 +121,7 @@ Analysis <br>
 ### **1P Imaging With Mightex OASIS**
 - [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#overview)<br>
 - [Acquisition](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#acquisition)<br>
-- [Analysis (Minian CNMF](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#Analysis)<br>
+- [Analysis (Minian CNMF)](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#Analysis)<br>
 
 ### **Pharmacology**
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
