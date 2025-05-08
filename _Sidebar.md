@@ -113,11 +113,15 @@ Analysis <br>
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)<br>
 - [Adding cannulas to arrays/fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)
 
-
 ### **Miniscopes**
 [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)<br>
 [Experiment Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)<br>
 [Minian](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)<br>
+
+### **1P Imaging With Mightex OASIS**
+- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#overview)<br>
+- [Acquisition](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#acquisition)<br>
+- [Analysis (Minian CNMF](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#Analysis)<br>
 
 ### **Pharmacology**
 [Overview](https://github.com/KravitzLab/KreedLabWiki)<br>
