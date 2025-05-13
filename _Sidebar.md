@@ -50,6 +50,7 @@
 - [mCherry/YFP](https://github.com/KravitzLab/KreedLabWiki/wiki/ControlViruses.md)<br>
 - [retroCre](https://github.com/KravitzLab/KreedLabWiki/wiki/RetroCre.md)<br>
 
+#
 
 ### **Photometry**
 Acquisition <br>
@@ -60,6 +61,8 @@ Analysis <br>
 - [Signal preprocessing](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_preprocessing.ipynb)<br>
 - [Behavioral event analysis](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_behavioral_event_analysis.ipynb)<br>
 - [Transient kinetic analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)<br>
+
+#
 
 ###  **Microscopy**
 - [Microscopy](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)
@@ -73,6 +76,7 @@ Analysis <br>
 - [Real Time Place Preference](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)<br>
 - [Capture triggered recording](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)
 
+#
 
 ### **Devices**
 - [Installing the Arduino IDE](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)<br>
