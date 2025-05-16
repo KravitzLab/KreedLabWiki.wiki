@@ -13,5 +13,5 @@ _Note : The antibody works very VERY well at 1:1000, it should probably work at 
 4)	Mount the brain slices 
 
 
-Example : 
+# Example : 
 ![image](https://github.com/user-attachments/assets/c795bbdf-b55c-49df-86e3-26529e5c0059)
