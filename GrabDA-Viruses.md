@@ -52,6 +52,6 @@ Dilution : No
 Injection site : 
 AP :  1.6 ; ML : 0.96 ; DV : -4.00
 
-### Photometry signal
+### Photometry signal after 15 days
 
 ![image](https://github.com/user-attachments/assets/0d77db2a-ff4b-4cb9-96fc-15df3fae57b2)
