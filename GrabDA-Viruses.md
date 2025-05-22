@@ -5,7 +5,7 @@
 * Red shifted Grab DA : pAAV-hsyn-GRAB_rDA1m (https://www.addgene.org/140556/) ; Last ordered in august 2022. 
 * Green shifted Grab DA : pAAV-hSyn-GRAB-gDA3m (https://www.addgene.org/208698/); Last ordered in march 2025.
 
-Both viruses work. Since the green shifted Grab DA is a 3rd generation, it is deemed more suitable for experiments than the red shifted virus. H
+Both viruses work. Since the green shifted Grab DA is a 3rd generation, it is deemed more suitable for experiments than the red shifted virus. 
 
 ## Green shifted virus
 ### Injection site 
