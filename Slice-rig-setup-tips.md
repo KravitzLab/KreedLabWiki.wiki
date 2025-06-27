@@ -60,3 +60,33 @@ To help yourself out, you should limit the length of tubing between the heater a
 
 _Heater install notes_: Scientifica heaters are controlled with LinLab software and interface with the computer via a Scientifica control rack. On Elder Rig, the drivers for this rack had to be manually installed. [Here](https://www.scientifica.uk.com/products/scientifica-linlab-2) is a link to download LinLab and the driver setup package should they be needed in the future. _Further note_: Elder rig must run version 3 of LinLab as it has a newer control box for the manipulators that is not compatible with earlier versions.
 
+## Manipulator setup:
+This can take some time and a Goldilocks mindset. The PatchStar [manual](https://www.alascience.com/products/pdf/Patchstar-manualnew.pdf) provides a good overview as well as tips for “Troubleshooting manipulator instability” that are worth reading proactively. 
+
+There are a few locking mechanisms or “stops” that can help with reproducibility from cell-to-cell and year-to-year. There is typically less mechanical drift when the manipulator resides in these positions. It is possible to carefully position your headstage/pipette without using these; however, it is nice to have easily found “safe” locations when exchanging pipettes in low-light conditions or with aging eyes. 
+
+You can use other rigs as a reference to place the manipulators on the stage and adjust the positions of the brackets that hold the headstages. The angle of the manipulator is less straightforward to transfer from rig to rig. We have a digital level device that makes it easy [picture]. ~25-30 degrees is a good starting point. 
+
+<img src="https://github.com/user-attachments/assets/e64aaa16-1d9b-4cbe-89b7-73407c548d1a" width="300">
+
+Test out your manipulator position by placing your harp (possibly with a spare slice) in ACSF. Arrange things in what would be a typical recording configuration. Pull a couple of pipettes. 
+
+Set your x-axis motor to be at the far end of its travel away from the chamber and your z-axis motor to be all the way up. This will be a convenient “home out” position for exchanging pipettes. You can set this by holding the “H out” button on the control cube for at least 3 seconds. Now, with one click of this button you can easily get back here. 
+
+Place a pipette in the holder. You should be able to slide the headstage holder to the end of the rail (against the stop screws) without crashing into the objective, the stage, or anything else. If this is not possible, adjust something. Small adjustments can be made by sliding the position of the headstage on the holder. Larger adjustments may require adjusting the position of the rail against the vertical rotation plate.
+
+<img src="https://github.com/user-attachments/assets/bda1091c-7bb6-4d29-9ec5-4805cc471f23" width="400">
+<img src="https://github.com/user-attachments/assets/33c9388a-9830-4ae3-9703-99cbd61eb49f" width="400">
+
+Pipette lengths can vary, so it’s a good idea to make sure that this home position is safe from crashes with a relatively long pipette.
+
+Next, make sure you can position your pipette under the objective. If the angle of the pipette is too steep, the pipette will run into the objective and bend down such that it is out of focus (or break). On the other hand, if the angle of the pipette is too shallow, it may run into your harp or patching below the surface of the slice may be difficult due to tissue displacement. Setting this angle is often the most finicky step. Take care of it early in the process and make note of the angle that is compatible with your stage and objective’s working distance.
+
+
+![pipette angle diagram](https://github.com/user-attachments/assets/d331adac-c5f7-4c85-9f9b-1b7e7834fdbe)
+
+Next, make sure your pipette can be lowered to the bottom of the chamber or reach well below the surface of the slice. 
+
+Finally, make sure the pipette can travel to the far end of the chamber (or as far as you may reasonably want to patch) and similarly, make sure the travel in the y-position is sufficient to get everywhere you want to go.
+
+Work on a rig long enough and at some point you’ll need to send in a manipulator for repair, swap out a suspicious headstage, or move a manipulator to access something in the back of the rig. To facilitate reinstallation, document your manipulator position with a photo and/or written notes.
