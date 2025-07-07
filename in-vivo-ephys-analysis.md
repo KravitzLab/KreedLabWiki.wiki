@@ -1,55 +1,80 @@
 # Using Plexon OffLine Sorter for spike sorting
 
 Background:
-Chronic extracellular recording is a powerful tool for correlating changes in neuronal firing with changes in the behavior or environment of an animal.  With this technique, it is possible to isolate spikes from a single unit or to record “multiunit” activity from several units together.  Depending on the experimental goals, multiunit activity may be as useful as single unit activity, and is easier to acquire.  Identifying multiunit activity in the recording is also useful for statistical quantification of the quality of single unit recordings (ie: are the “single unit” waveforms statistically different from the “multiunit” waveforms?).  This document will cover the theory underlying spike sorting, how to process data in Plexon Sort Client and Offline Sorter, and how to quantify the quality of single unit recordings.
+Chronic extracellular recording is a powerful tool for correlating changes in neuronal firing with changes in the behavior or environment of an animal.  With this technique, it is possible to isolate spikes from a single unit or to record “multiunit” activity from several units together on one electrode.  Depending on the experimental goals, multiunit activity may be as useful as single unit activity, and is easier to acquire.  Identifying multiunit activity in the recording is also useful for statistical quantification of the quality of single unit recordings (ie: are the “single unit” waveforms statistically different from the “multiunit” waveforms?).  [This spike sorting protocol](https://github.com/KravitzLab/KreedLabWiki/blob/main/Protocols/Spike%20Sorting%20using%20Plexon%20Offline%20Sorter%20(2).doc) covers the theory underlying spike sorting, how to process data in Plexon Sort Client and Offline Sorter, and how to quantify the quality of single unit recordings.  
+
+Highlights of the document are covered below:  
 
 
+***
+## 1. Spike sorting.
 The Plexon ephys system records raw waveforms during acquisition.  We will use Plexon "OffLine Sorter" to sort these waveforms into unique shapes.
-
 ![image](https://github.com/user-attachments/assets/a27e5d0a-9225-4e0e-ab18-272fa5556431)
 
+***
 
-## [OffLine Sorter Manual](https://plexon.com/wp-content/uploads/2020/01/Offline-Sorter-v4-User-Guide.pdf)
-### Data pre-processing
-If you have a really long recording where you've done different manipulations at different timepoints, it's better to break the file into chunks. 
+## 2. Limiting data to improve spike sorting
+In practice, we often record much more data than we use in our final analysis.  This can include extended baseline periods before or after the recording, or manipulations that end up not being useful and are excluded from the analysis of each unit.  Because of waveform variability and drift, these “unused” time periods will add variability to the cluster sorting, and removing them will clean things up.  Often the actual analysis periods may not be known up front, but once these are known it is worth the effort to redo the spike sorting on just the time periods you care about in the recording.
 
-To open a recorded file, click "File > Open":
-
-<img width="240" alt="Screenshot 2024-04-02 at 17 01 09" src="https://github.com/KravitzLab/KreedLabWiki/assets/59930030/277e3329-1e65-4c4d-b96d-34f7e4cad76a">
-
-If the file size is really large, it might take a bit for the file to load. Once loaded, go to "Tools > Interval Selection":
-
-<img width="391" alt="Screenshot 2024-04-02 at 17 04 12" src="https://github.com/KravitzLab/KreedLabWiki/assets/59930030/e244d442-0a4f-445c-ab5a-e55b8b1375a3">
-
-There are many options here for how you want to break the file. Once you select the one that suits your need, the next step is to delete pre-selected unit by right clicking on the unit and hit "Delete All Units". Repeat for all channels.
-
-![Screenshot 2024-04-05 at 11 27 00](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/2d66f116-04dc-4085-a9a0-ab75648a127c)
-
-Now, to invalidate waveforms that are artifacts across all channels, go to "Tools > Invalidate Cross-Channel Artifacts":
-
-![Screenshot 2024-04-05 at 11 31 17](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/bed52bb5-1922-444a-b723-8e8bae2cbd82)
-
-Following Lex's protocol, keep the "40 ticks" and "30%", then click "OK":
-
-![Screenshot 2024-04-05 at 11 32 35](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/a7ac2635-0a8f-44bd-93a7-cb480f2e8e3e)
-
-Then a window asking if you want to invalidate the artifacts will pop up. Say yes, and the program will start to do its thing and the process may take a while:
-
-![Screenshot 2024-04-05 at 11 34 22](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/3f704391-0793-4b6b-af4b-d988673eef03)
-
-Once the process has completed, go through each channel and invalidate waveforms that looks non-physiological (e.g., flattened top/bottom like the one circled in the figure below). Click "Invalidate Wfs" for all artifacts like that that didn't get picked up by the program. 
-
-![Screenshot 2024-04-05 at 11 49 57](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/c8dfb05e-958d-4233-8923-41c7d67cd269)
-
-Once the artifacts are invalidated, re-calculate PCA for each channel by going to "Tools > Recalculate the Principal Components":
-
-![Screenshot 2024-04-09 at 13 22 44](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/bbeca71b-d2bf-4dfb-b9a8-169546957b8c)
-
-When the window pops up, use the following setting and make sure to click "Apply" then "OK" to make sure the settings are saved:
-
-![Screenshot 2024-04-09 at 13 24 46](https://github.com/KravitzLab/KreedLabWiki/assets/59930030/c30c04fb-0feb-47e1-b92d-c7eccac57537)
+To select which periods you want to retain before cluster sorting click Tools>Interval Selection:  
+![image](https://github.com/user-attachments/assets/34e4735f-0c8a-44da-8929-13ad55c5cd02)
 
 
+***
 
-# Using NeuroExplorer
-## [NeuroExplorer Manual](https://plexon.com/wp-content/uploads/2017/06/NeuroExplorer-v5-Manual.pdf)
+## 3. Artifact rejection  
+Despite using differential recording (the signal from each electrode is subtracted from a reference electrode) artifacts can still occur on all channels.  These can be movement related or generated by nearby equipment.  While it is best to mitigate these issues before recording, this is not always possible.  Instead, these must be “invalidated” afterwards.  Offline Sorter retains “invalidated” waveforms, but will not visually display or include them in any future analyses.  This is important because they can interfere with your ability to see the clustering of more relevant waveforms, as well as statistical analyses of these waveforms if left in. I find that these values (40 ticks, 30%) work well and would recommend not changing them to keep the processing consistent with other data.  After clicking OK it will ask you again if it’s OK to invalidate the artifacts.  Depending on the file size, this step can take a while (up to 30 minutes), and you might not get any feedback from Offline Sorter that it’s doing anything.  It may look frozen up but it’s not - just let it run until it’s done.
+
+![image](https://github.com/user-attachments/assets/48c66190-6084-43f6-8d50-07db8947699d)
+
+***
+
+## 4. Generate and sort clusters
+
+To sort units, click ‘Add Unit’, and circle the cluster of points for each unit.  Finer adjustments can be made with the ‘Add Wfs’ and ‘Remove Wfs’ buttons.  
+![image](https://github.com/user-attachments/assets/d6c0c6db-312f-4a1a-8258-cb5b3879cf9f)
+
+Once you have the putative clusters identified, use the ‘Template Sort’ feature to let Offline Sorter assign spikes to each unit.  This method uses a simple nearest neighbor matching algorithm in PCA space.
+![image](https://github.com/user-attachments/assets/ebdbf718-8a21-4fde-a769-bb1f050afbf4)
+
+The stringency of each cluster can be adjusted by setting thresholds on the unit templates below the waveform view.  Continue adding and removing waveforms, and adjusting the template stringency until you’re happy with the cluster sorting.  
+![image](https://github.com/user-attachments/assets/8814000a-7cbe-45d6-ac98-264eb0c447f5)
+
+For consistency, sort the multiunit activity as unit A, and putative single units as units B, C, D, etc.  Even if you’re not interested in multiunit activity, it is important to define the multiunit activity as a unit so that the software can make statistical comparisons of unit quality.  For channels that only have “multiunit” activity (as in the example below), depending on your final analyses it still may be useful to select it and export timestamps.  
+![image](https://github.com/user-attachments/assets/999505ab-c5c4-4201-ac4b-8ae8de3ddf1e)
+
+***
+
+## 5. Evaluate clusters to determine if they contain single or multiunit activity
+
+To start with, two simple parameters should minimally be satisfied for all putative single units.  In general, the electrodes we use record ~30uV peak-peak noise band.  I look for units that are at least 3x this noise band, or ~90uV at a minimum.  The amplitude of sorted clusters can be estimated from the grid on the 2D waveform view.  Plexon also allows you to set a reference inter-spike-interval period, and calculates the % of spikes that violate this period.  I set this to 1msec, and look for no more than 0.1% of all spikes to violate this.  This number appears in the top left of the waveform template.  The exact number of violations can also be found in the View>Info Grid Views>Stats page.
+
+![image](https://github.com/user-attachments/assets/6f4b76c7-3d16-4a2e-bb3b-2ec5655cd21e)
+
+
+If a putative unit cluster does not satisfy these two conditions, I add it into the multiunit “unit a” at this point.  On any recording channel, there may be single unit activity, multiunit activity, and “noise”.  For this purpose, the statistical comparison that is most meaningful is whether the single unit is significantly separated from the multiunit activity, which we are defining as unit a.  To get Offline Sorter to calculate clustering statistics, first go to Tools>Options>Stats and click on the options to calculate stats after each change, and calculate advanced stats. 
+
+![image](https://github.com/user-attachments/assets/e09b821c-1d36-4e88-9677-591dd3e15374)
+
+To visualize the stats in real time as you sort you have to turn on two options in the “right click” menu.  To access this menu, hold the ‘Alt’ key as you right click over the 2D cluster view.  Click on ‘Show Statistics’, and ‘Show Cluster Quality’.  Finally, it is useful to keep the View>Info Grid Views>Stats page open at all times to view the pairwise stats between all clusters.
+![image](https://github.com/user-attachments/assets/e4bb3030-333a-48f9-b79e-9986f4759a18)
+
+This will place 5 sorting statistics in a bar directly below the cluster scatter plots.  These statistics are a MANOVA, J3, PseudoF, Davies-Bouldin, and Dunn statistics.  A great overview of these statistics, and how to evaluate them can be found here (especially see supplemental text): [3].  Information on how these statistics are calculated is also in section 5-27 of the Offline Sorter manual.  Here are some rules of thumb for using these stats to evaluate clusters.
+
+In brief, the goal here is to compare each putative single unit cluster to the multiunit cluster, and decide if it is significantly different enough to call a single unit.  The MANOVA performs a parametric statistical test of whether the multivariate data in each cluster is significantly different from the other clusters.  At a minimum, the pairwise stats between the multiunit ‘unit a’ and any putative clusters should always be significant.  This is really the only “necessary” statistic that I use for determining if a cluster is a single unit.  However, it is useful to look at the other statistics.
+
+The J3 statistic describes a ratio of within cluster to between cluster variance.  In general, values over 1 are good, and values under 1 are bad.  However, when the multiunit cluster is very large (if it contains a few “almost” single units in it) and the single unit is compact, the J3 value will be low.  Therefore, I won’t exclude a unit for a low J3 value.  The PseudoF stat is a normalized version of the J3, while the Davies-Bouldin and Dunn stats are alternative ratios of within-cluster to between cluster variance.  In general, D-B values below 0.5 reflect good clustering, and values above 0.5 represent poor clustering.  However, the J3 appears to be a better indicator of this [3].  
+
+In summary, a “single unit” should satisfy the following requirements:
+-	Amplitude greater than 90uV
+-	Less than 0.1% of spikes violating a 0.1sec ISI
+-	Significant pairwise MANOVAs between all clusters
+-	While not necessary, a J3 >1 is also an indicator of good clustering.
+
+Despite these stats not being “necessary” for single unit identification, a good recommendation from [3] is to report the average and distribution of J3 and D-B values for all sorted “single units”.  
+
+
+
+
+
+
