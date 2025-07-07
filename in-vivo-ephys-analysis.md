@@ -74,6 +74,19 @@ In summary, a “single unit” should satisfy the following requirements:
 Despite these stats not being “necessary” for single unit identification, a good recommendation from [3] is to report the average and distribution of J3 and D-B values for all sorted “single units”.  
 
 
+***
+
+## 6. Export finished files
+
+When you are done, you can export 3 things:
+
+1)	Export the file to a new .PL2 file.  In this step I like to unclick the ‘Export Invalidated Waveforms’ option to discard all of the waveforms you invalidated that were artifacts, and those that are outside your analysis windows.  For the purposes of data sharing this is a much nicer file to give someone, instead of explaining why certain data was invalidated and how they can replicate your invalidation steps.  
+
+![image](https://github.com/user-attachments/assets/5843a43e-0b34-40bf-adef-5102dbab2c68)
+
+2)	Export a Nex file that can be easily opened in Neuroexplorer.  In Neuroexplorer, remember that all ‘a’ units are multiunit activity.  These can be deleted in Neuroexplorer if you know you won’t use them.
+
+3)	Finally, export summary sorting statistics to the same excel sheet by clicking File>Export Per Channel Data.  If you don’t change the name this will append these stats to your waveform sheet, where you can set up some simple calculation columns to generate waveform amplitudes, durations, and average sorting stats for each experiment.
 
 
 
