@@ -1,6 +1,14 @@
-# Currently still editing this page...
 # Using Plexon OffLine Sorter for spike sorting
-Before analyzing the data using NeuroExplorer, we need to use Plexon OffLine sorter to spike sort raw data. Make sure to always store another copy of the raw data somewhere else (e.g., Box Drive) just in case.
+
+Background:
+Chronic extracellular recording is a powerful tool for correlating changes in neuronal firing with changes in the behavior or environment of an animal.  With this technique, it is possible to isolate spikes from a single unit or to record “multiunit” activity from several units together.  Depending on the experimental goals, multiunit activity may be as useful as single unit activity, and is easier to acquire.  Identifying multiunit activity in the recording is also useful for statistical quantification of the quality of single unit recordings (ie: are the “single unit” waveforms statistically different from the “multiunit” waveforms?).  This document will cover the theory underlying spike sorting, how to process data in Plexon Sort Client and Offline Sorter, and how to quantify the quality of single unit recordings.
+
+
+The Plexon ephys system records raw waveforms during acquisition.  We will use Plexon "OffLine Sorter" to sort these waveforms into unique shapes.
+
+![image](https://github.com/user-attachments/assets/a27e5d0a-9225-4e0e-ab18-272fa5556431)
+
+
 ## [OffLine Sorter Manual](https://plexon.com/wp-content/uploads/2020/01/Offline-Sorter-v4-User-Guide.pdf)
 ### Data pre-processing
 If you have a really long recording where you've done different manipulations at different timepoints, it's better to break the file into chunks. 
