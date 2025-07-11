@@ -22,10 +22,7 @@
 
 - [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
-- [Common KREED lab IACUC policies 2022](https://github.com/KravitzLab/KreedLabWiki/files/12580129/Common.KREED.lab.IACUC.policies.2022.pdf)  
-- [Images-Photos-or-Videos-of-Animals](https://github.com/KravitzLab/KreedLabWiki/files/12580228/Images-Photos-or-Videos-of-Animals.pdf)  
-- [Standards for Housing Rats and Mice](https://github.com/KravitzLab/KreedLabWiki/files/12580235/Standards_for_Housing_Rats_and_Mice_in_Laboratories.pdf)  
-- [Cage Check 2021](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
+- [Cage Check](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
 - [Mouse Numbering System](https://github.com/KravitzLab/KreedLabWiki/files/12580229/mousenumberingsystem.pdf)  
 
 ---
@@ -35,12 +32,6 @@
 ### ✂️ Surgical Protocols   
 - [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
-
-
-### Cleaning SOPs 
-- [Cleaning SOP for ALL Behavior Equipment](https://github.com/KravitzLab/KreedLabWiki/files/12580391/Cleaning.SOP.for.ALL.Behavior.equipment.pdf)  
-- [Cleaning SOP for ALL Behavior Rooms](https://github.com/KravitzLab/KreedLabWiki/files/12580393/Cleaning.SOP.for.ALL.Behavior.Rooms.pdf)  
-
 
 ### 🍬 Glucose tolerance testing  
 - [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
@@ -73,7 +64,6 @@
 
 ### 🧪 Pharmacology
 
-- [Overview](https://github.com/KravitzLab/KreedLabWiki)  
 - [IP Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
 - [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
 
