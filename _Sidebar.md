@@ -32,8 +32,6 @@
 
 ## 🧪 Experimental Protocols
 
-### 🐁 Animal Procedures
-
 ### ✂️ Surgical Protocols   
 - [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
