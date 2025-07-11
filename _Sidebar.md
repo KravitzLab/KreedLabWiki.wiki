@@ -4,31 +4,27 @@
 
 ## 📘 Lab Policies & General Information
 
-- [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
 - [Onboarding Guide](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)  
+- [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
-- [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
 - [Software Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)  
-- [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
-- [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
-
-**General Resources**  
 - [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
 - [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)  
 - [DCM Pharmacy Directions](https://github.com/user-attachments/files/17756701/Directions.to.stockroom.docx)  
 - [Shipping Viral Vectors](https://github.com/user-attachments/files/17804193/How.to.ship.Viral.vector.in.dry.ice.docx)  
+- [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
+- [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
+- [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
 
 ---
 
 ## 🐭 Animal Policies & Protocols
 
-- [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
 - [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
+- [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
 - [Common KREED lab IACUC policies 2022](https://github.com/KravitzLab/KreedLabWiki/files/12580129/Common.KREED.lab.IACUC.policies.2022.pdf)  
 - [Images-Photos-or-Videos-of-Animals](https://github.com/KravitzLab/KreedLabWiki/files/12580228/Images-Photos-or-Videos-of-Animals.pdf)  
 - [Standards for Housing Rats and Mice](https://github.com/KravitzLab/KreedLabWiki/files/12580235/Standards_for_Housing_Rats_and_Mice_in_Laboratories.pdf)  
-- [Reporting Sick and Dead Animals in Satellite Facilities](https://github.com/KravitzLab/KreedLabWiki/files/12580248/Reporting.Sick.and.Dead.Animals.in.Satellite.Facilities.pdf)  
-- [Cage Return Sign MCS](https://github.com/KravitzLab/KreedLabWiki/files/12580247/Cage.Return.Sign.MCS.pdf)  
 - [Cage Check 2021](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
 - [Mouse Numbering System](https://github.com/KravitzLab/KreedLabWiki/files/12580229/mousenumberingsystem.pdf)  
 
@@ -38,14 +34,18 @@
 
 ### 🐁 Animal Procedures
 
-- [Surgical Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery)  
-- [Non-Surgical Procedures](https://github.com/KravitzLab/KreedLabWiki/wiki/Non%E2%80%90Surgical-Procedures)  
-- [Kreed Lab Non-Surgical Procedures 2022 (PDF)](https://github.com/KravitzLab/KreedLabWiki/files/12580125/Kreed.lab.non-surgical.procedures.2022.pdf)  
-- [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
+### ✂️ Surgical Protocols   
+- [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
+- [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
 
-**Cleaning SOPs**  
+
+### Cleaning SOPs 
 - [Cleaning SOP for ALL Behavior Equipment](https://github.com/KravitzLab/KreedLabWiki/files/12580391/Cleaning.SOP.for.ALL.Behavior.equipment.pdf)  
 - [Cleaning SOP for ALL Behavior Rooms](https://github.com/KravitzLab/KreedLabWiki/files/12580393/Cleaning.SOP.for.ALL.Behavior.Rooms.pdf)  
+
+
+### 🍬 Glucose tolerance testing  
+- [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
 
 ### 🧬 Virus Injections
 
@@ -92,6 +92,10 @@
 
 ## 📊 Data Analysis
 
+### Statistical power
+- [Statistical Power](https://github.com/KravitzLab/KreedLabWiki/wiki/Statistical-Power)  
+
+
 ### FED3
 
 - [Concatenating FED3 Files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)  
@@ -116,15 +120,14 @@
 - [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)  
 - [Post-patching IHC](https://github.com/KravitzLab/KreedLabWiki/wiki/VTA-Biocytin-protocol-adapted-from--Swietek-et-al)  
 - [PPR with ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)  
-- [Statistical Power](https://github.com/KravitzLab/KreedLabWiki/wiki/Statistical-Power)  
 
 **In Vivo**  
-- [Array Construction & Implantation](https://github.com/KravitzLab/KreedLabWiki/wiki/Multi%E2%80%90Site-Recording)  
+- [Electrode array construction](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-array-for-multisite-recording)  
+- [Attaching fibers to Inn NeuroPhys arrays](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)  
 - [NanoZ Impedance Testing](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance)  
 - [NanoZ Gold Plating](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)  
 - [Recording Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)  
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)  
-- [Cannula Attachment](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)  
 
 ---
 
