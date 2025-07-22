@@ -28,11 +28,15 @@ Most onboarding steps are laid out above, beginning with general information and
 * link to Learn @ work
 
 ## Clocking hours
-
+When starting work day, login to workday while connected to WUSM-secure wifi and open the "Time" tab, under the Time Clock tab select the "Check in" button, this will clock you in.
+When ending work day, login to workday and under the same Time Clock tab select the "Clock out" button, this will clock you out.
 # Learn @ Work
 
 # Animal Facility access
-Contact DCM 
+First download and fill out the Card Access Request Form, you will need; 
+
+the number of the rooms you will be requesting access for, the building in which they are located, the PI Protocol number, PI Name, and their signature. 
+
 # Miscellaneous
 * Box
 * Google calendars
