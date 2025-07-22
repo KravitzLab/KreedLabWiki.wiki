@@ -28,12 +28,12 @@ Most onboarding steps are laid out above, beginning with general information and
 * link to Learn @ work
 
 ## Clocking hours
-When starting work day, login to workday while connected to WUSM-secure wifi and open the "Time" tab, under the Time Clock tab select the "Check in" button, this will clock you in.
-When ending work day, login to workday and under the same Time Clock tab select the "Clock out" button, this will clock you out.
+When starting the work day, login to workday while connected to WUSM-secure wifi and open the "Time" tab, under the Time Clock tab select the "Check in" button, this will clock you in.
+When ending the work day, login to workday and under the same Time Clock tab select the "Clock out" button, this will clock you out.
 # Learn @ Work
 
 # Animal Facility access
-First download and fill out the Card Access Request Form, you will need; 
+First download and fill out the [Card Access Request Form](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/DCM%20Card%20Access%20Request%20Form%20-%202025.pdf), you will need; 
 
 the number of the rooms you will be requesting access for, the building in which they are located, the PI Protocol number, PI Name, and their signature. 
 
