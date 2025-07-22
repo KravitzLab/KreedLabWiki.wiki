@@ -34,8 +34,7 @@ When ending the work day, login to workday and under the same Time Clock tab sel
 
 # Animal Facility access
 First download and fill out the [Card Access Request Form](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/DCM%20Card%20Access%20Request%20Form%20-%202025.pdf), you will need; 
-
-the number of the rooms you will be requesting access for, the building in which they are located, the PI Protocol number, PI Name, and their signature. 
+The number of the rooms you will be requesting access for, the building in which they are located, the PI Protocol number, PI Name, and their signature. 
 
 # Miscellaneous
 * Box
