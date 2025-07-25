@@ -117,6 +117,7 @@
 - [NanoZ Gold Plating](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)  
 - [Recording Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)  
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)  
+- [Electrode lesions for histology](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-lesions)  
 
 ---
 
