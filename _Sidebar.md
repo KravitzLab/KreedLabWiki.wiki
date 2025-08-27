@@ -62,7 +62,7 @@
 
 - [Microscopy Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)  
 - [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))  
-- [Localizing viruses and fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/Histology)  
+- [Localizing viruses and fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizating injections and fibers)  
 
 
 ### 🧪 Pharmacology
