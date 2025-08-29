@@ -86,6 +86,10 @@
 ### Statistical power
 - [Statistical Power](https://github.com/KravitzLab/KreedLabWiki/wiki/Statistical-Power)  
 
+### Von Frey testing
+- [Von frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)  
+- [Von frey analysis](https://colab.research.google.com/drive/1vlaetNtU9JnOM2yRfeT1rH2AbtVr8LJv?usp=sharing)  
+
 
 ### FED3
 
