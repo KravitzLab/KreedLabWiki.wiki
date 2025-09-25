@@ -7,3 +7,5 @@
 ## Mice should be weighed before surgery, and weekly for as long as the green card remains on the cage, with weights noted on the back of the card
 
 ## After monitoring is complete (minimum of 7 days), remove green card from the cage and give it to Gargi Basu Chatterjee.
+
+![alt](https://github.com/user-attachments/assets/8766947b-c195-4861-9aba-5a29b7ab018e)
