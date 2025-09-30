@@ -11,11 +11,12 @@
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/be477938-bbac-4306-aea8-2ce7aab1a847" />
 <BR>
 
-4) A pin vice.  Spring for the brand name Starrett, they're nice :)  Model **162B** holds 0.7-1.4mm (good for 1.25mm ferrules/fibers):  
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/9106d416-f2a0-4ce9-bbb4-5de727a7d666" /><br>
-Model **240D** holds 2.8-5.1mm (good for ~4.7mm cannulas).<br>
+4) A pin vice.  Spring for the brand name Starrett, they're nice :)<br>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9106d416-f2a0-4ce9-bbb4-5de727a7d666" />  <br> 
+Model **162B** holds 0.7-1.4mm (good for 1.25mm fiber optic ferrules) <br>
+Model **240D** holds 2.8-5.1mm (good for 4.7mm fluid cannulas).<br>
 
-5) Assembled holders for fluid cannulas (left) and fibers)<br>
+5) This is photo of assembled holders for fluid cannulas (left) and fibers)<br>
 
 <img width="700" height="1035" alt="image" src="https://github.com/user-attachments/assets/03b112a7-e8aa-4b5f-bc4c-9087c89fb22e" />
 
