@@ -32,6 +32,7 @@
 ## 🧪 Experimental Protocols
 
 ### ✂️ Surgical Protocols   
+- [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)
 - [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
 
