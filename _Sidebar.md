@@ -84,6 +84,12 @@
 - [Mini Sipper (No Electronics)](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)  
 - [Long Sipper Tube Holder](https://github.com/KravitzLab/KreedLabWiki/wiki/Long-Sipper)  
 
+### Bonsai workflows
+- [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
+- [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
+- [Triggered delayed videos](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)  
+
+
 ---
 
 ## 📊 Data Analysis
