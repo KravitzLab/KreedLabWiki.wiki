@@ -44,6 +44,8 @@
 
 ### 🧬 Virus Injections
 
+
+- [DiI for testing injection](https://github.com/KravitzLab/KreedLabWiki/wiki/How-to-dissolve-DiI‐Mouse-Injection-Practice-with-DiI)  
 - [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)  
 - [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)  
 - [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA.md)  
@@ -66,7 +68,10 @@
 ### 🔬 Microscopy & Histology
 
 - [Microscopy Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)  
+- [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)  
+- [Freezing microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)  
 - [Immunohistochemistry (IHC)](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(IHC))  
+- [GFP staining](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunohistochemistry-(GFP-Staining))  
 - [Localizing viruses and fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
 
 
