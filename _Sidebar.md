@@ -102,9 +102,11 @@
 - [Mini Sipper (No Electronics)](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)  
 - [Long Sipper Tube Holder](https://github.com/KravitzLab/KreedLabWiki/wiki/Long-Sipper)  
 
-### [Tumble Feeder](https://github.com/KravitzLabDevices/TumbleFeeder/tree/main/How%20to%20Build)
+### Tumble Feeder 
+- [How to guide](https://github.com/KravitzLabDevices/TumbleFeeder/tree/main/How%20to%20Build)
 
-### [Social door](https://github.com/KravitzLab/Chen2025/tree/main)
+### Social Door
+- [How to guide](https://github.com/KravitzLab/Chen2025/tree/main)
 
 ### Bonsai workflows
 - [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
