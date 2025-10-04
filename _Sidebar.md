@@ -3,23 +3,21 @@
 ---
 
 ## 📘 Lab Policies & General Information
-
 - [Onboarding Guide](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)  
 - [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
 - [Software Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)  
-- [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
-- [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)  
-- [DCM Pharmacy Directions](https://github.com/user-attachments/files/17756701/Directions.to.stockroom.docx)  
-- [Shipping Viral Vectors](https://github.com/user-attachments/files/17804193/How.to.ship.Viral.vector.in.dry.ice.docx)  
 - [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
 - [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
 - [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
 
----
+## EHS and DCM procedures 
+- [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
+- [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)  
+- [DCM Pharmacy Directions](https://github.com/user-attachments/files/17756701/Directions.to.stockroom.docx)  
+- [Shipping Viral Vectors](https://github.com/user-attachments/files/17804193/How.to.ship.Viral.vector.in.dry.ice.docx)  
 
-## 🐭 Animal Policies & Protocols
-
+## 🐭 Animal policies
 - [Cage cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Cage_cards)  
 - [Surgery cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery_cards)  
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
@@ -30,9 +28,20 @@
 
 ## 🧪 Experimental Protocols
 
-### ✂️ Surgical Protocols   
-- [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)
+### ✂️ Intercranial Surgical Protocols  
+- [Making injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
+- [Loading nanoject](https://github.com/KravitzLab/KreedLabWiki/wiki/loading_nanoject)
+- [Virus injections](https://github.com/KravitzLab/KreedLabWiki/wiki/viral_injections)
 - [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
+
+### ✂️ Other Surgical Protocols  
+- [SNI surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
+- [CFA paw injections](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
+
+### Nutritional info
+- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/7013-datasheet-0915.pdf)  
+- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
+- [High fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)  
 
 ### 🍬 Glucose tolerance testing  
 - [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
@@ -41,7 +50,6 @@
 - [Von frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)  
 
 ### 🧬 Virus Injections
-- [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Localizing injections with DiI](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
 - [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)  
 - [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)  
@@ -162,6 +170,7 @@
 
 ## 🧱 Miscellaneous Tools
 
+- [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)
 - [Bambu Studio (3D Printing)](https://github.com/KravitzLab/KreedLabWiki/wiki/Bambu-Studio-tips)  
 - [Video: Overlay Digital Pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Digital)  
 - [Video: Overlay Analog Trace](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Analog)  
