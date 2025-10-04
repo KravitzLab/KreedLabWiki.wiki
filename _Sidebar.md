@@ -69,6 +69,15 @@
 - [Behavioral Event Analysis](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_behavioral_event_analysis.ipynb)  
 - [Transient Kinetics](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)  
 
+### In vivo electrophysiology
+- [Electrode array construction](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-array-for-multisite-recording)  
+- [Attaching fibers to Inn NeuroPhys arrays](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)  
+- [NanoZ Impedance Testing](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance)  
+- [NanoZ Gold Plating](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)  
+- [Recording Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)  
+- [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)  
+- [Electrode lesions for histology](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-lesions)  
+
 ### Microscopy 
 - [Microscopy Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)  
 
@@ -85,6 +94,8 @@
 
 - [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
 - [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
+
+
 
 ---
 
@@ -154,13 +165,7 @@
 - [PPR with ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)  
 
 **In Vivo**  
-- [Electrode array construction](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-array-for-multisite-recording)  
-- [Attaching fibers to Inn NeuroPhys arrays](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)  
-- [NanoZ Impedance Testing](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance)  
-- [NanoZ Gold Plating](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)  
-- [Recording Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)  
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)  
-- [Electrode lesions for histology](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-lesions)  
 
 ---
 
