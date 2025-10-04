@@ -59,7 +59,6 @@
 - [retroCre](https://github.com/KravitzLab/KreedLabWiki/wiki/RetroCre.md)  
 
 ### 💡 Photometry
-
 **Acquisition**  
 - [Neurophotometrics](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)  
 - [RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)  
@@ -78,8 +77,15 @@
 - [Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)  
 - [Electrode lesions for histology](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-lesions)  
 
-### Microscopy 
-- [Microscopy Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)  
+### 🧪 Pharmacology
+- [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
+- [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
+
+### Bonsai workflows
+- [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
+- [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
+- [RTPP](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)  
+- [Triggered delayed videos](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)  
 
 ### 🔬 Histology
 - [Antibody stocks](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/)  
@@ -89,11 +95,9 @@
 - [GFP immunostraining](https://github.com/KravitzLab/KreedLabWiki/wiki/GFP-Staining)
 - [IHF troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunofluorescence-immunohistochemistry-troubleshooting)
 
+### Microscopy 
+- [Microscopy Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)  
 
-### 🧪 Pharmacology
-
-- [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
-- [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
 
 
 
@@ -118,12 +122,6 @@
 
 ### Social Door
 - [How to guide](https://github.com/KravitzLab/Chen2025/tree/main)
-
-### Bonsai workflows
-- [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
-- [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
-- [RTPP](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)  
-- [Triggered delayed videos](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)  
 
 
 ---
