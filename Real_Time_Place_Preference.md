@@ -3,7 +3,7 @@ To get started:
 - Arduino UNO (firmata flashed) to control stimulation device via pin-controlled TTL (laser, LED, auxillary device)
 - Top down camera tracking
 - Place preference arena with background to segment mouse coat color
-- Computer running Bonsai RTPP script, find it [here](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/BonsaiWorkflows/RTPP.bonsai)
+- Computer running [Bonsai RTPP script](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/BonsaiWorkflows/RTPP.bonsai)
 
 Experimental execution:
 
