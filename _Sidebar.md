@@ -23,6 +23,10 @@
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
 - [Cage Check](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
 - [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
+- Diet nutritional information  
+-- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/7013-datasheet-0915.pdf)  
+-- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
+-- [High fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)  
 
 ---
 
@@ -37,11 +41,6 @@
 ### ✂️ Other Surgical Protocols  
 - [SNI surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
 - [CFA paw injections](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
-
-### Nutritional info
-- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/7013-datasheet-0915.pdf)  
-- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
-- [High fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)  
 
 ### 🍬 Glucose tolerance testing  
 - [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
