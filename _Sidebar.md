@@ -73,7 +73,6 @@
 - [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)  
 - [Freezing microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)  
 - [Localizing viruses and fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
-gid=2043681886#gid=2043681886)
 - [IHF troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunofluorescence-immunohistochemistry-troubleshooting)
 - [SST & PV immunostaining](https://github.com/KravitzLab/KreedLabWiki/blob/main/ImmunoStainingProtocols/1-3-14%20GFAP%20Immunohistochemistry%20Protocol.txt)
 - [GFP immunostraining](https://github.com/KravitzLab/KreedLabWiki/wiki/GFP-Staining)
