@@ -86,14 +86,25 @@
 - [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
 - [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
 
-### 🛠️ Devices & Tools
+---
 
+## Devices
+
+### 🛠️ Arduino
 - [Arduino IDE Installation](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)  
+
+### FED3
 - [FED3 Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)  
+
+### Sippers
 - [OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)  
   - [SipperViz](https://github.com/KravitzLab/KreedLabWiki/wiki/SipperViz)  
 - [Mini Sipper (No Electronics)](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper)  
 - [Long Sipper Tube Holder](https://github.com/KravitzLab/KreedLabWiki/wiki/Long-Sipper)  
+
+### [Tumble Feeder](https://github.com/KravitzLabDevices/TumbleFeeder/tree/main/How%20to%20Build)
+
+### [Social door](https://github.com/KravitzLab/Chen2025/tree/main)
 
 ### Bonsai workflows
 - [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
