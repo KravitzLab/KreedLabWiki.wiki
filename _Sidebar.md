@@ -69,7 +69,8 @@
 - [Microscopy Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Microscopy)  
 
 ### 🔬 Histology
-- [Primary and Secondary Antibody lab stock](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/edit?- [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)  
+- [Primary and Secondary Antibody lab stock](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/)
+- [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)  
 - [Freezing microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)  
 - [Localizing viruses and fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
 gid=2043681886#gid=2043681886)
