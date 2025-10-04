@@ -2,7 +2,7 @@
 
 ---
 
-## 📘 Lab Policies & General Information
+## 📘 General Information
 - [Onboarding Guide](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)  
 - [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
