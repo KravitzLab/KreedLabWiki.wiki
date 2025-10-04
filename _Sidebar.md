@@ -22,10 +22,9 @@
 
 - [Cage cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Cage_cards)  
 - [Surgery cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery_cards)  
-- [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
 - [Cage Check](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
-- [Mouse Numbering System](https://github.com/KravitzLab/KreedLabWiki/files/12580229/mousenumberingsystem.pdf)  
+- [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
 
 ---
 
@@ -33,7 +32,6 @@
 
 ### ✂️ Surgical Protocols   
 - [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)
-- [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
 
 ### 🍬 Glucose tolerance testing  
@@ -43,8 +41,7 @@
 - [Von frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)  
 
 ### 🧬 Virus Injections
-
-
+- [Pulling virus injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Localizing injections with DiI](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
 - [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)  
 - [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)  
@@ -79,7 +76,7 @@
 
 ### 🧪 Pharmacology
 
-- [IP Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
+- [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
 - [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
 
 ### 🛠️ Devices & Tools
@@ -94,6 +91,7 @@
 ### Bonsai workflows
 - [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
 - [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
+- [RTPP](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)  
 - [Triggered delayed videos](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)  
 
 
@@ -150,7 +148,7 @@
 
 ### Miniscopes
 
-- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#quick-overview)  
+- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes)  
 - [Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)  
 - [Minian Tips](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)  
 
