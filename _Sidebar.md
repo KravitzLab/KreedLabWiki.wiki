@@ -45,7 +45,7 @@
 ### 🧬 Virus Injections
 
 
-- [DiI for testing injection](https://github.com/KravitzLab/KreedLabWiki/wiki/How-to-dissolve-DiI‐Mouse-Injection-Practice-with-DiI)  
+- [Localizing injections with DiI](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
 - [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)  
 - [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)  
 - [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA.md)  
@@ -72,10 +72,9 @@
 - [Antibody stocks](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/)  
 - [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)  
 - [Freezing microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)  
-- [Localizing viruses and fibers](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
-- [IHF troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunofluorescence-immunohistochemistry-troubleshooting)
 - [SST & PV immunostaining](https://github.com/KravitzLab/KreedLabWiki/blob/main/ImmunoStainingProtocols/1-3-14%20GFAP%20Immunohistochemistry%20Protocol.txt)
 - [GFP immunostraining](https://github.com/KravitzLab/KreedLabWiki/wiki/GFP-Staining)
+- [IHF troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunofluorescence-immunohistochemistry-troubleshooting)
 
 
 ### 🧪 Pharmacology
