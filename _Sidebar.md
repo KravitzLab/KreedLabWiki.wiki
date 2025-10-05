@@ -145,6 +145,7 @@
 - [Psygene FR1](https://colab.research.google.com/drive/1oXATq6zpCreGyX3VxoPgf-aIL0LddEif)
 - [Psygene Bandit](https://colab.research.google.com/drive/1a5U0WC5qds5kQ8FT7vh7BCt3WETuQFtg?usp=sharing)  
 - [Psygene Quality control](https://colab.research.google.com/drive/1xldnhsyQ5sIT1peUMVM9Jc877M1Es1AY?usp=sharing)
+- [Logistic Regression Classifier](https://colab.research.google.com/drive/1iFTkLa68AZZofLr1QtxgXwBdL6kqYoGs?usp=sharing)
 
 ### BEAM
 
