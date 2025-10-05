@@ -32,7 +32,7 @@
 
 ## 🧪 Experimental Protocols
 
-### ✂️ Intercranial Surgical Protocols  
+### ✂️ Intracranial Surgical Protocols  
 - [Making injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Loading nanoject](https://github.com/KravitzLab/KreedLabWiki/wiki/loading_nanoject)
 - [Virus injections](https://github.com/KravitzLab/KreedLabWiki/wiki/viral_injections)
@@ -44,6 +44,10 @@
 
 ### 🍬 Glucose tolerance testing  
 - [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
+
+### Intracranial injections
+- [Intracranial injections](https://github.com/KravitzLab/KreedLabWiki/wiki/ICV_Injections)  
+
 
 ### Von Frey testing
 - [Von frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)  
