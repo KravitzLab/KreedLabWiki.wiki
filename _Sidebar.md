@@ -197,4 +197,3 @@
 - [Biotinylation](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)  
 - [Western Blot](https://github.com/KravitzLab/KreedLabWiki/wiki/Western_Blot)  
 - [Analyzing CZ CELLxGENE Data](https://github.com/KravitzLab/KreedLabWiki/wiki/CellxGene)  
-- [CELLxGENE Explorer](https://cellxgene.cziscience.com)  
