@@ -5,7 +5,7 @@ The lab uses the following core software programs. While individuals are welcome
 * **[Affinity Designer](https://affinity.serif.com/en-us/designer)** for figure layouts. 
 * **[Zotero](https://www.zotero.org/)** for reference management.  This is free software that works excellently for managing and working with references.  See nice tutorial video on it **[here](https://youtu.be/SlUHjOqVCyU?feature=shared)**.
 * **[Bambu Studio](https://bambulab.com/en/download/studio)** for 3D printing preparation. This program is used to slice and prepare 3D models for our Bambu printers (X1Carbon, H2D, and P1S), supporting multi-material prints and monitoring capabilities.
-* **[Arduino IDE](https://www.arduino.cc/en/software/)** for programming and uploading firmware to FED3 and other microcontroller-based devices. **[Setup Instructions](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)
+* **[Arduino IDE](https://www.arduino.cc/en/software/)** for programming and uploading firmware to FED3 and other microcontroller-based devices. **[Setup Instructions](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)**
 * **[Slack](https://slack.com/downloads/windows)** for internal lab communication. Slack is used for messaging, project updates, and file sharing across the lab. All members should join the lab workspace.
 <p>
 Additional software that can be purchased as needed includes:
