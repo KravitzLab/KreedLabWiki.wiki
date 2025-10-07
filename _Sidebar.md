@@ -59,7 +59,7 @@
 - [Localizing injections with DiI](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
 - [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)  
 - [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)  
-- [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA.md)  
+- [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA-Viruses)  
 - [dLight](https://github.com/KravitzLab/KreedLabWiki/wiki/dLight.md)  
 - [Caspase](https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase.md)  
 - [mCherry / YFP Controls](https://github.com/KravitzLab/KreedLabWiki/wiki/ControlViruses.md)  
