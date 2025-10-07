@@ -24,7 +24,7 @@
 - [Cage Check](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
 - [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
 - Diet nutritional information  
--- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/7013-datasheet-0915.pdf)  
+-- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/5053.pdf)  
 -- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
 -- [High fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)  
 
