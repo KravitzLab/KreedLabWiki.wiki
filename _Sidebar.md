@@ -86,7 +86,7 @@
 - [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
 
 ### Behavior Chambers
-
+-[FED Boxes](https://github.com/KravitzLab/KreedLabWiki/wiki/FED-Boxes)
 ### Bonsai workflows
 - [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
 - [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
