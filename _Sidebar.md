@@ -85,6 +85,8 @@
 - [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
 - [Oxy Self-Administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)  
 
+### Behavior Chambers
+
 ### Bonsai workflows
 - [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
 - [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
