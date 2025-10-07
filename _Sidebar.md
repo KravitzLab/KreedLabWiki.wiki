@@ -48,6 +48,9 @@
 ### Intracranial injections
 - [Intracranial injections](https://github.com/KravitzLab/KreedLabWiki/wiki/ICV_Injections)  
 
+### Biomolecular protocols 
+- RNA extraction (Trizol)(https://github.com/KravitzLab/KreedLabWiki/wiki/RNA-extraction-with-TriZol)
+
 
 ### Von Frey testing
 - [Von frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)  
