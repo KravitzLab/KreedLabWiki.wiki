@@ -126,6 +126,75 @@ _NB : When you have a LOT of RNA (which can be the case of rats PFC or DS, then 
 
 ## Measuring RNA concentration and controlling RNA quality
 
+RNA concentration and quality is measured with the Nanodrop machine, it gives you a concentration in ug/ml and the 260/280 ratio and 260/230 ratio. Those ratio measure "What is absorbing at 260 nm / what is absorbing at 280 nm or 230 nm". These ratios can testify of your RNA quality and should be around 1.8-2.0. 
+
+1- Press the screen of the Nanovue to start
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/507a3b5e-295f-41d0-b0cf-b4c6fb7b845a" />
+
+
+2- Press on "RNA"
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b6b1e8b1-5ed3-41a9-b2d8-23248630a194" />
+
+
+3- Clean the pedestal with 2uL of RNAse free water
+
+4- Load 2uL of RNAse free water and press on "Blank" to set the values to 0
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/2dccf3fc-71ae-472c-8dd7-a92c0db41215" />
+
+
+5- Load your sample (2uL, change tips each time !!!!) and press on "Measure"
+
+6- Write down the values you obtain
+
+## Common issues/questions and their solutions/answers
+
+### My RNA concentration are pretty low :( 
+Depending on what you are using the RNA for, this can be a non issue. It can be difficult to obtain a good RNA concentration for small brain structures.  For qPCR purposes, 100ng of RNA in total is enough to run an effective reverse transcriptase and for making the PCRs, especially if you are looking at well expressed genes. Ideally, you'd aim to run a reverse transcriptase with 500 to 1000 ng of RNA.
+
+For future experiments, going faster with the lysis, RNAse away cleaning and recovering more of the upper layer after adding chloroform can help increase the yield. Adding 20ng of glycogen can help increase the yield as well. 
+
+### My 260/280 ratio is below 1.8 :(
+It should be fine. Your RNA isn't totally pure, a "low" 260/280 (1.5-1.8) is a sign that you might have some phenol contamination, which can happen with TriZol extraction, but it shouldn't affect your qPCR results. 
+
+For future experiments, using filtered tips, making sure to not disturb the interphase when recuperating the upper layer with RNA can help increase the cleanliness of RNA. You can also let the pellet dry a little bit longer, make sure all drops of Ethanol are gone, or even add another cleaning steps with some ethanol 95%. If your ratio is below 1.5, I wouldn't use the sample, the contaminant could impact your results...
+
+### My 260/230 ratio is below 1.8 :( 
+
+This ratio is less problematic, especially with TriZol extraction. In MOST of the cases, the low 260/230 ratio is a sign of carrying over some TriZol salts, especially guanidinium thiocyanate that absorbs at 230 nm. Previous work (https://pmc.ncbi.nlm.nih.gov/articles/PMC5944930/) have shown that this ratio is not crucial for qPCR amplification. It's better to have a high ratio (adding another ethanol cleaning step). 
+
+If you are working with a low RNA concentration (less than 20 ng/ul), then having a low 260/230 ratio is almost normal. If your ratio is REALLY low (less than 0.5), you can still run the qPCR but look at the amplification of the control gene. 
+
+### OMG OMG I LET MY RNA AT ROOM TEMPERATURE FOR A FEW HOURS !!!
+
+Ok so it depends at which steps you are on. 
+- Is it the brain punch that you forgot outside of the -80 freezer ? yeah the sample is cooked :(. If it's less than 30 minutes, it's still worth a try ! 
+- It's the sample lysed in TriZol ? It should be fine. I'd be more cautious for the next steps of extraction and look at the yields and results of PCR. TriZol should inhibits any RNAse activity. 
+- It's the purified RNA in RNAse free water ? It's fine. Theorically at this step, RNA should be pure so it should be pretty stable, even at room temperature. I would still let them sit at MAXIMUM 4°c and not room temperature though. RNA should be stored at -80 degrees celcius to prevent any degradation just in case.
+
+### Why should I do TriZol extraction and not kit ?
+You should do whatever you feel more comfortable with to be honest. RNA extraction kit work very well, TriZol extraction also works very well. Both have their strength and weaknesses.
+
+The kits strengths: 
+- Take less time
+- The RNA quality is higher
+- Less teps
+
+The kits Weaknesses: 
+- The RNA yield is usually a bit lower which can be a problem for small samples(See De Sa Nogueira David PhD thesis 'Voluntary cocaine or sugar intake induce neuroadaptations of the endocannabinoid system in reward-related brain regions', 2019) 
+which can be a problem for small samples
+<img width="483" height="369" alt="image" src="https://github.com/user-attachments/assets/c933052a-e8de-4076-9669-eb334293f020" />
+
+Trizol Extraction strenghts : 
+- Much less expensive
+- Can help for isolating RNA, DNA and proteins
+- Enhanced RNA yields
+
+Trizol extraction weaknesses : 
+- Lower RNA quality
+- Longer protocols
+- Work under the fumehoods with irritant products
+
+<img width="464" height="341" alt="image" src="https://github.com/user-attachments/assets/9a3cbf17-d701-4824-a3fd-47407d75e0b4" />
 
 
 
