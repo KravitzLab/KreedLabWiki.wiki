@@ -48,6 +48,10 @@
 **Tutorials for trigger laser at certain frequency**:
 
 - Flash M0 board with the example code for 20Hz stimulation, 10ms pulse width. 
+
+<img width="508" height="260" alt="image" src="https://github.com/user-attachments/assets/6f6a91c7-7c1c-4587-8fc3-058cfeec4b5a" />
+
+
 - Wire the UNO with M0
 - Connect the UNO board to the PC and connect the M0 board to the laser driver.
 
