@@ -14,8 +14,10 @@
 -Fume hood
 - Containers for used TriZol
 - Water bath with heater
+
 **- Dry ice**
 **- Ice**
+
 - Box of gloves
 - RNA grade Glycogen
 
