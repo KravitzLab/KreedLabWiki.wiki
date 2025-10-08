@@ -1,5 +1,5 @@
 ## Material 
-- Plastic Potters
+- Plastic Potters (Fisherbrand™ RNase-Free Disposable Pellet Pestles)
 - P1000/P200/P20
 - Pipettes tips with Filters
 - Eppendorf (1.5mL) tubes RNAse free
@@ -27,6 +27,14 @@ _Unpurified RNA such as in brain punches is unstable at room temperature because
 
 3) Work with a lab and gloves to avoid RNAse contact
 4) Have a beaker with purified water/RNAse free water to clean the plastic potters
+
+
+**Set up in the fume hood**
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/a51cea0e-ae9c-48f0-8756-8766796d264b" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/724adfaf-a658-484e-baa6-334c64c2abf9" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/dd5c3326-05f7-4724-b508-d30b95370b00" />
+
 
 ## Protip for RNAse extraction to increase the yield
 1) Before doing any lysis with TriZol, you must keep the samples in dry Ice at -60 to -80. RNAse activity is high at room temperature, slow at 4°c, almost inhibited at -20°c, and completely blocked at -80°c. 
@@ -66,6 +74,9 @@ _For big punches such as the PFC you can add 1mL of Trizol instead of 800uL_
 11- Remove the upper layer part of the tube (See the schematic) : It should be around 200uL, take as much as you can without disturbing the interphase, if you disturb the interphase, just centrifuge the tube for 2 minutes again, put the recovered upper layer in another eppendorf tube.
 
 <img width="401" height="462" alt="image" src="https://github.com/user-attachments/assets/7a25c4a4-4023-4f95-9703-73befa39061b" />
+
+<img width="472" height="563" alt="image" src="https://github.com/user-attachments/assets/135a5969-9320-47ef-8853-3dd866c0cc43" />
+
 
 _NB : When the interphase is quite visible (white layer, more or less thick), it usually mean that your extraction is successfull because it means that you had quite a lot of biological material to begin with, do not freak out if the interphase is not super thick though, it's not unusual when dealing with very small samples_
 
