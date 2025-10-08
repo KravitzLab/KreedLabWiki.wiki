@@ -57,7 +57,7 @@
 <img width="288" height="193" alt="image" src="https://github.com/user-attachments/assets/0282420d-50a3-417d-bda0-2ed433c99dd7" />
  
 
-- Check the **laser power** (check relevant paper for proper parameters). BE VERY CAREFUL WITH HANDLING LASER. NEVER POINT IT TOWARDS SOMETHING REFLECTIVE.
+- Check the **laser power** (check relevant paper for proper parameters). BE VERY CAREFUL WITH LASER. NEVER POINT IT TOWARDS SOMETHING REFLECTIVE.
 
 
 - If you do not find Firmata in the File - Example code, install Firmata first in the library manager.  
