@@ -1,8 +1,11 @@
 To get started:
 
 - Arduino UNO (firmata flashed) to control stimulation device via pin-controlled TTL (laser, LED, auxillary device)
-- Top down camera tracking
-- Place preference arena with background to segment mouse coat color
+- Adafruit M0 board if you need to excite light in a certain frequency. You do not need this if you want light being constant ON when the mouse is in the stimulation chamber. 
+- Top down camera tracking.
+- Place preference arena with background to segment mouse coat color.
+- Blue laser for ChR2 and green  laser for some inhibition experiments, such as inhibition with Arch.
+- Fiber optic rotatory joint patch cables for optogenetics (it can prevent fiber damage from specimen movement in freely moving set up).
 - Computer running [Bonsai RTPP script](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/BonsaiWorkflows/RTPP.bonsai)
 
 Experimental execution:
