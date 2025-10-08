@@ -53,9 +53,11 @@
 
 
 **Potential Issues and tips**:
--  Use a sapre mouse to check your setting. You should see the centroid is on the mouse and you can see the DigitalOutput change from 1 to 0 when the mouse crosses the chamber. After this, you can turn on the laer driver to confirm that the laser is ON when the mouse travel to the stimulation chamber. 
+-  Use a sapre mouse to check your setting. You should see the centroid is on the mouse and you can see the DigitalOutput change from 1 to 0 when the mouse crosses the chamber. After this, you can turn on the laer driver to confirm that the laser is ON when the mouse travel to the stimulation chamber.
+<img width="288" height="193" alt="image" src="https://github.com/user-attachments/assets/0282420d-50a3-417d-bda0-2ed433c99dd7" />
+ 
 
-- Check the **laser power** (check relevant paper for proper parameters). 
+- Check the **laser power** (check relevant paper for proper parameters). BE VERY CAREFUL WITH HANDLING LASER. NEVER POINT IT TOWARDS SOMETHING REFLECTIVE.
 
 
 - If you do not find Firmata in the File - Example code, install Firmata first in the library manager.  
