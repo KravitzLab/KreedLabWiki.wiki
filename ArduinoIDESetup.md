@@ -18,6 +18,7 @@ Follow these steps to add **Adafruit SAMD Boards** (used for devices like the FE
     ```text
     https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
     ```
+<img width="782" height="511" alt="Pref Setup Arduino" src="https://github.com/user-attachments/assets/80e19def-1e38-4549-8510-79eff46c3717" />
 
 4. Click **OK** to save your preferences.
 
