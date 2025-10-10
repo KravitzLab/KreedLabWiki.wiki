@@ -12,4 +12,4 @@ Caspase virus injections are used to selectively induce programmed cell death in
 
 #### Considerations
 - Verify Cre expression pattern before injection.  
-- Include control injections (e.g., AAV-GFP) to distinguish effects of cell loss from viral delivery.
+- Include control injections (e.g, AAV-GFP) to distinguish effects of cell loss from viral delivery.
