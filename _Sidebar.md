@@ -151,10 +151,6 @@
 - [FR1](https://colab.research.google.com/drive/1TLBx18xjqZ_bF0aGWeYMqrJIEcMU3WfV?usp=sharing)  
 - [PR1](https://colab.research.google.com/drive/1NtKon8bBOnYOaMNvS-1GRqS8lqHsBNfv?usp=sharing)  
 - [Bandit](https://colab.research.google.com/drive/1JKCoL8NKUp12XPLu2W7i11O0WLxl71fN?usp=sharing)  
-- [Psygene PR1](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing)  
-- [Psygene FR1](https://colab.research.google.com/drive/1oXATq6zpCreGyX3VxoPgf-aIL0LddEif)
-- [Psygene Bandit](https://colab.research.google.com/drive/1a5U0WC5qds5kQ8FT7vh7BCt3WETuQFtg?usp=sharing)  
-- [Psygene Quality control](https://colab.research.google.com/drive/1xldnhsyQ5sIT1peUMVM9Jc877M1Es1AY?usp=sharing)
 - [Logistic Regression Classifier](https://colab.research.google.com/drive/1iFTkLa68AZZofLr1QtxgXwBdL6kqYoGs?usp=sharing)
 
 ### BEAM
