@@ -1,7 +1,7 @@
 Bambu
 # Setting Up and Using Bambu Studio
 
-**[Bambu Studio](https://bambulab.com/en/download/studio)** is the slicing software used to prepare 3D designs (STL or 3MF files) for printing on our **Bambu brand 3D printers** such as the P1S, X1C, and X1Carbon.
+**[Bambu Studio](https://bambulab.com/en/download/studio)** is the slicing software used to prepare 3D designs (STL or 3MF files) for printing on our **Bambu brand 3D printers** such as the P1S, and the X1Carbon.
 
 Follow these steps and tips to achieve reliable, high-quality prints:
 
