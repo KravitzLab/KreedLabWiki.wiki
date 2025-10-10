@@ -1,13 +1,26 @@
-### Statistical Power is the probability of detecting a significant result in your sample when it exists in the population (i.e a true positive).
+### Statistical Power
 
-In other words, a study with low power might fail to find significance even when there is a real effect, leading you to *incorrectly* conclude that an effect does not exist. Understanding statistical power can help you answer questions like:
-- What is the chance my results will replicate if someone else tries the same experiment as me?
-- How many subjects should I use in my study? 
+**Statistical power** is the probability of detecting a true effect in your sample when it actually exists in the population (i.e., identifying a *true positive*).
 
-There are many simpler web-based calculators for statistical power that can help you understand the statistical power in your experiments:<br>
-[Russ Lenth's Java applets for power and sample size](https://homepage.stat.uiowa.edu/~rlenth/Power/)<br>
-[Statistics Kingdom web based power calculators](https://www.statskingdom.com/statistical-power-calculators.html)
+A study with low power may fail to find significance even when a real effect is present, leading you to incorrectly conclude that no effect exists.  
+Understanding statistical power helps you design experiments that are both reliable and reproducible.
 
-The [Pingouin stats package](https://pingouin-stats.org/build/html/index.html) also has power calculators for common statistical tests like t-test.
+---
 
-You can also check out [Lex's lecture on Power Analyses](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Power%20and%20Effect%20Size%202024.ipynb) to learn more!
+#### Why It Matters
+Statistical power can help you answer key design questions:
+- What is the chance my results will replicate if someone else repeats my experiment?  
+- How many subjects or samples should I include in my study?  
+
+---
+
+#### Helpful Tools
+You can easily estimate power using web-based tools and Python packages:
+- [**Russ Lenth’s Power and Sample Size Applets**](https://homepage.stat.uiowa.edu/~rlenth/Power/) – simple, interactive calculators  
+- [**Statistics Kingdom Power Calculators**](https://www.statskingdom.com/statistical-power-calculators.html) – accessible web tools for common tests  
+- [**Pingouin Stats Package**](https://pingouin-stats.org/build/html/index.html) – Python library with built-in power calculators for tests like *t-tests* and *ANOVAs*
+
+---
+
+#### Learn More
+Check out [**Lex’s Lecture on Power Analyses**](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Power%20and%20Effect%20Size%202024.ipynb)!
