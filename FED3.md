@@ -8,8 +8,5 @@ The default code includes multiple built-in programs but FED3 is open-source and
 
 FED3 is open-source and can be built from scratch by users. However, if you would like to purchase FED3 it is also being sold by [Open Ephys](https://open-ephys.org/fed3) and [LabMaker](https://www.labmaker.org/collections/neuroscience/products/fed3-feeding-device) as either a kit or a fully assembled device. The Kravitz lab is not financially involved with either of these sources but is supportive of their efforts to disseminate open-source tools!
 
-<img width="577" height="433" alt="FED in cage" src="https://github.com/user-attachments/assets/d7ae5482-4d0d-4034-a2d4-f1fecb7d87cc" />
-<img width="577" height="433" alt="FED in cage2" src="https://github.com/user-attachments/assets/8c28225b-5369-477c-bd23-442b55aeda45" />
-<img width="433" height="577" alt="FED in cage3" src="https://github.com/user-attachments/assets/981412d9-064f-4eb3-bba6-e63823667c16" />
-
+![ezgif com-animated-gif-maker](https://github.com/user-attachments/assets/e31efd62-8b7f-49b9-9982-ec88c28fbe0a)
 
