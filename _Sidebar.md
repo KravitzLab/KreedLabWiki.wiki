@@ -148,8 +148,8 @@
 ### FED3
 
 - [Concatenating FED3 Files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)  
-- [FR1](https://colab.research.google.com/drive/1TLBx18xjqZ_bF0aGWeYMqrJIEcMU3WfV?usp=sharing)  
-- [PR1](https://colab.research.google.com/drive/1NtKon8bBOnYOaMNvS-1GRqS8lqHsBNfv?usp=sharing)  
+- [FR1](https://github.com/KravitzLab/KreedLabWiki/wiki/FR1)  
+- [PR1](https://github.com/KravitzLab/KreedLabWiki/wiki/PR1)  
 - [Bandit](https://github.com/KravitzLab/KreedLabWiki/wiki/Bandit)  
 - [Logistic Regression Classifier](https://colab.research.google.com/drive/1iFTkLa68AZZofLr1QtxgXwBdL6kqYoGs?usp=sharing)
 
