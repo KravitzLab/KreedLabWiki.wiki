@@ -2,7 +2,7 @@
 
 ### [Wiki Page with Data example and Code](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1)
 
-### [Link to Workbook](https://colab.research.google.com/drive/1FhZwI1UzSeIcYaiYvEI7VmstcwStGBC5)
+### [Link to Workbook](https://colab.research.google.com/drive/1TLBx18xjqZ_bF0aGWeYMqrJIEcMU3WfV?usp=sharing)
 
 ### Instructions on how to use
 1. Upload your FR1 data as a Zip, Folder, or individual files 
