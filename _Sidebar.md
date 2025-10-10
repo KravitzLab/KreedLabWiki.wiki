@@ -51,7 +51,7 @@
 
 ### 🧬 Biomolecular protocols 
 - [RNA extraction (Trizol)](https://github.com/KravitzLab/KreedLabWiki/wiki/RNA-extraction-with-TriZol)
-- [cDNA synthesis with Biorad reagent](https://github.com/KravitzLab/KreedLabWiki/wiki/cDNA-synthesis--with-SYBR-green-(Biorad-reagents)
+- [cDNA synthesis with Biorad reagent](https://github.com/KravitzLab/KreedLabWiki/wiki/cDNA-synthesis--with-SYBR-green-(Biorad-reagents))
 
 
 ### Von Frey testing
