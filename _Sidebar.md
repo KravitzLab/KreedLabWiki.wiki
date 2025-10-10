@@ -119,7 +119,7 @@
 ### 🛠️ Arduino
 - [Arduino IDE Installation](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)  
 
-### FED3
+### [FED3](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3)
 - [FED3 Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)  
 
 ### Sippers
