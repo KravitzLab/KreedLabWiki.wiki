@@ -5,7 +5,7 @@
 - RNASe free water
 - Ice box
 - Reverse transcriptase Enzyme **/!\ /!\ ALWAYS KEEP THE ENZYME AND MIX AT MAXIMUM 4°C, ONCE YOU ARE DONE PUT IT BACK AT -20**
-- Reverse transcriptase mix
+- Reverse transcriptase mix (https://www.bio-rad.com/en-us/product/iscript-cdna-synthesis-kit?ID=M87EWZESH) 
 - Mini centrifuge 
 - Thermocycler
 
