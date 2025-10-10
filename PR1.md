@@ -1,6 +1,6 @@
 ## PR1
 
-### [Wiki Page with Data example and Code](https://github.com/KravitzLabDevices/FED3_library/wiki/Bandit)
+### [Wiki Page with Data example and Code](https://github.com/KravitzLabDevices/FED3_library/wiki/ProgressiveRatio)
 
 ### [Link to Workbook](https://colab.research.google.com/drive/1ZGf5nmnu1tDAudD9YfZ8T6Ly-tAOF2QL?usp=sharing)
 
