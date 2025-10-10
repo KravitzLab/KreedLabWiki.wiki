@@ -23,6 +23,7 @@
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
 - [Cage Check](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
 - [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
+- [Mouse Genotyping](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Genotyping)
 - Diet nutritional information  
 -- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/5053.pdf)  
 -- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
