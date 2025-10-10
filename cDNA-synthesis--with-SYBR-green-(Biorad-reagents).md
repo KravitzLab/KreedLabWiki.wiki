@@ -1,17 +1,14 @@
 ## Material 
 - PCR/Microcentrifuge tubes (0.1 mL)
-- P10/P200/P50
+- P10/P50
 - Pipettes tips with Filters
-- Eppendorf (1.5mL) tubes RNAse free
-- SYBR green Master Mix
 - RNASe free water
 - Ice box
-- Reverse transcriptase Enzyme
+- Reverse transcriptase Enzyme **/!\ /!\ ALWAYS KEEP THE ENZYME AND MIX AT MAXIMUM 4°C, ONCE YOU ARE DONE PUT IT BACK AT -20**
 - Reverse transcriptase mix
 - Mini centrifuge 
 - Thermocycler
-- qPCR machine
-- PCR primers 
+
 
 ##  Calculate the amount of RNA you need for your cDNA synthesis
 
@@ -31,8 +28,8 @@ And thus you will need 20-(8.92+1 (Enzyme) +4 (Mix)) = 6.08 uL of RNASe free wat
 ## Step by step protocol
 
 - Put the amount of RNAse free water in your qPCR microcentrifuge tube (Ideally sterile, use gloves !)
-- Put the 4uL of Mix
-- Put the 1uL of Enzyme
+- Put the 4uL of Mix  **(KEEP THE MIX IN THE ICE BOX)**
+- Put the 1uL of Enzyme  **(KEEP THE enzyme IN THE ICE BOX)**
 - Add the x volume of RNA : For this step, keep the RNA ON ICE and gently do some up and downs with the pipette to mix it. Use Fileted tips and wear gloves. The RNA should be pure and stable but try to be as clean and thorough as possible. 
 - Centrifuge the tubes for a few seconds to make sure all the drops are well into the well.
 - Set the tubes in the Thermocycler we have. For Biorad reagents we use the following program
