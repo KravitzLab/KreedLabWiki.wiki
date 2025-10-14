@@ -53,7 +53,7 @@
 - [RNA extraction (Trizol)](https://github.com/KravitzLab/KreedLabWiki/wiki/RNA-extraction-with-TriZol)
 - [cDNA synthesis with Biorad reagent](https://github.com/KravitzLab/KreedLabWiki/wiki/cDNA-synthesis--with-SYBR-green-(Biorad-reagents))
 - [Designing primers](https://github.com/KravitzLab/KreedLabWiki/wiki/How-to-design-Primers-and-make-primer-mixes)
-
+- [Setting up the qPCR and analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/qPCR-set-up-and-analysis--(With-Biorad-reagents))
 
 ### Von Frey testing
 - [Von frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)  
