@@ -461,11 +461,12 @@ So admitting everything is well with the qPCR and Cq value are not all over the 
 - You do not have enough individuals in your control group. Usually it's good to aim for 8-12 individuals to make sure to have an average close to 1. 
 - The expression of some genes is sometimes all over the place even in control condition. 
 
-Ex : 
-<img width="275" height="268" alt="image" src="https://github.com/user-attachments/assets/6c287d10-2edc-4374-a6ef-ef07fe73d873" />
+_Ex : _
+_<img width="275" height="268" alt="image" src="https://github.com/user-attachments/assets/6c287d10-2edc-4374-a6ef-ef07fe73d873" />_
 
 
-NAPE (N-acylphosphatidilethanolamine, involved in endocannabinoid synthesis) expression in the VTA in rats is highly variable even in control conditions
-(Schoukroun et al., 2025) 
+_NAPE (N-acylphosphatidilethanolamine, involved in endocannabinoid synthesis) expression in the VTA in rats is highly variable even in control conditions_
+_(Schoukroun et al., 2025) _
 
-.  In that case there isn't a good solution (increasing the effective
+
+.  In that case there isn't a good solution (increasing the effective can help or worsen the variability), its possible that if there is a difference between the gene expression between the two groups you would still be able to see unless the difference is rather small. 
