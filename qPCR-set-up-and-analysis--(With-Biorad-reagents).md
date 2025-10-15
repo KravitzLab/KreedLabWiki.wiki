@@ -435,3 +435,37 @@ This will give you the relative expression of your gene compared to the control 
 And for the experimental group, if the value is below 1 its a lower expression, if it's higher than 1, it's a higher expression 
 
 Here the average is 0.70 for the experimental group. So we can see here that the expression is lower in the experimental group (Of course, you'll need to confirm with stats). 
+
+
+### Common issues and their solutions
+
+**My Cq value are all over the place**
+
+
+Several things can cause this issue
+- Pipetting mistake is the most common cause. Make sure to be extra careful when pipetting in the wells
+- You didn't thaw the primer mix. That can make the Cq value look weird
+- You have contamination in your PCR : That's usually mean that your primer mix is contaminated by something. Look at the melting curve, it should have one peak for all individuals located around the same temp
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/12648c71-842b-4f4d-9795-6e3027749cb3" />
+
+On the left : Normal melting curve with one peak.  
+On the right : Melting curve with 2 peaks. The first peak is likely a contamination OR an off-target amplification.
+
+If your primer set are known to be specific and you didn't have this issue before, it's likely that it's contamination.
+The easiest solution is to remake the primer mix ! 
+
+**The relative expression of my control group is not equal to 1**
+
+So admitting everything is well with the qPCR and Cq value are not all over the place, the primers are specific, the curves look fine, then it comes down to 2 potential issues.
+- You do not have enough individuals in your control group. Usually it's good to aim for 8-12 individuals to make sure to have an average close to 1. 
+- The expression of some genes is sometimes all over the place even in control condition. 
+
+Ex : 
+<img width="275" height="268" alt="image" src="https://github.com/user-attachments/assets/6c287d10-2edc-4374-a6ef-ef07fe73d873" />
+
+
+NAPE (N-acylphosphatidilethanolamine, involved in endocannabinoid synthesis) expression in the VTA in rats is highly variable even in control conditions
+(Schoukroun et al., 2025) 
+
+.  In that case there isn't a good solution (increasing the effective
