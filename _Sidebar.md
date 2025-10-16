@@ -151,7 +151,7 @@
 ### FED3
 
 - [Concatenating FED3 Files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)  
-- [Aligning Fed Files](https://colab.research.google.com/drive/1WrAQci9Rhk6Ze_gUGSoaSh88orCvNE_Z?usp=sharing)
+- [Aligning and Cropping Fed Files](https://colab.research.google.com/drive/1WrAQci9Rhk6Ze_gUGSoaSh88orCvNE_Z?usp=sharing)
 - [FR1](https://github.com/KravitzLab/KreedLabWiki/wiki/FR1)  
 - [PR1](https://github.com/KravitzLab/KreedLabWiki/wiki/PR1)  
 - [Bandit](https://github.com/KravitzLab/KreedLabWiki/wiki/Bandit)  
