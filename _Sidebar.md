@@ -44,7 +44,7 @@
 - [CFA paw injections](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
 
 ### 🩸 Blood collection
--  [Tail vein](https://github.com/KravitzLab/KreedLabWiki/wiki/Tail -Vein-Blood-collection)  
+-  [Tail vein](https://github.com/KravitzLab/KreedLabWiki/wiki/Tail-Vein-Blood-collection)  
 -  [Submental blood collection](https://github.com/KravitzLab/KreedLabWiki/wiki/Submental-Blood-collection)
 
 ### 🍬 Glucose tolerance testing  
