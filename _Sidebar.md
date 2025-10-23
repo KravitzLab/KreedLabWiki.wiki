@@ -43,6 +43,10 @@
 - [SNI surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
 - [CFA paw injections](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
 
+### 🩸 Blood collection
+-  [Tail vein](https://github.com/KravitzLab/KreedLabWiki/wiki/Tail -Vein-Blood-collection)  
+-  [Submental blood collection](https://github.com/KravitzLab/KreedLabWiki/wiki/Submental-Blood-collection)
+
 ### 🍬 Glucose tolerance testing  
 - [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)  
 
