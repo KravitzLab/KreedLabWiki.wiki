@@ -127,7 +127,7 @@
 
 ### [FED3](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3)
 - [FED3 Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)  
-
+- [FED3 Artwork](https://github.com/KravitzLabDevices/FED3/wiki/Artwork)
 ### Sippers
 - [OG Sipper Device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device)  
   - [SipperViz](https://github.com/KravitzLab/KreedLabWiki/wiki/SipperViz)  
