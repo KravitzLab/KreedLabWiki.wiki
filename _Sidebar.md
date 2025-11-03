@@ -10,7 +10,8 @@
 - [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
 - [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
 - [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
-
+- [Making Figures2](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures2)
+ 
 ## EHS and DCM procedures 
 - [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
 - [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)  
