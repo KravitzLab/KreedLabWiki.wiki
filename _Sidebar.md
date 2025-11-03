@@ -11,6 +11,7 @@
 - [Poster Templates/examples](https://github.com/KravitzLab/KreedLabWiki/wiki/PostersTemplates)
 - [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
 - [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
+- [Transnetx info](https://github.com/KravitzLab/KreedLabWiki/wiki/Transnetyx)  
  
 ## EHS and DCM procedures 
 - [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
