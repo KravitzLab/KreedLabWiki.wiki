@@ -24,37 +24,6 @@ Workday is an administrative service used at WashU to manage people and tasks. I
 
 Most onboarding steps are laid out above, beginning with general information and completing the I-9 form. The first two groups must be completed before first day of work. 
 
-### Vaccines 
-With working in a hospital there are policies in place to protect you and others, those include maintaining full and to-date vaccination records on Workday, when starting you will be asked to send over a copy of your vaccine record to check if you have all your vaccinations. 
-
-If you don't have any of these you'll be asked to get them and provide proof through a vaccination record:
-
-**Tuberculosis (TB)**
-- Provide 2-step tuberculin skin tests (TST) dated on/after Jan 15** of matriculation year.  
-- **Skin tests accepted only if done in the U.S.; otherwise, blood test required.  
-
-**Measles, Mumps, Rubella (MMR)**
-- Provide proof of:
-  - 2 doses each of measles, mumps, rubella vaccines, or  
-  - Serologic proof of immunity.  
-
-**Tetanus, Diphtheria, Pertussis (Tdap)**
-- 1 adult Tdap after age 11 required.  
-- If >10 years since last dose → booster needed.  
-
-**Varicella (Chickenpox)**
-- Provide 2 vaccine doses (≥28 days apart) or serologic proof (include full lab report).  
-
-**Hepatitis B**
-- Must complete 3-dose or 2-dose vaccine series before enrollment.  
-- Medical, OT, PT, and Audiology students must submit quantitative antibody titer report with reference range.  
-- If titer non-reactive → give 1 booster (Heplisav-B preferred), recheck titer ≥28 days later.
-
-**COVID-19**
-- Provide documentation of completed primary vaccination series (e.g., Pfizer, Moderna, or Johnson & Johnson).  
-- Booster doses are strongly recommended per current CDC guidelines.  
-- If exempt for medical or religious reasons, official exemption approval must be provided prior to onboarding.
-
 ### **Benefits Enrollment Overview**
 - New lab members are eligible to select benefits through the **WashU HR Benefits Portal** after official hire and account setup.
 - You typically have **31 days from your hire date** to make your benefit elections.
@@ -64,7 +33,7 @@ If you don't have any of these you'll be asked to get them and provide proof thr
 
 - Note: You can get a free Metro U-Pass from the University once you've been with WashU for at least 4 weeks! Go [here:](https://washu.t2hosted.com/per/index.aspx)
 
-## Clocking hours
+## Clocking hours (Staff only)
 When starting the work day, login to workday and open the "Time" tab, under the Time Clock tab select the "Check in" button, this will clock you in.  
 When ending the work day, login to workday and under the same Time Clock tab select the "Clock out" button, this will clock you out.      
 
