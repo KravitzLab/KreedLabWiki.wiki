@@ -8,6 +8,7 @@
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
 - [Software Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)  
 - [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
+- [Poster Templates/examples](https://github.com/KravitzLab/KreedLabWiki/wiki/PostersTemplates)
 - [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
 - [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
  
