@@ -2,14 +2,8 @@
 
 ### [Wiki Page](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1)
 
-### [Analysis Notebook](https://colab.research.google.com/drive/1_krp2nCb2j58OMnW_c_rZGpZzUGPvHfe)
+### [Analysis Colab Notebook](https://colab.research.google.com/drive/1_krp2nCb2j58OMnW_c_rZGpZzUGPvHfe)
 
 ### Instructions on how to use
-1. Upload your FR1 data 
-1. Upload pre-made key, make your own key in Excel using the provided sample key (in the notebook), or make the columns in the notebook itself
-1. Run Metrics code
-1. Using the grouping function choose which groups to compare the metrics of, also select hue of the bar graphs to produce ready figures
-   - Day/night metrics available
-   - Interpellet interval available
-   - Meal Analysis
-1. Run Heatmap and PCA 
+1. Upload your raw FED data - these should be individual csvs or a zip folder of csvs
+2. Upload or create key. You will need a "key" document that contains filenames and metadata like "sex" or "group". If you do not have a key the notebook can create a barebones key that you can download and add columns to.
