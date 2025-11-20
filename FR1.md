@@ -1,11 +1,11 @@
 ## FR1
 
-### [Wiki Page with Data example and Code](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1)
+### [Wiki Page](https://github.com/KravitzLabDevices/FED3_library/wiki/FixedRatio1)
 
-### [Link to Workbook](https://colab.research.google.com/drive/1TLBx18xjqZ_bF0aGWeYMqrJIEcMU3WfV?usp=sharing)
+### [Analysis Notebook](https://colab.research.google.com/drive/1_krp2nCb2j58OMnW_c_rZGpZzUGPvHfe)
 
 ### Instructions on how to use
-1. Upload your FR1 data as a Zip, Folder, or individual files 
+1. Upload your FR1 data 
 1. Upload pre-made key, make your own key in Excel using the provided sample key (in the notebook), or make the columns in the notebook itself
 1. Run Metrics code
 1. Using the grouping function choose which groups to compare the metrics of, also select hue of the bar graphs to produce ready figures
