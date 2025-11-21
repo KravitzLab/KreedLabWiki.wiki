@@ -156,14 +156,7 @@
 - [Von frey analysis](https://colab.research.google.com/drive/1vlaetNtU9JnOM2yRfeT1rH2AbtVr8LJv?usp=sharing)  
 
 
-### FED3
-
-- [Concatenating FED3 Files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)  
-- [Aligning and Cropping Fed Files](https://colab.research.google.com/drive/1WrAQci9Rhk6Ze_gUGSoaSh88orCvNE_Z?usp=sharing)
-- [FR1](https://github.com/KravitzLab/KreedLabWiki/wiki/FR1)  
-- [PR1](https://github.com/KravitzLab/KreedLabWiki/wiki/PR1)  
-- [Bandit](https://github.com/KravitzLab/KreedLabWiki/wiki/Bandit)  
-- [Logistic Regression Classifier](https://colab.research.google.com/drive/1iFTkLa68AZZofLr1QtxgXwBdL6kqYoGs?usp=sharing)
+### [FED3 analyses](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_Analyses)
 
 ### BEAM
 
