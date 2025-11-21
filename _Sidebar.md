@@ -158,9 +158,7 @@
 
 ### [FED3 analyses](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_Analyses)
 
-### BEAM
-
-- [BEAM Analysis](https://colab.research.google.com/drive/1phg6ukVw30ZQaUdoQpSOx_bcZrpMdJEK?usp=sharing)  
+### [BEAM Analysis](https://colab.research.google.com/drive/1phg6ukVw30ZQaUdoQpSOx_bcZrpMdJEK?usp=sharing)  
 
 ### Electrophysiology
 
