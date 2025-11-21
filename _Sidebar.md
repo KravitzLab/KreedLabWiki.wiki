@@ -40,7 +40,7 @@
 - [Loading nanoject](https://github.com/KravitzLab/KreedLabWiki/wiki/loading_nanoject)
 - [Virus injections](https://github.com/KravitzLab/KreedLabWiki/wiki/viral_injections)
 - [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
-- [Stereotaxic Injection surgery] (https://github.com/KravitzLab/KreedLabWiki/wiki/Stereotaxic-Injection-Mouse-Surgery)
+- [Stereotaxic Injection surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Stereotaxic-Injection-Mouse-Surgery)
 
 ### ✂️ Other Surgical Protocols  
 - [SNI surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
