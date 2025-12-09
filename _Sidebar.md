@@ -154,7 +154,7 @@
 
 ### [Von frey analysis](https://colab.research.google.com/drive/1vlaetNtU9JnOM2yRfeT1rH2AbtVr8LJv?usp=sharing)  
 
-### [FED3 analyses](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3_Analyses)
+### [FED3 analyses](https://github.com/KravitzLab/FED3Analyses)
 
 ### [BEAM analyses](https://github.com/KravitzLab/KreedLabWiki/wiki/BEAM_Analyses)  
 
