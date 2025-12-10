@@ -194,6 +194,7 @@
 ## 🧱 Miscellaneous Tools
 
 - [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)
+- [Stereotaxic mouse riser](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicMouseRiser)
 - [Bambu Studio (3D Printing)](https://github.com/KravitzLab/KreedLabWiki/wiki/Bambu-Studio-tips)  
 - [Video: Overlay Digital Pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Digital)  
 - [Video: Overlay Analog Trace](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Analog)  
