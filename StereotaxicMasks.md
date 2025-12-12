@@ -1,0 +1,1 @@
+![alt](https://github.com/KravitzLab/KreedLabWiki/blob/main/images/SwapStereotaxMasks.gif?raw=true)
