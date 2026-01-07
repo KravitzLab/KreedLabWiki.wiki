@@ -7,8 +7,12 @@ Mice eat ~2-4g of food per day so if your method is returning values way above o
 - The scale can sometimes touch something like a notebook, giving an improper reading.  Make sure there is nothing nudged up against the scale while weighing.
 - Use weighing dishes with a metal grid to stop mice from taking large chunks out of the dish.  While nothing is perfect, this is the best we've found, and is more accurate that dishes without grids, or weighing food from the wire rack on top.
 - Accuracy can be compromised by food spillage and crumbs, as well as contamination from feces and urine in the food dish. Do your best to minimize or document these issues.
+<img src="https://github.com/user-attachments/assets/e4a19fec-055b-4f74-9c39-1d188adabe03" width="200">
+<img src="https://github.com/user-attachments/assets/8a54c31a-8b74-493b-b51b-f7909575cc29" width="200">
 
-PHOTOS
+
+
+
 
 The best way to deal with all of this is to enter weights into a Google Drive sheet (Chantelle: Template sheet here!) as you weigh them, and use formulas to calculate the food eaten as you weigh them - if you get numbers that don't make sense (as in yellow below), you can re-weigh the food right away, or make a note of it if the weighing seems accurate but not plausible.
 
