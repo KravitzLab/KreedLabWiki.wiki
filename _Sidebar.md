@@ -12,7 +12,7 @@
 - [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
 - [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)  
 - [Transnetyx info](https://github.com/KravitzLab/KreedLabWiki/wiki/Transnetyx)  
-- [Onboarding WashU Undergraduates](https://github.com/KravitzLab/KreedLabWiki/wiki/Onboarding Undergrads)  
+- [Onboarding WashU Undergraduates](https://github.com/KravitzLab/KreedLabWiki/wiki/OnboardingUndergrads)  
  
 ## EHS and DCM procedures 
 - [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
