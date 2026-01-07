@@ -35,6 +35,10 @@
 
 ## 🧪 Experimental Protocols
 
+### Weighing mice and food
+- [Weighing mice](https://github.com/KravitzLab/KreedLabWiki/wiki/WeighingMice)
+- [Weighing food](https://github.com/KravitzLab/KreedLabWiki/wiki/WeighingFood)
+
 ### ✂️ Intracranial Surgical Protocols  
 - [Making injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Loading nanoject](https://github.com/KravitzLab/KreedLabWiki/wiki/loading_nanoject)
