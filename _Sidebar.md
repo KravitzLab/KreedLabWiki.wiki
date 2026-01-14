@@ -43,9 +43,8 @@
 ### ✂️ Intracranial Surgical Protocols  
 - [Making injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)
 - [Loading nanoject](https://github.com/KravitzLab/KreedLabWiki/wiki/loading_nanoject)
-- [Virus injections](https://github.com/KravitzLab/KreedLabWiki/wiki/viral_injections)
-- [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
 - [Stereotaxic Injection surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Stereotaxic-Injection-Mouse-Surgery)
+- [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
 
 ### ✂️ Other Surgical Protocols  
 - [SNI surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
