@@ -5,6 +5,7 @@
 ## 📘 General Information
 - [Onboarding Guide](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)  
 - [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
+- [NRB Printer setup](https://github.com/KravitzLab/KreedLabWiki/wiki/PrinterSetup)
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
 - [Software Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)  
 - [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
