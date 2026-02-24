@@ -12,3 +12,11 @@ Dose the animals 0.01mL per gram (for example a 22 g animal would receive 0.22 m
 Final dose should be 1 μg/kg (NOT mg!!!) on the low end, and 10μg/kg on the high end.
 
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/8d89bb6e-753d-4151-b2c0-843e66014107" />
+
+<p>
+<p>
+<p>
+
+Dosing reference:  
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/433c4179-28ad-4819-bbc4-8f577195bd62" />  
+https://www.nature.com/articles/0803284
