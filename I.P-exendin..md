@@ -1,14 +1,14 @@
-## Material needed : 
-- Exendin powder (Link) 
-- PBS
-- Syringes 
-- Precision scale
-- Pipette (50 uL)
-- Ependorfs
-- Saline 
+- [Exendin4 ](https://www.medchemexpress.com/Exendin-4.html) - we typically buy 10mg  
+- Stablity: [Exendin4 datasheet](https://file.medchemexpress.com/batch_PDF/HY-13443/Exendin-4-DataSheet-MedChemExpress.pdf) says it is stable in powder form for 1 year at -20C
 
-Use the 1 mg/mL stock (purple tube in -20 freezer) and make an intermediate dilution. You should dilute it to a ratio of 10 ųL stock : 990 ųL saline  
-Take the intermediate and dilute again, use 100 ųL intermediate : 900 ųL saline  
-Then dose the animals 0.1mL per gram (for example a 22 g animal would receive 0.22 mL drug)  
+Stock solution:
+Make 1mg/ml stock solution - Weigh out as close to 1mg as you can and dilute with PBS.  It should go into solution easily.
+Aliquot this into 50uL aliquots (20 of them!)
 
-## IP Injection
+Working solution for IP injections:
+Dilute stock solution 1:1000 in PBS for injection - 1μL goes into 999μL (basically 1mL) of PBS.
+Dose the animals 0.01mL per gram (for example a 22 g animal would receive 0.22 mL drug)  
+
+Final dose should be 1 μg/kg (NOT mg!!!) on the low end, and 10μg/kg on the high end.
+
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/8d89bb6e-753d-4151-b2c0-843e66014107" />
