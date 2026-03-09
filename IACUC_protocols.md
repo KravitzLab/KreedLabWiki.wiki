@@ -1,1 +1,1 @@
-[Creed M 24-0211 17099.pdf](https://github.com/user-attachments/files/16430785/Creed.M.24-0211.17099.pdf)
+Please log in to [LAMPS](https://research.washu.edu/lamps/) to view IACUC animal protocols.
