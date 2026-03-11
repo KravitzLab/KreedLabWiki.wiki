@@ -136,6 +136,7 @@
 ### [FED3](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3)
 - [FED3 Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)  
 - [FED3 Human Bandit Code](https://github.com/KravitzLab/KreedLabWiki/wiki/HumanBandit)  
+- [Synchronizing FED3 with recordings](https://github.com/KravitzLab/KreedLabWiki/wiki/SyncFED3)  
 - [FED3 Artwork](https://github.com/KravitzLabDevices/FED3/wiki/Artwork)
 
 ### Sippers
