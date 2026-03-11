@@ -14,5 +14,7 @@ The .ino code in this folder is modified from the version in the FED3 library in
      6 pulses = Unrewarded poke (these can be commented out for 100:0 sessions, as all pokes are rewarded/not)
 
 5. To make 4 output pulses work for Pellet drop we need to modified the FED3.cpp library file as follows: Add this BNC function to the Feed() function in the fed3.cpp library file after if (pelletDispensed == true) {  
-`    BNC(50, 4); //send 4 pulses of 50ms each to the BNC port when the pellet is dispensed A modified .cpp file is in this folder`
+`    BNC(50, 4); //send 4 pulses of 50ms each to the BNC port when the pellet is dispensed `
+
+A modified .cpp file is in the folder linked above
 
