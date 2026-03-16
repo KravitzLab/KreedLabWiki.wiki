@@ -23,6 +23,7 @@
 
 ## 🐭 Animal policies
 - [Cage cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Cage_cards)  
+- [Red Hazard cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Red_cards)  
 - [Surgery cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery_cards)  
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
 - [Cage Check](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
