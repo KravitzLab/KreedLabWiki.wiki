@@ -7,4 +7,4 @@
 * We usually do not use any chemical hazard in lab, so 'NA' should be marked there.
 * Please check the viral vector box as needed (AAV in most cases)
 
-          ** THIS CARD IS MANDATORY**
+          **THIS CARD IS MANDATORY**
