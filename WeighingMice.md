@@ -8,7 +8,7 @@ Mice will gain ~1-2g per week on HFD, and remain mostly stable (<1g per week) on
 
 PHOTOS
 
-The best way to deal with all of this is to enter weights into a Google Drive sheet (Chantelle: Template sheet here!) as you weigh them, and use formulas to calculate the food eaten as you weigh them - if you get numbers that don't make sense (as in yellow below), you can re-weigh the food right away, or make a note of it if the weighing seems accurate but not plausible.
+The best way to deal with all of this is to enter weights into a Google Drive sheet as you weigh them, and use formulas to calculate the food eaten as you weigh them - if you get numbers that don't make sense (as in yellow below), you can re-weigh the food right away, or make a note of it if the weighing seems accurate but not plausible.
 
 Example of a weighing scheme in Google Drive  
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/9af8218c-d9e7-4205-b8bb-ba8e3cb3dfa0" />
