@@ -6,8 +6,6 @@ Mice will gain ~1-2g per week on HFD, and remain mostly stable (<1g per week) on
 - The scale can sometimes touch something like a notebook, giving an improper reading. Make sure there is nothing nudged up against the scale while weighing.
 - Mice move around, making it hard to get an accurate weight.
 
-PHOTOS
-
 The best way to deal with all of this is to enter weights into a Google Drive sheet as you weigh them, and use formulas to calculate the food eaten as you weigh them - if you get numbers that don't make sense (as in yellow below), you can re-weigh the food right away, or make a note of it if the weighing seems accurate but not plausible.
 
 Example of a weighing scheme in Google Drive  
