@@ -86,6 +86,8 @@
 **Acquisition**  
 - [Neurophotometrics](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)  
 - [RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)  
+- [Focusing the RWD system](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)  
+
 
 **Analysis**  
 - [Signal Preprocessing](https://colab.research.google.com/drive/1YfH_SPV3gmSzht96lmFDBnK9Md-C5qwF?usp=sharing)  
