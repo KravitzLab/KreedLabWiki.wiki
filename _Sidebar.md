@@ -26,7 +26,7 @@
 - [Red Hazard cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Red_cards)  
 - [Surgery cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery_cards)  
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
-- [Cage Check](<a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/KravitzLab/KreedLabWiki/main/Files/Kreed_Lab_Mouse_Check_Guidelines.pdf" target="_blank">Cage Check</a>)
+- [Cage Check](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/KravitzLab/KreedLabWiki/main/Files/Kreed_Lab_Mouse_Check_Guidelines.pdf)
 - [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)  
 - [Mouse Genotyping](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Genotyping)
 - [Autoclave](https://github.com/KravitzLab/KreedLabWiki/wiki/HowToAutoclave)  
