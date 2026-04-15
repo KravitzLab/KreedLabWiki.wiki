@@ -1,4 +1,4 @@
-This is a 3D file for a long sipper tube holder that can be used to provide fluids to mice in overnight experiments in large clear boxes.  It is made from a 3D print with a metal clip bolted on.  Print it in white or clear PLA filament to not interfere with tracking black mice.  Uses the same sipper tubes as [OG sipper](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper).
+This is a 3D file for a long sipper tube holder that can be used to provide fluids to mice in overnight experiments in large clear boxes.  It is made from a 3D print with a metal clip bolted on.  Print it in white or clear PLA filament to not interfere with tracking black mice.  Uses the same sipper tubes as [OG sipper](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper).  Make sure to drill a hole in the sipper tube cap.
 
 ![image](https://github.com/user-attachments/assets/8a08c661-a93e-4310-ab0c-5b8ea7edf9d2)
 
