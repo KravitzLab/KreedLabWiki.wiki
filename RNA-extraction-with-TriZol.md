@@ -79,8 +79,8 @@ _For big punches such as the PFC you can add 1mL of Trizol instead of 800uL_
 
 
 _NB : When the interphase is quite visible (white layer, more or less thick), it usually mean that your extraction is successfull because it means that you had quite a lot of biological material to begin with, do not freak out if the interphase is not super thick though, it's not unusual when dealing with very small samples_
-
-11-B OPTIONNAL : Add 1uL of RNA grade glycogen 20mg/mL to add 20ug of glycogen in the separated phase. It's optionnal because glycogen helps carryover the nucleic acid and can help increase the yield, if you are dealing with rather big/RNA rich structures, you might not need to add it. 
+11-B-1 : OPTIONNAL : You can redo a chloroform extraction to improve the quality of RNA.
+11-B-2: OPTIONNAL : Add 1uL of RNA grade glycogen 20mg/mL to add 20ug of glycogen in the separated phase. It's optionnal because glycogen helps carryover the nucleic acid and can help increase the yield, if you are dealing with rather big/RNA rich structures, you might not need to add it. 
 
 12- Add 400 uL of Isopropanol to the new eppendorf tube with the aquaeous phase, then mix vigorously for 15 seconds.
 
@@ -112,9 +112,9 @@ _When you have quite a lot of RNA or when you use a carryover such as glycogen, 
 
 10- Centrifuge the tubes 13000 RPM at 4°c for 2 minutes
 
-11- Empty the tubes once more
+11- Empty the tubes once more, proceed with a last EtOH 75% wash before centrifugation 13000 RPM for 2 min.
 
-12- Dry out the tubes by letting them rest flat down on a paper towel for 15 minutes. It's important to not overdry the pellets or else it will be hard to resuspend it. 
+12- Empty the tubes and Dry out the tubes by letting them rest flat down on a paper towel for 15 minutes. It's important to not overdry the pellets or else it will be hard to resuspend it. 
 
 13- Add 20uL of RNA-free water in the tubes (do aspirations and reflux to solubilise the RNA) 
 
@@ -196,5 +196,12 @@ Trizol extraction weaknesses :
 
 <img width="464" height="341" alt="image" src="https://github.com/user-attachments/assets/9a3cbf17-d701-4824-a3fd-47407d75e0b4" />
 
+### ADDENDUM [04-23-26]
+
+After try and errors, I strongly recommend, at least when using Trizol from Thermofisher scientific, to do a 2nd chloroform extraction and 3 EtOH75% washes. It greatly improves the ratios of 260/230 without affecting the RNA concentration
+
+<img width="155" height="210" alt="image" src="https://github.com/user-attachments/assets/d908d1f3-2a4b-4bfe-8d8e-617ad3431c68" />
+<img width="155" height="210" alt="image" src="https://github.com/user-attachments/assets/b1c2e610-d439-41b9-82f0-bee3d280c99c" />
+<img width="155" height="210" alt="image" src="https://github.com/user-attachments/assets/83d7bbda-4aec-4b9a-871f-8ff903d518f5" />
 
 
