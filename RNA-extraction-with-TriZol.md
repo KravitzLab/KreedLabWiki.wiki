@@ -79,7 +79,10 @@ _For big punches such as the PFC you can add 1mL of Trizol instead of 800uL_
 
 
 _NB : When the interphase is quite visible (white layer, more or less thick), it usually mean that your extraction is successfull because it means that you had quite a lot of biological material to begin with, do not freak out if the interphase is not super thick though, it's not unusual when dealing with very small samples_
+
+
 11-B-1 : OPTIONNAL : You can redo a chloroform extraction to improve the quality of RNA.
+
 11-B-2: OPTIONNAL : Add 1uL of RNA grade glycogen 20mg/mL to add 20ug of glycogen in the separated phase. It's optionnal because glycogen helps carryover the nucleic acid and can help increase the yield, if you are dealing with rather big/RNA rich structures, you might not need to add it. 
 
 12- Add 400 uL of Isopropanol to the new eppendorf tube with the aquaeous phase, then mix vigorously for 15 seconds.
