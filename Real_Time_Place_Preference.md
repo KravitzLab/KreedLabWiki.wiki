@@ -24,7 +24,7 @@
 
 ![image](https://github.com/user-attachments/assets/72ae92d6-e327-491a-a9a6-45c050e25ea4)
 
-- We first apply a crop to fit the camera's tracking field of view to the dimensions of the arena. If we inspect the crop properties, we can see the dimensions of the cropped field in terms of pixels, the most important field here to check is the width, because we will use that information to determine when stimulation is triggered when the subject is at a specific point in the x/y space. Half of the width of the crop segments the arena symmetrically.
+- We first apply a crop to fit the camera's tracking field of view to the dimensions of the arena. If we inspect the crop properties, we can see the dimensions of the cropped field in terms of pixels, the most important field here to check is the width, because we will use that information to determine when stimulation is triggered when the subject is at a specific point in the x/y space. Half of the width of the crop segments the arena symmetrically. The update RTPP workflow moves this crop to before the split so that only the cropped portion of the frame is saved to decrease file size.
 
 ![image](https://github.com/user-attachments/assets/b10ecf01-3ca7-4183-b2e6-ed0551be6f2b)
 
@@ -43,7 +43,7 @@
 ![image](https://github.com/user-attachments/assets/2bb19b43-0ef9-4fc2-9b26-4df4c6d0b3b4)
 ![image](https://github.com/user-attachments/assets/9fe94e2f-3692-49df-8bf4-4d68f9125621)
 
-- CsvWrite and VideoWrite: set the file name and where it should be stored. Must add the file extension (.avi/.csv) to the end of the file names. VideoWrite node is capable of downscaling pixel size (ie 1080p to 480p) but not frame rate. If you change the frame rate from the camera default it will simply change the playback speed instead of dropping frames. See [BonsaiHeaders](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiHeaders) for information on how to set CSV column headers.
+- CsvWrite and VideoWrite: set the file name and where it should be stored. Must add the file extension (.avi/.csv) to the end of the file names. VideoWrite node is capable of downscaling resolution (ie 1080p to 480p) but not frame rate. If you change the frame rate from the camera default, it will simply change the playback speed instead of dropping frames. See [BonsaiHeaders](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiHeaders) for information on how to set CSV column headers.
 
 **Tutorials for trigger laser at certain frequency**:
 
