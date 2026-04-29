@@ -18,9 +18,9 @@ Other tools and materials (these are not sterilized):
 •	Dental acrylic and liquid  
 
 # Anesthetize mouse
-•	Place mouse in anesthetizing box until limbs lose rigidity. DO NOT leave mouse unattended; too long in the box can kill the mouse. 
-•	Quickly move mouse to stereotax and place in ear bars. IF THE MOUSE WAKES UP BEFORE SECURELY IN THE BITE BAR, use the isoflurane box to re-anesthetize. 
-•	At this point, the level of isoflurane can be lowered to 1.0-2.0. Leave him like this for ~1-2 minutes for the anesthesia level to equilibrate.  
+•	Place mouse in anesthetizing box until limbs lose rigidity. DO NOT leave mouse unattended; too long in the box can kill the mouse.  
+•	Quickly move mouse to stereotax and place in ear bars. IF THE MOUSE WAKES UP BEFORE SECURELY IN THE BITE BAR, use the isoflurane box to re-anesthetize.  
+•	At this point, the level of isoflurane can be lowered to 1.0-2.0. Leave him like this for ~1-2 minutes for the anesthesia level to equilibrate.    
 •	Continuously monitor the mouse throughout surgery to ensure proper anesthesia.  
 
 # Surgery part 1 - prepare skull for electrodes
