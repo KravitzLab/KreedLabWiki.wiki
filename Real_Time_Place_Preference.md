@@ -43,7 +43,9 @@
 ![image](https://github.com/user-attachments/assets/2bb19b43-0ef9-4fc2-9b26-4df4c6d0b3b4)
 ![image](https://github.com/user-attachments/assets/9fe94e2f-3692-49df-8bf4-4d68f9125621)
 
-- CsvWrite and VideoWrite: set the file name and where it should be stored. Must add the file extension (.avi/.csv) to the end of the file names. VideoWrite node is capable of downscaling resolution (ie 1080p to 480p) but not frame rate. If you change the frame rate from the camera default, it will simply change the playback speed instead of dropping frames. See [BonsaiHeaders](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiHeaders) for information on how to set CSV column headers.
+- CsvWrite: set the CSV file name and where it should be stored. Must add the file extension (.csv) to the end of the file name.  See [BonsaiHeaders](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiHeaders) for information on how to set CSV column headers.
+
+- VideoWrite: set the video file name and where it should be stored. Must add the file extension (.avi) to the end of the file name. FourCC determines the compression codec and should be set to FMP4. FrameSize is capable of downscaling resolution (ie 1080p to 480p) but FrameRate cannot alter the FPS. If you change the frame rate from the camera default, it will simply change the playback speed instead of dropping frames.
 
 **Tutorials for trigger laser at certain frequency**:
 
@@ -66,7 +68,7 @@
 
 - If you do not find Firmata in the File - Example code, install Firmata first in the library manager.  
 
-- If you open the Bonsai RTPP scrip and find the script looks like what is shown in the screenshot attached below, you need to install several packages in Manage Packages. **Some packages to install**: Bonsai.StarterPack; Bonsai.Arduino; Bonsai.Video; Bonsai.Video.Desgin; Bonsai.FFmpeg
+- If you open the Bonsai RTPP scrip and find the script looks like what is shown in the screenshot attached below, you need to install several packages in Manage Packages. **Some packages to install**: Bonsai.StarterPack; Bonsai.Arduino; Bonsai.Video; Bonsai.Video.Desgin; Bonsai.FFmpeg; Bonsai.Scripting.Expressions
 <img width="459" height="166" alt="image" src="https://github.com/user-attachments/assets/8904444c-a2cf-42d2-9a52-7c4365c840a4" />
 
 
