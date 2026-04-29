@@ -115,7 +115,7 @@
 - [Overhead tracking](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiTracking)  
 - [RTPP](https://github.com/KravitzLab/KreedLabWiki/wiki/Real_Time_Place_Preference)  
 - [Triggered delayed videos](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Triggered_Recording)  
-- [Adding Headers to a CSV](https://github.com/KravitzLab/KreedLabWiki/wiki/BonsaiHeaders)  
+- [CSV Headers](https://github.com/KravitzLab/KreedLabWiki/wiki/CSV-Headers)  
 
 ### 🔬 Histology
 - [Antibody stocks](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/)  
