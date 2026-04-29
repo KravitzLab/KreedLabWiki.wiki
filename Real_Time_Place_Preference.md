@@ -8,7 +8,7 @@
 - Place preference arena with background to segment mouse coat color.
 - Blue laser for ChR2 and green  laser for some inhibition experiments, such as inhibition with Arch.
 - Fiber optic rotatory joint patch cables for optogenetics (it can prevent fiber damage from specimen movement in freely moving set up).
-- Computer running [Bonsai RTPP script](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/BonsaiWorkflows/RTPP.bonsai)
+- Computer running [Bonsai RTPP script](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/BonsaiWorkflows/RTPPupdated.bonsai)
 
 **Experimental execution**:
 
