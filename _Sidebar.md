@@ -33,6 +33,7 @@
 - Diet nutritional information  
 -- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/5053.pdf)  
 -- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
+-- [FED3 chocolate crispies (ViaCheff)](https://github.com/KravitzLab/KreedLabWiki/wiki/Crispies)  
 -- [High fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)  
 
 ---
