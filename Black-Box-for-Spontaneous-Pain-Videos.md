@@ -6,6 +6,9 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 - **Camera:** [E-con Systems See3CAM_CU27 · SKU: CHLCC_BX_H02R1](https://www.e-consystems.com/usb-cameras/sony-starvis-imx462-ultra-low-light-camera.asp)
   - You can get either the enclosed ($199) or non-enclosed camera ($149).
   - If you choose to go with the non-enclosed camera, [this](https://www.tinkercad.com/things/goZ18qcG49P-see3camcu27casing?sharecode=LDL0_HJwNbFPs6JSOoEphhu_e4VZkE8zvJOpceY1tAg) is the 3d-printed file I used. Or you can design your own enclosure.
+- **Lens:** [Marshall Electronics M12-Mount 2.8-12mm IR Varifocal Lens MFR #CV-2812-3MP](https://www.bhphotovideo.com/c/product/1428706-REG/marshall_electronics_cv_2812_3mp_m12_2_8_12mm_f_1_4_3mp.html)
+  - The camera already came with a different lens, so you just need to remove the original one and replace with this one.
+  - These are manual focus, so you do need to adjust the focus when you initially set it up. Once set DO NOT change the focus.
 - **3D printing filament:** [Amazon - Overture 4KG Bundle PLA Plus (PLA+)](https://a.co/d/09crz8Hh)
 - **Clear acrylic view panel:** [Amazon - 7x7x1/8 plexiglass sheets](https://a.co/d/001FSFYH)
 - **LED strip light power supply:** [Amazon - 12V 2A LED Power Supply](https://a.co/d/08dY5NYm)
@@ -40,18 +43,12 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 </details>
 
 ---
+## More notes on the physical set up
+We use [OBS Studio](https://obsproject.com/download) to record these videos. Once the software is downloaded, you also need to install this [Source Record](https://obsproject.com/forum/resources/source-record.1285/) extension so that you can save the combined video, as well as separate raw files from each camera before combining.
+- For those who are super curious, watch [this](https://www.youtube.com/watch?v=1X7aj-0LExI) YouTube video.
 
-## Software requirement
-We use [OBS Studio](https://obsproject.com/download) to record these videos. Once the software is downloaded, you also need to install [this]() extension so that 
-
-
+We kept our behavior boxes inside [this IKEA cabinet](https://www.ikea.com/us/en/p/brimnes-cabinet-with-doors-black-80300660/) and added [this drawer slider] from Amazon for easier set up the day of recordings.
 
 ---
-
-## Quick Setup
-1. Print the **camera mount** and **bottle holder** with the settings above.  
-2. Seat the Arducam in the printed mount; check USB cable strain relief.  
-3. Place both prints into the acrylic box; verify camera FOV and stability.  
-4. Connect via USB; confirm OS recognizes a UVC camera (no driver needed on most systems).  
-
-> Tip: If you plan to share files publicly, export STLs from Tinkercad and attach them to this repo release.
+## Quick Setup specific to Kreed Lab
+1. Turn on the switch on the side of the cabinet to switch on the IR lights.
