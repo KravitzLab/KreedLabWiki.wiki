@@ -80,4 +80,4 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 6. To clean up, make sure you use **soap and water only (no alcohol)** to clean the view panel and the mouse holder. 
     - Unfortunately, 70% ethanol smudges the acrylic panel and melts away the 3d printed enclosure...
 
-7. When you're done for the day, **please shut off everything**, including the IR lights and the computer, so that the setup doesn't overheat. Make sure to backup your video files onto a hard drive or on box.  
+7. When you're done for the day, **please shut off everything**, including the IR lights and the computer. Failure to do so will lead to overheating and a very disappointed look from Habby. Make sure to backup your video files onto a hard drive or on box.  
