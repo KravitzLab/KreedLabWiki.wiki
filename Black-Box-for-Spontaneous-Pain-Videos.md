@@ -52,8 +52,8 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 - We use [OBS Studio](https://obsproject.com/download) to record these videos. Once the software is downloaded, you also need to install this [Source Record](https://obsproject.com/forum/resources/source-record.1285/) extension so that you can save the combined video, as well as separate raw files from each camera before combining.
   - For those who are super curious, watch [this](https://www.youtube.com/watch?v=1X7aj-0LExI) YouTube video.
 
-- We kept our behavior boxes inside [this IKEA cabinet](https://www.ikea.com/us/en/p/brimnes-cabinet-with-doors-black-80300660/) and added [this adhesive drawer slider](https://a.co/d/00WJgs6A) from Amazon for easier set up the day of recordings.
-  - We also marked on the view panel with where the mouse holder box should be to make it easier to position them. 
+- We kept our behavior boxes inside [this IKEA cabinet](https://www.ikea.com/us/en/p/brimnes-cabinet-with-doors-black-80300660/) and added [this adhesive drawer slider](https://a.co/d/00WJgs6A) from Amazon for easier setup the day of recordings.
+  - We also marked on the view panel with a sharpie to indicate where the mouse holder box should be to make it easier to position them. 
 
 ---
 ## Quick setup for video acquisition (specific to Kreed Lab)
