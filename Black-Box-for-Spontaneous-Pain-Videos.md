@@ -70,4 +70,14 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 4. Verify that the output settings are set properly.
     - On the main screen, go to "File" > "Settings" > "Output" > "Recording", you can change your recording path there. 
     - If you would like to change the FPS, go to "File" > "Settings" > "Video" > "Common FPS Values". Please change the FPS setting here only so that the raw individual videos all have the same FPS. We use "60" here. 
-    - For individual sources, click on the source name and then click on "Filters", 
+    - For individual sources, click on the source name and then click on "Filters". As pictured below as an example, click on "camera_right" to either change the path or the filename. 
+<img width="559.5" height="394.5" alt="Capture2" src="https://github.com/user-attachments/assets/d31897b6-1512-47e2-a135-fab31cc11ec3" />
+
+5. Once you're done setting these things above, you're ready to record! Note that you should only need to set the above once at the beginning of the recording day. 
+    - After you place the mouse inside the mouse holder, adjust it so that the box is within the marked boundaries on the acrylic sheet.
+    - Simply click "Start Recording" and wait for however long you'd like to record them for. I record for at least 30 minutes.
+
+6. To clean up, make sure you use **soap and water only (no alcohol)** to clean the view panel and the mouse holder. 
+    - Unfortunately, 70% ethanol smudges the acrylic panel and melts away the 3d printed enclosure...
+
+7. When you're done for the day, **please shut off everything**, including the IR lights and the computer, so that the setup doesn't overheat. Make sure to backup your video files onto a hard drive or on box.  
