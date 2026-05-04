@@ -2,6 +2,11 @@
 This workflow is adapted from here-
 https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
   - The only difference is we used a smaller sized camera box. Everything else should be the same.
+
+<img width="554" height="378" alt="blackbox" src="https://github.com/user-attachments/assets/79251b81-1d60-4555-9335-57046bbad747" />
+
+> Pictured here is what our setup looks like inside the cabinet. Note that the box on the right is pulled out.
+
 ## Bill of Materials (adapted)
 - **Camera:** [E-con Systems See3CAM_CU27 · SKU: CHLCC_BX_H02R1](https://www.e-consystems.com/usb-cameras/sony-starvis-imx462-ultra-low-light-camera.asp)
   - You can get either the enclosed ($199) or non-enclosed camera ($149).
@@ -44,11 +49,25 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 
 ---
 ## More notes on the physical set up
-We use [OBS Studio](https://obsproject.com/download) to record these videos. Once the software is downloaded, you also need to install this [Source Record](https://obsproject.com/forum/resources/source-record.1285/) extension so that you can save the combined video, as well as separate raw files from each camera before combining.
-- For those who are super curious, watch [this](https://www.youtube.com/watch?v=1X7aj-0LExI) YouTube video.
+- We use [OBS Studio](https://obsproject.com/download) to record these videos. Once the software is downloaded, you also need to install this [Source Record](https://obsproject.com/forum/resources/source-record.1285/) extension so that you can save the combined video, as well as separate raw files from each camera before combining.
+  - For those who are super curious, watch [this](https://www.youtube.com/watch?v=1X7aj-0LExI) YouTube video.
 
-We kept our behavior boxes inside [this IKEA cabinet](https://www.ikea.com/us/en/p/brimnes-cabinet-with-doors-black-80300660/) and added [this drawer slider] from Amazon for easier set up the day of recordings.
+- We kept our behavior boxes inside [this IKEA cabinet](https://www.ikea.com/us/en/p/brimnes-cabinet-with-doors-black-80300660/) and added [this adhesive drawer slider](https://a.co/d/00WJgs6A) from Amazon for easier set up the day of recordings.
+  - We also marked on the view panel with where the mouse holder box should be to make it easier to position them. 
 
 ---
 ## Quick Setup specific to Kreed Lab
-1. Turn on the switch on the side of the cabinet to switch on the IR lights.
+1. Turn on the switch on the left side of the cabinet to switch on the IR lights.
+
+2. Open OBS Studio. Both cameras should already be added in there. 
+<img width="619" height="307" alt="Capture" src="https://github.com/user-attachments/assets/a3762def-9af0-4e38-aa13-5d83f692a92b" />
+
+3. Double check the camera settings by double-click on the source, then click on "configure video". Everything should be left as default, except for "Contrast" (set it to the highest) and "Saturation" (set it to the lowest). Also under "Camera Control", set "Exposure" to the lowest. Do this for all video sources.
+<img width="722" height="447.5" alt="Capture1" src="https://github.com/user-attachments/assets/371ca178-5245-44d1-b012-47332c6f3606" />
+
+> Note that this is where you can also change the resolution as well as the FPS. We set the resolution to "1280x720" and FPS to "Match Output FPS" so that the combined videos and raw individual videos have the same FPS. 
+
+4. Verify that the output settings are set properly.
+    - On the main screen, go to "File" > "Settings" > "Output" > "Recording", you can change your recording path there. 
+    - If you would like to change the FPS, go to "File" > "Settings" > "Video" > "Common FPS Values". Please change the FPS setting here only so that the raw individual videos all have the same FPS. We use "60" here. 
+    - For individual sources, click on the source name and then click on "Filters", 
