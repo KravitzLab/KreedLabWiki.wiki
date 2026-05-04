@@ -56,7 +56,7 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
   - We also marked on the view panel with where the mouse holder box should be to make it easier to position them. 
 
 ---
-## Quick Setup specific to Kreed Lab
+## Quick setup for video acquisition (specific to Kreed Lab)
 1. Turn on the switch on the left side of the cabinet to switch on the IR lights.
 
 2. Open OBS Studio. Both cameras should already be added in there. 
