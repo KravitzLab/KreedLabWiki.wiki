@@ -110,6 +110,7 @@
 
 ### Behavior Chambers
 - [FED Boxes](https://github.com/KravitzLab/KreedLabWiki/wiki/FED-Boxes)
+- [Black Box for Spontaneous Pain](https://github.com/KravitzLab/KreedLabWiki/wiki/Black-Box-for-Spontaneous-Pain-Videos)
 
 ### Bonsai workflows
 - [Bonsai installation](https://github.com/KravitzLab/KreedLabWiki/wiki/Bonsai_Installation)  
