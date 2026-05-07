@@ -55,8 +55,30 @@ https://github.com/rslivicki/PixelPaws/blob/master/hardware.md
 - We kept our behavior boxes inside [this IKEA cabinet](https://www.ikea.com/us/en/p/brimnes-cabinet-with-doors-black-80300660/) and added [this adhesive drawer slider](https://a.co/d/00WJgs6A) from Amazon for easier setup the day of recordings.
   - We also marked on the view panel with a sharpie to indicate where the mouse holder box should be to make it easier to position them. 
 
+
 ---
-## Quick setup for video acquisition (specific to Kreed Lab)
+## Recording videos (instructions specific to Kreed Lab)
+**[Recommended] Setup for video acquisition using PawCapture**
+> Ask rich from rob's lab for specific help with the GUI
+
+1. Turn on the switch on the left side of the cabinet to switch on the IR lights.
+
+2. Open Paw Capture GUI. Both cameras should already be added in there. 
+<img width="640" height="311" alt="image" src="https://github.com/user-attachments/assets/38885ada-82e5-4ac5-9b91-85a5c4834ca4" />
+
+3. Load the profile named "CreedLab_HW_2cams".
+
+4. Change the output file directory to where you want your videos to be saved to.
+
+5. Once you're done setting these things above, you're ready to record! 
+    - After you place the mouse inside the mouse holder, adjust it so that the box is within the marked boundaries on the acrylic sheet.
+
+6. To clean up, make sure you use **soap and water only (no alcohol)** to clean the view panel and the mouse holder. 
+    - Unfortunately, 70% ethanol smudges the acrylic panel and melts away the 3d printed enclosure...
+
+7. When you're done for the day, **please shut off everything**, including the IR lights and the computer. Failure to do so will lead to overheating and a very disappointed look from Habby. Make sure to backup your video files onto a hard drive or on box.  
+
+**[Follow these only if the other way doesn't work] Setup for video acquisition using OBS Studio**
 1. Turn on the switch on the left side of the cabinet to switch on the IR lights.
 
 2. Open OBS Studio. Both cameras should already be added in there. 
