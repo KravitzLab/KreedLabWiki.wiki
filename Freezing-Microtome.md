@@ -21,7 +21,7 @@
 - Use a razor blade to block off the cerebellum of the brain.  
 <img width="800" alt="Screenshot 2024-07-22 at 10 16 14" src="https://github.com/user-attachments/assets/4a448bcc-a38d-4fa1-ad90-c103153ebc8a">
 
-- Wipe off ice on the platform with a paint brush and add a small blob of OCT onto the platform
+- Wipe off ice on the platform with a paint brush and add a small blob of OCT onto the cleared region
 <img width="800" alt="Screenshot 2024-07-22 at 10 17 48" src="https://github.com/user-attachments/assets/5cd0e52e-c314-4a8b-afb7-d58b91e9e48b">
 
 - Before the blob of OCT completely freezes, put the brain cerebellum side down on the OCT. Try to level the brain completely. You can use extra OCT the base of the brain to secure it. 
