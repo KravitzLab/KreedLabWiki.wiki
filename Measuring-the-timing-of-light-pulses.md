@@ -1,6 +1,6 @@
-This page describes a cheap and simple device that can be attached to an oscilloscope (or patch rig, etc) to record the timing of light pulses. It won't measure quantitative mW accurately, but it can measure the timing of pulses really accurately.
+This page describes a cheap and simple device that can be attached to an oscilloscope (or patch rig, etc) to record the timing of light pulses. It won't measure quantitative mW accurately, but it can measure the timing of pulses really accurately.  
 
-It uses a BPW34 photodiode (~$2 each, widely available) connected directly to a BNC plug, with a 1KOhm resistor across the pins.
+It uses a BPW34 photodiode (~$2 each, widely available) connected directly to a BNC plug, with a 1KOhm resistor across the pins.  
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/c9aab5a0-3c82-4e6d-9f66-77f74a5ae96c" />
 
 Soldering photos here:  
