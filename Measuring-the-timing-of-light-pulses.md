@@ -1,4 +1,4 @@
-This page describes a cheap and simple device that can be attached to an oscilloscope (or patch rig, etc) to record the timing of light output from a fiber optic.  It is not going to be great for measuring quantitative mW or anything, but it can be used to measure timing of pulses really accurately.
+This page describes a cheap and simple device that can be attached to an oscilloscope (or patch rig, etc) to record the timing of light pulses. It won't measure quantitative mW accurately, but it can measure the timing of pulses really accurately.
 
 It uses a BPW34 photodiode (~$2 each, widely available) connected directly to a BNC plug, with a 1KOhm resistor across the pins.
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/c9aab5a0-3c82-4e6d-9f66-77f74a5ae96c" />
@@ -18,7 +18,7 @@ To use, attach the device to an oscilloscope with a BNC cable, and shine your pa
 Configure the ossciloscope range and scale to show your pulse.  Here, we are capturing 1ms pulses from an Arduino in the blue channel, and recording light power from the BPW34 on the yellow channel. Don't worry about the amplitude - that's not accurate, but the timing of the shape is!  
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9e622382-0e57-49a4-ab76-2a2dcecbb434" />
 
-From this, we learned that ThorLabs LEDs can produce 1ms pulses with high fidelity, but they can't produce 0.1ms pulses (or we can't measure them but either way use caution and validate if trying to make trains with sub-ms pulse widths!).
+From this, we learned that ThorLabs LEDs can produce 1ms pulses with high fidelity, but they have ~50us delay.  They also can't produce 0.1ms pulses accurately (or we can't measure them but either way use caution and validate if trying to make trains with sub-ms pulse widths!).
 
 
 
