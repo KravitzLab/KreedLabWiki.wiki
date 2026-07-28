@@ -208,7 +208,7 @@
 ## 🧱 Miscellaneous Tools
 
 - [Swap stereotaxic masks](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicMasks)
-- [Measure light pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/PulseApple)
+- [Measure light pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/Measuring-the-timing-of-light-pulses)
 - [Battery charging setup](https://github.com/KravitzLab/KreedLabWiki/wiki/BatteryCharging)
 - [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)
 - [Stereotaxic mouse riser](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicMouseRiser)
