@@ -12,7 +12,7 @@ Soldering photos here:
 You can also enclose it in a tasty case :)  ([TinkerCAD designs here](https://www.tinkercad.com/things/9jQlazZMWQU-light-sensor-fruits))   
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/49ff9194-03b7-4cc2-a417-c418e6504ea7" />
 
-To use, attach the device to an oscilloscope with a BNC cable, and shine your patch cord at the BPW34 photodiode. 
+To use, attach the device to an oscilloscope with a BNC cable, and shine your patch cord at the BPW34 photodiode.   
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/1a2b309f-6543-4cc8-879d-37d0004a3915" />
 
 Configure the ossciloscope range and scale to show your pulse.  Here, we are capturing 1ms pulses from an Arduino in the blue channel, and recording light power from the BPW34 on the yellow channel. Don't worry about the amplitude - that's not accurate, but the timing of the shape is!  
