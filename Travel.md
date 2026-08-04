@@ -23,7 +23,7 @@ The Creed and Kravitz labs encourage and support opportunities for you to attend
 ## Reimbursement procedures<br>
 You should use the lab ProCard to pay for conference registrations, hotel and flights in advance. You should not take the ProCard with you on your trip, so when you get to the hotel, you will often have to inform the hotel that you want the room charged to the card on file, and not to your personal card. **Please send receipts for any ProCard expenses to the PI as soon as you receive them** - again, 15 lab members, please don't make us chase you!  For expenses during your trip that cannot be charged to the procard (taxis and meals), you will submit a reimbursement following the below instructions.  Talk with your PI about whether you should submit receipts or use a per-diem rate for meals.  Also consult the [Wash U Per Diem policy](https://github.com/KravitzLab/KreedLabWiki/blob/main/Forms/Per%20Diem%20Policy.pdf).
 
-** Wash U will not reimburse for alcohol.  If you do receipts instead of per diem, please keep/photograph itemized receipts to show that the reimbursement is not for alcohol. 
+** Wash U will not reimburse for alcohol.  If you do receipts instead of per diem, please keep/photograph itemized receipts to show that the reimbursement is not for alcohol. If doing per diem meals, receipts are not required as it is a flat rate based on location.
 
 To file for reimbursement for ground transportation and meals:
 1. Log into Workday and Create Expense Report.  Links on this page will take you to Wash U's travel policies and per diem rates:<br>
