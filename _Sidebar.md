@@ -17,6 +17,7 @@
 - [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)
 - [Poster Templates and Examples](https://github.com/KravitzLab/KreedLabWiki/wiki/PostersTemplates)
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)
+- [AI Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/AI)
 
 ### Ordering and External Services
 - [Transnetyx Information](https://github.com/KravitzLab/KreedLabWiki/wiki/Transnetyx)
