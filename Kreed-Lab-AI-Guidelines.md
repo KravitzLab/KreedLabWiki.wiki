@@ -57,7 +57,7 @@ This document was developed following discussions and notes from Kreed lab membe
 
 Part 0: When should you use AI?
 
-| Name (optional | Comment on what’s working well, not well, etc |
+| Name (optional) | Comment on what’s working well, not well, etc |
 | :---- | :---- |
 | Eric | What level of competency should you have before using AI? |
 |  | When you can “close the circle” \- when you have some way to evaluate the output you receive from AI \- trust but verify |
@@ -65,7 +65,7 @@ Part 0: When should you use AI?
 
 Part 1\. When should you NOT use AI?
 
-| Name (optional | Comment on what’s working well, not well, etc |
+| Name (optional) | Comment on what’s working well, not well, etc |
 | :---- | :---- |
 |  | CRITICAL \- Do not upload any protected data to an LLM\!  This is everyone’s responsibility to understand, **if you accept confidential data you need to understand the terms**. This includes most human data, confidential documents like grants, papers in review, etc. You have the right to share your own writing (like your manuscript draft) with an LLM |
 | Travis  | It’s brave new world and society will soon learn the consequences we can’t possibly predict. So be specific with instructions. |
@@ -80,7 +80,7 @@ Part 1\. When should you NOT use AI?
 
 Part 2: Literature searching
 
-| Name (optional | Comment on what’s working well, not well, etc |
+| Name (optional) | Comment on what’s working well, not well, etc |
 | :---- | :---- |
 | Travis | This is the category I find least helpful (and often frustrating). Links to references are often wrong/broken. Feels easy to get caught in loops. |
 | Lex | Sort of the opposite of Travis’ point, I find asking AI to check a reference list for accuracy/relevance can be helpful.  It might miss some incorrect refs, but a true hit (ie: a reference it says is incorrect) is a valid signal, and one that is pretty easy to check. I found a mis-reference in Alex’s preprint this way, we had the right first author, wrong paper cited. |
@@ -93,7 +93,7 @@ Part 2: Literature searching
 
 Part 3: Scientific writing
 
-| Name (optional | Comment on what’s working well, not well, etc |
+| Name (optional) | Comment on what’s working well, not well, etc |
 | :---- | :---- |
 | Travis | I find it help to prompt something like: “you are a scientific editor, suggest changes to this block of text to improve grammar, clarity, and length”. Or “here’s a protocol I’ve written. Identify places where steps may be missing and format the document to look nicer.” “Here’s my CV, switch dates from chronological to reverse chronological’. Limited experience turning an outline into text or asking for a first draft. |
 | Lex | I find proofreading really helpful \- “Please proofread this document, checking that all figure callouts are correct”.   |
@@ -106,7 +106,7 @@ Part 3: Scientific writing
 
 Part 4: Coding and data analysis
 
-| Name (optional | Comment on what’s working well, not well, etc |
+| Name (optional) | Comment on what’s working well, not well, etc |
 | :---- | :---- |
 | Travis | I am starting to dabble more with agentic coding, but still sometimes find it useful to go the “slow” way and ask for specific lines of code I might plug into a notebook myself. Using “plan” mode in Claude, keeping an eye on context window, and being thoughtful of the scope of what I pursue in a single session are pieces of advice that have felt immediately useful to me. Applying skills and config markdowns are things I’ve been told to try, but have a little more barrier to entry. |
 | Lex | I agree with Travis on the “slow” copy/pasting code building vs. full agent.  I find I can waste more time when I don’t understand the code and can’t modify it (and asking the AI to modify it sends me in circles).  Doing the plan and then copy pasting as you build feels more solid when I’m done. |
@@ -116,7 +116,7 @@ Part 4: Coding and data analysis
 
 Part 5: Transparency
 
-| Name (optional | Comment on what’s working well, not well, etc |
+| Name (optional) | Comment on what’s working well, not well, etc |
 | :---- | :---- |
 | Will | You should be transparent about when you use it \- tag code with “This was generated in part by Claude”. Publishing code may require documenting strategy, approach, etc. |
 | Eric | You can note if the code was manually reviewed or not |
