@@ -28,7 +28,7 @@ You should use the lab ProCard to pay for conference registrations, hotel and fl
 To file for reimbursement for ground transportation and meals:
 1. Log into Workday and Create Expense Report.  Links on this page will take you to Wash U's travel policies and per diem rates:<br>
 ![image](https://github.com/user-attachments/assets/98aeae22-69cb-4334-b765-07f31a586756)
-2. In the "memo" field, include the person traveling, location, and conference info<br>
+2. In the "memo" field, include the person traveling, location, and conference info as well as justification for how the travel furthered the aims of the grant<br>
 ![image](https://github.com/user-attachments/assets/96c33be4-3253-436a-a550-a066ea1ac2a0)
 3. Fill out Business Purpose and Grant (ask your PI for the grant or fund number) and click OK<br>
 ![image](https://github.com/user-attachments/assets/65a56033-a3f9-4405-bc19-359e464caa47)<br>
