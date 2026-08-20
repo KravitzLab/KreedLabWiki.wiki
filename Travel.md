@@ -43,6 +43,8 @@ To file for reimbursement for ground transportation and meals:
 7. First find your per diem rate:<br>
 https://www.gsa.gov/travel/plan-book/per-diem-rates  
 Screenshot (yes, I'm being serious) the GSA rate and attach that as well.
+<img width="837" height="269" alt="image" src="https://github.com/user-attachments/assets/478029f5-59e6-4edb-be50-30c09c41da2d" />
+
 8. Then fill out this form and attach in Workday
 https://github.com/KravitzLab/KreedLabWiki/blob/main/Forms/Per%20Diem%20Form.xlsx
 9. Download a PDF of the conference agenda and also attach that as a PDF.
