@@ -44,8 +44,9 @@ To file for reimbursement for ground transportation and meals:
 https://www.gsa.gov/travel/plan-book/per-diem-rates  
 Then fill out this form and attach in Workday
 https://github.com/KravitzLab/KreedLabWiki/blob/main/Forms/Per%20Diem%20Form.xlsx
-8. Click Submit!<br>
-9. Check Workday for the next few days to see if there are any issues - if it comes back for corrections you won't get an email, only a Workday notification!
-10. Once it processes it will be added to your paycheck
+8. Download a PDF of the conference agenda and also attach that as a PDF.
+9. Click Submit!<br>
+10. Check Workday for the next few days to see if there are any issues - if it comes back for corrections you won't get an email, only a Workday notification!
+11. Once it processes it will be added to your paycheck
 
 
