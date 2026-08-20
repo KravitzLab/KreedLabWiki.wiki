@@ -40,13 +40,14 @@ To file for reimbursement for ground transportation and meals:
 6. Add additional expense lines for ground transportation, meals or per diem, etc. <br>
 ![image](https://github.com/user-attachments/assets/fa283a80-a46f-4476-a892-8df6c59e8a9a)
 
-7. To calculate per diem:<br>
+7. First find your per diem rate:<br>
 https://www.gsa.gov/travel/plan-book/per-diem-rates  
-Then fill out this form and attach in Workday
+Screenshot (yes, I'm being serious) the GSA rate and attach that as well.
+8. Then fill out this form and attach in Workday
 https://github.com/KravitzLab/KreedLabWiki/blob/main/Forms/Per%20Diem%20Form.xlsx
-8. Download a PDF of the conference agenda and also attach that as a PDF.
-9. Click Submit!<br>
-10. Check Workday for the next few days to see if there are any issues - if it comes back for corrections you won't get an email, only a Workday notification!
-11. Once it processes it will be added to your paycheck
+9. Download a PDF of the conference agenda and also attach that as a PDF.
+10. Click Submit!<br>
+11. Check Workday for the next few days to see if there are any issues - if it comes back for corrections you won't get an email, only a Workday notification!
+12. Once it processes it will be added to your paycheck
 
 
