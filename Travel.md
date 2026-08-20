@@ -6,7 +6,7 @@ The Creed and Kravitz labs encourage and support opportunities for you to attend
 2. Take note of all relevant deadlines. There are ~15 lab members, please don't expect the PIs to keep track of deadlines or remind you of them.
 3. Prepare abstracts at least 2 weeks before the submission deadline so that the PI and other authors have time to review, give feedback, and agree to their content.
 4. Prepare posters and talks at least 2 weeks before the conference so you have time to practice and get feedback before you go.  You should plan at least one practice session, either at lab meeting or arranged outside of lab meeting.  (Side note: preparing posters early will leave time for fabric printing online if you don't like carrying poster tubes).
-5. Lab members cannot deviate from this timeline, even if they pay for the conference on their own. Presenting your work is a public disclosure from the lab and the PI and all other authors must agree to the presentation.
+5. Lab members cannot present at conferences without approval from the PIs, even if they pay for the conference on their own. Presenting your work is a public disclosure and all other authors must agree to the content in the presentation.
 
 
 ## Rules for travel 
