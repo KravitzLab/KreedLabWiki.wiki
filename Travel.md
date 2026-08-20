@@ -32,7 +32,7 @@ To file for reimbursement for ground transportation and meals:
 ![image](https://github.com/user-attachments/assets/65a56033-a3f9-4405-bc19-359e464caa47)<br>
 ![image](https://github.com/user-attachments/assets/ae18baa1-d614-4fe8-8b96-532248b51bbb)
 
-4. On the Expense report page, click the Expense lines and add your expense <br>
+4. On the Expense report page, click the "Add" button, then click "New Expense" <br>
 ![image](https://github.com/user-attachments/assets/68423a70-b946-47e1-ace5-77cc11207ebf)
 5. For ground transportation, upload receipts and fill in relevant information for each trip. For per diem, include a screen shot of the per diem rates for the city and a copy of the conference agenda.
 ![image](https://github.com/user-attachments/assets/055cfb3d-07ab-4bd9-8b07-5fe6b76d1d2e)
