@@ -26,7 +26,6 @@
 - [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)
 - [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)
 - [DCM Pharmacy Directions](https://github.com/user-attachments/files/17756701/Directions.to.stockroom.docx)
-- [Shipping Viral Vectors](https://github.com/user-attachments/files/17804193/How.to.ship.Viral.vector.in.dry.ice.docx)
 
 ---
 
