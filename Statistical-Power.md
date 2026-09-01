@@ -9,7 +9,7 @@ Understanding statistical power helps you design experiments that are both relia
 
 #### Why It Matters
 Statistical power can help you answer key design questions:
-- What is the chance my results will replicate if someone else repeats my experiment?  
+- Should I expect my results to replicate if someone else repeats my experiment?  
 - How many subjects or samples should I include in my study?  
 
 ---
