@@ -1,5 +1,5 @@
 To bring a Wash U undergrad into the lab they must satisfy 3 things:
-1) Bio200/500 requirements
+1) Bio2901/4950 (previously 200/500) requirements. Registration instructions can be found [here](https://sites.wustl.edu/bio200500independentresearch/to-register/)
 2) Visitingscholars requirements
 3) Department of Psychiatry requirements
 
