@@ -1,6 +1,4 @@
 To bring a Wash U undergrad into the lab they must satisfy 3 things:
-1) Bio2901/4950 (previously 200/500) requirements. Registration instructions can be found [here](https://sites.wustl.edu/bio200500independentresearch/to-register/)
-2) Visitingscholars requirements
-3) Department of Psychiatry requirements
-
-This guide will talk through each step.  Plan to start these at least 1 month ahead of their start date.
+1) Bio2901/4950 (previously 200/500) requirements. Registration instructions can be found [here](https://sites.wustl.edu/bio200500independentresearch/to-register/). This can take around 1-1.5 months and needs to be complete before the first Friday of the semster.
+2) [MyClinicalExchange](https://hr.wustl.edu/visiting-learner-process/washu-community-visiting-learner/) requirements including paying the subscriptions. This takes about 1-1.5 weeks to complete.
+3) Workday trainings. To initialize this process, the [compliance training questionnaire](https://workday.wustl.edu/items/complete-compliance-training-questionnaire/). Upon completion, all required training will be assigned within a few hours. These only take a few hours to complete after being assigned.
