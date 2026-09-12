@@ -17,7 +17,7 @@
 - [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)
 - [Poster Templates and Examples](https://github.com/KravitzLab/KreedLabWiki/wiki/PostersTemplates)
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)
-- [AI Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/AI)
+- [AI Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Kreed-Lab-AI-Guidelines)
 
 ### Ordering and External Services
 - [Transnetyx Information](https://github.com/KravitzLab/KreedLabWiki/wiki/Transnetyx)
@@ -33,7 +33,7 @@
 ## 2. Animal Care and Colony Management
 
 ### Animal Policies and Procedures
-- [Cage Cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Cage_cards)
+- [Cage Cards_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Cage_cards)
 - [Red Hazard Cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Red_cards)
 - [Surgery Cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery_cards)
 - [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)
@@ -63,8 +63,8 @@
 - [Array Implant Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
 
 ### Other Surgical Procedures
-- [SNI Surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
-- [CFA Paw Injections](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
+- [SNI Surgery_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)
+- [CFA Paw Injections_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
 
 ### Intracranial and Systemic Injections
 - [Intracranial Injections](https://github.com/KravitzLab/KreedLabWiki/wiki/ICV_Injections)
@@ -72,12 +72,12 @@
 
 ### Viral Vectors
 - [Localizing Injections with DiI](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)
-- [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)
+- [GCaMP8_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md)
 - [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md)
 - [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA-Viruses)
-- [dLight](https://github.com/KravitzLab/KreedLabWiki/wiki/dLight.md)
-- [Caspase](https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase.md)
-- [mCherry/YFP Controls](https://github.com/KravitzLab/KreedLabWiki/wiki/ControlViruses.md)
+- [dLight_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/dLight.md)
+- [Caspase](https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase)
+- [mCherry/YFP Controls_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/ControlViruses.md)
 - [retroCre](https://github.com/KravitzLab/KreedLabWiki/wiki/RetroCre.md)
 
 ---
@@ -92,7 +92,7 @@
 - [Glucose Tolerance Test in Mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)
 
 ### Sensory and Pain Testing
-- [Von Frey Testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)
+- [Von Frey Testing_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)
 - [Von Frey Analysis](https://colab.research.google.com/drive/1vlaetNtU9JnOM2yRfeT1rH2AbtVr8LJv?usp=sharing)
 - [Black Box for Spontaneous Pain](https://github.com/KravitzLab/KreedLabWiki/wiki/Black-Box-for-Spontaneous-Pain-Videos)
 
@@ -111,19 +111,19 @@
 - [cDNA Synthesis with Bio-Rad Reagents](https://github.com/KravitzLab/KreedLabWiki/wiki/cDNA-synthesis--with-SYBR-green-(Biorad-reagents))
 - [Designing Primers and Primer Mixes](https://github.com/KravitzLab/KreedLabWiki/wiki/How-to-design-Primers-and-make-primer-mixes)
 - [qPCR Setup and Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/qPCR-set-up-and-analysis--(With-Biorad-reagents))
-- [Biotinylation](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)
-- [Western Blot](https://github.com/KravitzLab/KreedLabWiki/wiki/Western_Blot)
+- [Biotinylation_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)
+- [Western Blot_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Western_Blot)
 
 ### Histology and Immunostaining
 - [Antibody Stocks](https://docs.google.com/spreadsheets/d/1cL2SFBGwozV4Qe3UqTFJdbGXmtWCpHqUsdxoAI9XG_o/)
-- [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-slicing-protocol)
+- [Cryostat](https://github.com/KravitzLab/KreedLabWiki/wiki/Cryostat-Slicing-Protocol-with-Preparation)
 - [Freezing Microtome](https://github.com/KravitzLab/KreedLabWiki/wiki/Freezing-Microtome)
 - [SST and PV Immunostaining](https://github.com/KravitzLab/KreedLabWiki/blob/main/ImmunoStainingProtocols/1-3-14%20GFAP%20Immunohistochemistry%20Protocol.txt)
 - [GFP Immunostaining](https://github.com/KravitzLab/KreedLabWiki/wiki/GFP-Staining)
 - [Immunofluorescence and Immunohistochemistry Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Immunofluorescence-immunohistochemistry-troubleshooting)
 
 ### Single-Cell Data Analysis
-- [Analyzing CZ CELLxGENE Data](https://github.com/KravitzLab/KreedLabWiki/wiki/CellxGene)
+- [Analyzing CZ CELLxGENE Data_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/CellxGene)
 
 ---
 
@@ -132,14 +132,14 @@
 ### Fiber Photometry
 
 #### Acquisition
-- [Neurophotometrics Acquisition](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)
+- [Neurophotometrics Acquisition_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)
 - [RWD Acquisition](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)
 - [Focusing the RWD System](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)
 
 #### Analysis
 - [Signal Preprocessing](https://colab.research.google.com/drive/1YfH_SPV3gmSzht96lmFDBnK9Md-C5qwF?usp=sharing)
 - [Behavioral Event Analysis](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_behavioral_event_analysis.ipynb)
-- [Transient Kinetics](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)
+- [Transient Kinetics_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)
 
 ### In Vivo Electrophysiology
 
@@ -155,12 +155,12 @@
 - [In Vivo Electrophysiology Data Analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)
 
 ### Ex Vivo Electrophysiology
-- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/ex-vivo-ephys)
-- [Current Clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)
-- [Voltage Clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)
-- [Clampex Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/clampex-protocols)
-- [Solutions and Recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/patching-recipes)
-- [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)
+- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Ex-Vivo-Ephys)
+- [Current Clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/Current-Clamp)
+- [Voltage Clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/Voltage-Clamp)
+- [Clampex Protocols_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Clampex-Protocols)
+- [Solutions and Recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/Patching-Recipes)
+- [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/Patch-Troubleshooting)
 - [Post-Patching IHC](https://github.com/KravitzLab/KreedLabWiki/wiki/VTA-Biocytin-protocol-adapted-from--Swietek-et-al)
 - [PPR Analysis with ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
 
@@ -169,13 +169,13 @@
 
 ### Miniscopes
 - [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes)
-- [Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)
+- [Protocol_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscope-Protocol)
 - [Minian Tips](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)
 
 ### 1P Imaging with Mightex OASIS
-- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#overview)
-- [Acquisition](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#acquisition)
-- [Analysis with Minian CNMF](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#Analysis)
+- [Overview_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#overview)
+- [Acquisition_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#acquisition)
+- [Analysis with Minian CNMF_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#Analysis)
 
 ---
 
@@ -190,7 +190,7 @@
 
 ### Video Tools
 - [Overlay Digital Pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Digital)
-- [Overlay Analog Traces](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Analog)
+- [Overlay Analog Traces_TODO](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Analog)
 
 ---
 
