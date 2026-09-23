@@ -243,3 +243,7 @@
 
 ### 3D Printing
 - [Bambu Studio Tips](https://github.com/KravitzLab/KreedLabWiki/wiki/Bambu-Studio-tips)
+
+### Pellet Maker Machine
+- [Pellet Maker SOP](https://github.com/KravitzLab/KreedLabWiki/wiki/PelletMaker)
+
