@@ -17,9 +17,9 @@ Everyone will need a login to transnetyx.com and a DCM tour to get access to our
 Adrian/Sofia will manage breeding and weaning and will check weekly that transnetyx.com reflects the actual state of the breeding rack. Fridays will be the most up to date regarding the mice in the basement.   
 
 # Potential failure points/other considerations:
-• Moving mice out of the breeding room is a one-way deal!  So we should never move breeders or mice that we need for breeding out of the room.  
+• You can only move mice from the basement to the ninth floor. You cannot bring a cage from the ninth floor back to A360.  
 
-• People may forget to update Transnetyx when mice move out. Please send a Slack message to Adrian/Sofia if you didn't personally update transnetyx as they will update it. 
+• People may forget to update Transnetyx when mice move out. Please send a Slack message to Adrian/Sofia if you didn't personally update transnetyx as they will update it on your behalf. 
 
 • People may claim mice on Transnetyx with the intention of using them but never get to it, blocking others from using them.
 
