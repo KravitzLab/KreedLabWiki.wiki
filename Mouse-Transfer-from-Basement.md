@@ -14,7 +14,7 @@
 Everyone will need a login to transnetyx.com and a DCM tour to get access to our breeding room (360)
 
 # Breeding/weaning
-Adrian/Sofia will manage breeding and weaning and will check weekly that transnetyx.com reflects the actual state of the breeding rack. Fridays will be the most up to date regarding downstairs.   
+Adrian/Sofia will manage breeding and weaning and will check weekly that transnetyx.com reflects the actual state of the breeding rack. Fridays will be the most up to date regarding the mice in the basement.   
 
 # Potential failure points/other considerations:
 • Moving mice out of the breeding room is a one-way deal!  So we should never move breeders or mice that we need for breeding out of the room.  
