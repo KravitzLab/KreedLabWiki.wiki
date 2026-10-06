@@ -19,6 +19,9 @@
 - [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)
 - [AI Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Kreed-Lab-AI-Guidelines)
 
+### Lab Logo's
+- [Kravitz Lab Logo](https://github.com/KravitzLab/KreedLabWiki/wiki/Kravitzlogo)
+
 ### Ordering and External Services
 - [Transnetyx Information](https://github.com/KravitzLab/KreedLabWiki/wiki/Transnetyx)
 
