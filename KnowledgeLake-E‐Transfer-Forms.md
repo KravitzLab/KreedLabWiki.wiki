@@ -4,7 +4,7 @@
 
 KnowledgeLake is a new transfer process started on September 1st, 2026, for whenever you move locations of cages, whether that is between rooms on the ninth floor or from the basement to the ninth floor. We are supposed to submit a form on KnowledgeLake and get approval prior to moving the cage. 
 
-In order to get a to KnowledgeLake, You will have to log in into your WUSTL account and go to https://one.washu.edu/ .
+In order to get a to KnowledgeLake, You will have to *log in into your WUSTL account* and go to https://one.washu.edu/  (if you're not logged in this won't work!).
 
 <img width="469" height="437" alt="Screenshot 2026-09-04 082651" src="https://github.com/user-attachments/assets/43e04158-d820-4732-9c9c-ad5a83d16939" />
 
