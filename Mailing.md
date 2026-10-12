@@ -2,7 +2,7 @@
 * Samples can be placed in a styrofoam cooler with either gel packs or dry ice
 * If using dry ice, **weigh** the amount of ice used (this will be on the side of the package as well as on the shipping label), **do not tape the cooler closed**, and ship the package in a **box labeled "Dry Ice"**
 May look something like this:
-<img width="675" height="500" alt="s-l1200" src="https://github.com/user-attachments/assets/86f16745-c18e-49a2-bfb9-1bc7b39b30b1" />
+<img width="675" height="600" alt="s-l1200" src="https://github.com/user-attachments/assets/86f16745-c18e-49a2-bfb9-1bc7b39b30b1" />
 
 ## Shipping label
 Shipping labels can be either generated online through a WashU FedEx account, or via a package US Airbill (located in the drawers by the Gereau lab desks on the top shelf all the way on the right)
