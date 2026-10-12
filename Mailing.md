@@ -1,7 +1,7 @@
 ## Packaging a shipment
 * Samples can be placed in a styrofoam cooler with either gel packs or dry ice
 * If using dry ice, **weigh** the amount of ice used (this will be on the side of the package as well as on the shipping label), **do not tape the cooler closed**, and ship the package in a **box labeled "Dry Ice"**
-May look something like this:
+* May look something like this:
 <img width="460" height="714" alt="s-l1200" src="https://github.com/user-attachments/assets/ce2326f7-0a2a-48a0-9b2e-d927b90b1a5b" />
 
 
