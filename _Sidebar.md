@@ -30,7 +30,7 @@
 - [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)
 - [DCM Pharmacy Directions](https://github.com/user-attachments/files/17756701/Directions.to.stockroom.docx)
 - [KnowledgeLake E-Transfer Forms](https://github.com/KravitzLab/KreedLabWiki/wiki/KnowledgeLake-E%E2%80%90Transfer-Forms)
-- [Mailing](https://github.com/KravitzLab/KreedLabWiki/wiki/Mailing)
+- [Mailing](https://github.com/KravitzLab/KreedLabWiki/wiki/Shipping-on-Dry-Ice)
 
 ---
 
