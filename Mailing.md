@@ -11,10 +11,8 @@ Shipping labels can be either generated online through a WashU FedEx account, or
 
 * Fill out proper information of recipient, delivery date, and shipment dimensions / weight
 * If using dry ice, check off "dry ice" and include weight
-If using the Airbill
-* Hold onto the sender's copy and attach the FedEx copy of the shipping label to the box
-If online,
-* Print out shipping label and attach to shipment
+* If using the Airbill, hold onto the sender's copy and attach the FedEx copy of the shipping label to the box
+* If online, print out shipping label and attach to shipment
 
 
 ## Sending the package out
