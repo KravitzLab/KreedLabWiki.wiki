@@ -31,7 +31,8 @@ Mouse genotyping is handled through **Transnetyx**, which processes tissue sampl
 #### Step 2: Collect Samples
 
 **Procedure:**
-1. Load a metal ear tag into the applicator.  
+1. Load a metal ear tag into the applicator.
+<img width="371" height="321" alt="Screenshot 2026-11-10 163417" src="https://github.com/user-attachments/assets/6527fb87-f6a2-448d-83ec-282ec0d94458" />
 2. Scruff the animal with your non-dominant hand.  
 3. Apply the ear tag so the number faces outward.  
 4. On the opposite ear, use the punch to collect a small tissue sample.  
