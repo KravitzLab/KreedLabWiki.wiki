@@ -37,7 +37,7 @@ Mouse genotyping is handled through **Transnetyx**, which processes tissue sampl
 2. Scruff the animal with your non-dominant hand.  
 3. Apply the ear tag so the number faces outward. Make sure the ear tag is within the cartilage. The picture on the left has the tag in the correct orientation, while the picture on the right is too far away and risks being ripped from the ear.
 
-<img width="1536" height="1024" alt="Split-Panel Mouse Portraits" src="https://github.com/user-attachments/assets/825d29a8-a405-4932-b82b-03045116e700" />
+<img width="371" height="321" alt="Split-Panel Mouse Portraits" src="https://github.com/user-attachments/assets/825d29a8-a405-4932-b82b-03045116e700" />
   
 4. On the opposite ear, use the punch to collect a small tissue sample.  
 5. Place the sample into the corresponding well on the Transnetyx block.  
