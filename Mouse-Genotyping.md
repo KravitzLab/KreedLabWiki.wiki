@@ -39,7 +39,7 @@ Mouse genotyping is handled through **Transnetyx**, which processes tissue sampl
 
 <img width="371" height="321" alt="Split-Panel Mouse Portraits" src="https://github.com/user-attachments/assets/825d29a8-a405-4932-b82b-03045116e700" />
   
-4. On the opposite ear, use the punch to collect a small tissue sample.  
+4. On the opposite ear, use the punch to collect a small tissue sample (may need forceps to take out).  
 5. Place the sample into the corresponding well on the Transnetyx block.  
 6. Record which **ear tag number** corresponds to each **block position**.
 7. Clean tools between strains to avoid contamination.
