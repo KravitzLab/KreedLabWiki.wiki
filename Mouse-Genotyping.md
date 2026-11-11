@@ -17,18 +17,16 @@ Mouse genotyping is handled through **Transnetyx**, which processes tissue sampl
 
 ---
 
-#### Step 1: Set Up in Transnetyx
-1. **Wean cages** and update each new cage in the Transnetyx online inventory.  
-2. **Add weaned cages to the cart** in Transnetyx.  
-3. **Enter the barcode** from your sample block on the form.  
-4. **Assign animals to block positions**:
-   - Group littermates together.  
-   - Place males first (M), followed by females (F) on the same block.  
-5. **Print the sample sheet** for lab records.
+#### Step 0: Wean the animals
+
+**Procedure:**
+1. Breeding cages on transnetyx will need to be updated when weaning slips are added to the cages. This will inform when cages need to be weaned and will allow for weaning/biopsying on transnetyx.
+2. Breeding cages where the male mouse is heterozygous, it is the first litter of a particular breeding cage, or they are Drd are cages that need to be genotyped. 
+3. Once weaned, mice are ready for tissue collection. 
 
 ---
 
-#### Step 2: Collect Samples
+#### Step 1: Collect Samples
 
 **Procedure:**
 1. Load a metal ear tag into the applicator.
@@ -40,17 +38,38 @@ Mouse genotyping is handled through **Transnetyx**, which processes tissue sampl
 <img width="371" height="321" alt="Split-Panel Mouse Portraits" src="https://github.com/user-attachments/assets/825d29a8-a405-4932-b82b-03045116e700" />
   
 4. On the opposite ear, use the punch to collect a small tissue sample (may need forceps to take out).  
-5. Place the sample into the corresponding well on the Transnetyx block.  
-6. Record which **ear tag number** corresponds to each **block position**.
-7. Clean tools between strains to avoid contamination.
+5. Place the sample into the corresponding well on the Transnetyx block. Note the top of the well plate and ensure you are starting with 1A, then going down the columns. The well plate corresponds to the sheet in the image here. 
+<img width="500" height="500" alt="CamScanner 11-11-26 14 04_2 (1)" src="https://github.com/user-attachments/assets/753b2e17-7320-45aa-9385-7cb0ec3432bf" />
+
+Instructions are located on the back of the sheet if confused.
+ 
+<img width="500" height="500" alt="CamScanner 11-11-26 14 04_1 (1)" src="https://github.com/user-attachments/assets/6967fad3-ccf7-479e-99fa-d7c96c921d21" />
+
+Make sure that you do try your best to not move your hand or have the mice over the well plate. Also make an effort to not touch the surface of the well plate mat that faces the sample. 
+6. Record which **ear tag number** and **cage** corresponds to each **block position**.
+7. Clean tools between strains and sex to avoid contamination.
+8. Once done, t
 
 ---
 
-#### Step 3: Submit Samples
+#### Step 2: Submit Samples
+- Make sure you have acquired a picture of the well plate barcode or have the barcode written down as it will be difficult to continue with submitting the samples. 
 - Deliver the completed block to the **Transnetyx locker before 1:30 PM** (daily pickup time).  
-- Scan the **green submission card** (check with Mason or Gargi if unsure).  
+- Scan the **green submission card**.  
 - Place the block in the collection receptacle.  
 - **Restock**: Grab two new sample blocks to bring back to the lab for future use.
+
+---
+
+#### Step 3: Set Up in Transnetyx
+1. **Wean cages** and update each new cage in the Transnetyx online inventory .  
+2. **Add weaned cages to the cart** in Transnetyx.  
+3. **Enter the barcode** from your sample block on the form.  
+4. **Assign animals to block positions**:
+   - Group littermates together.  
+   - Place males first (M), followed by females (F) on the same block.  
+5. **Print the sample sheet** for lab records.
+
 - In Transetyx Cart ensure all samples are correctly placed and click checkout
     - If animal is missing when going to collect samples, correct the block before checkout by omitting the sample from the plate (DO NOT leave empty wells where sample should be as this is an unnecessary cost
 
