@@ -29,7 +29,7 @@ Mouse genotyping is handled through **Transnetyx**, which processes tissue sampl
 #### Step 1: Collect Samples
 
 **Procedure:**
-1. Load a metal ear tag into the applicator.
+1. Load a metal ear tag into the applicator. Make sure that there is a paper towel where the mouse will be scrubbed, in case of a mess. 
 <img width="371" height="321" alt="Screenshot 2026-11-10 163417" src="https://github.com/user-attachments/assets/6527fb87-f6a2-448d-83ec-282ec0d94458" />
 
 2. Scruff the animal with your non-dominant hand.  
@@ -47,8 +47,8 @@ Instructions are located on the back of the sheet if confused.
 
 Make sure that you do try your best to not move your hand or have the mice over the well plate. Also make an effort to not touch the surface of the well plate mat that faces the sample. 
 6. Record which **ear tag number** and **cage** corresponds to each **block position**.
+
 7. Clean tools between strains and sex to avoid contamination.
-8. Once done, t
 
 ---
 
@@ -62,11 +62,12 @@ Make sure that you do try your best to not move your hand or have the mice over 
 ---
 
 #### Step 3: Set Up in Transnetyx
-1. **Wean cages** and update each new cage in the Transnetyx online inventory .  
-2. **Add weaned cages to the cart** in Transnetyx.  
+1. **Wean cages** and update each new cage in the Transnetyx online inventory. Transnetyx will ask to determine the amount of mice that were weaned each litter. Make sure that the mice are labeled based on their ear tags on transnetyx. 
+2. Press "Wean" and "biopsy" and **Add weaned cages to the cart** on the top right of the menu bar in Transnetyx.  
 3. **Enter the barcode** from your sample block on the form.  
 4. **Assign animals to block positions**:
-   - Group littermates together.  
+   - Group littermates together. 
+   - This is also based on how where you placed the sample on the well plate sheet                                                                                                                                                                                                                                                                                                      
    - Place males first (M), followed by females (F) on the same block.  
 5. **Print the sample sheet** for lab records.
 
