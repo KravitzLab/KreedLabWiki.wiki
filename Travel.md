@@ -45,6 +45,8 @@ https://www.gsa.gov/travel/plan-book/per-diem-rates
 Screenshot (yes, I'm being serious) the GSA rate and attach that as well.
 <img width="837" height="269" alt="image" src="https://github.com/user-attachments/assets/478029f5-59e6-4edb-be50-30c09c41da2d" />
 
+International per diems here: https://allowances.state.gov/web920/per_diem.asp
+
 8. Then Fill out [this form](https://github.com/KravitzLab/KreedLabWiki/raw/refs/heads/main/Forms/Per%20Diem%20Form.xlsx) and attach it in Workday.
 9. Download a PDF of the conference agenda and also attach that as a PDF.
 10. Click Submit!<br>
